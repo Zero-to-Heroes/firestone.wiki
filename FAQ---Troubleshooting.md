@@ -4,6 +4,11 @@
 
 We read Hearthstone's memory to get the solo adventure decklist and your computer settings may prevent this. The easiest way to fix this is to run Overwolf in Admin mode (quit Overwolf, then right click on it, and select Run as Administrator).
 
+### Adventure random decks are not tracked
+
+As far as I've been able to tell, the info about the random decks isn't accessible (either from memory or from the logs), so I can't build a decklist for them.
+I need to take some time to investigate if I could at least make the decklist available for the bosses after the first one, but as of today it is not supported yet.
+
 ### My collection isn't synchronized
 
 Same as above: run in Admin mode
