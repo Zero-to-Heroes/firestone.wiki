@@ -9,7 +9,8 @@ I need to take some time to investigate if I could at least make the decklist av
 
 ### My collection isn't synchronized
 
-Same as above: run in Admin mode
+Same as above: run in Admin mode. 
+Also, make sure that you've started Hearthstone, as the app needs the game to be running to get the collection.
 
 ### My decklist isn't tracked in Friendly games
 
