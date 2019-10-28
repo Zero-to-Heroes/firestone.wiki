@@ -15,3 +15,7 @@ Also, make sure that you've started Hearthstone, as the app needs the game to be
 ### My decklist isn't tracked in Friendly games
 
 This feature is in the pipe, but it's not implemented yet (we also need to implement some memory reading here)
+
+## Hearthstone lags
+
+This can be caused by the anti-virus. You could try and add an exception for the Hearthstone folder so that it isn't scanned by the anti-virus.
