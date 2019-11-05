@@ -16,6 +16,12 @@ Also, make sure that you've started Hearthstone, as the app needs the game to be
 
 This feature is in the pipe, but it's not implemented yet (we also need to implement some memory reading here)
 
+### My anti-virus flags Firestone as a malware
+
+We're aware of one issue with Panda Antivirus, and are waiting to hear back from them: https://twitter.com/ZerotoHeroes_HS/status/1191308612624355330
+If you're not using Panda, please contact us on [Twitter](https://twitter.com/ZerotoHeroes_HS) or [Discord](https://discord.gg/FhEHn8w). 
+All the code for Firestone and the parser / memory reading plugins are open source, so you can be sure that nothing fishy is going on :)
+
 ### Hearthstone lags
 
 This can be caused by the anti-virus. You could try and add an exception for the Hearthstone folder so that it isn't scanned by the anti-virus.
