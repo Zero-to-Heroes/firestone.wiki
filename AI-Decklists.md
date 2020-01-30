@@ -3,11 +3,25 @@ Starting with 4.3, Firestone supports showing the decklists for some AI opponent
 * Galakrond's Awakening
 * Innkeeper, Normal and Expert
 
+## Data collection
+
+The contents of each decklist is built by parsing all the games I have that feature this specific opponent (and games are split by scenarioId as well, which among other things separate Normal from Heroic difficulties).  
+When parsing a game, I do a few things (you can find the source code [here](https://github.com/Zero-to-Heroes/mr-lambda-node/blob/master/src/implementation/impl/build-ai-decklists.ts)):  
+* I assign each entity to a player. The first player to be declared a controller of an entity is considered the owner of that entity
+* I parse all the cards that have a revealed card ID. Then I filter them to keep only the cards that are controlled by the opponent
+* I filter out a few cards to try and keep only the cards that started in the player's deck. This means that I:  
+    * Remove entities that have a CREATOR or CREATOR_DBID tag
+    * Remove entities that have a TRANSFORMED_FROM_CARD tag
+    * Remove entities that have a TOPDECK tag. These usually are cards revealed in joust-like mechanics, and I found a few instances where they would show irrelevant cards
+* I also filter out a few cards, like Spellstone upgrades. This means that if one day an AI has an upgraded version of the spellstone in their starting deck, I won't be able to list it.
+
+There is also some handling for bosses that have different phases, like the Plague Lords in ToT, to try and assign a specific deck to each phase.
+
 ## Caveats
 
 There are two main caveats with the AI decklists:
 
-1. We have no single source as to what is in an AI's deck. The decklists are reconstructed by parsing all the matches that Firestone players have played against the AI, and guessing what the possible decklist could be. As a result, the fewer encounters there has been against an AI (like Pyramad), the less reliable the decklist is. That said, I will try to update the decklists whenever I can with more data
+1. We have no single source as to what is in an AI's deck. The decklists are reconstructed by parsing all the matches that Firestone players have played against the AI, and guessing what the possible decklist could be. As a result, the fewer encounters there has been against an AI (like Pyramad), the less reliable the decklist is. Also, it's possible that some errors have crept in the processing itself :)
 2. The Dungeon Run-like encounters like Tombs of Terror often seem to run pseudo-randomized decks. This means that there is a known pool of cards from which the AI deck is built, but the exact composition of the deck is unknown. The tracker thus shows the cards that *might be* in the deck, rather than the definite content.
 
 ## Data
