@@ -14,6 +14,7 @@ When parsing a game, I do a few things (you can find the source code [here](http
     * Remove entities that have a TRANSFORMED_FROM_CARD tag
     * Remove entities that have a TOPDECK tag. These usually are cards revealed in joust-like mechanics, and I found a few instances where they would show irrelevant cards
 * I also filter out a few cards, like Spellstone upgrades. This means that if one day an AI has an upgraded version of the spellstone in their starting deck, I won't be able to list it.
+* After the full data is collected, I do some cleaning to try and remove errors (the rule is that a card is seen less than 1/100th the time of the most seen card in the deck, it's an error).
 
 There is also some handling for bosses that have different phases, like the Plague Lords in ToT, to try and assign a specific deck to each phase.
 
