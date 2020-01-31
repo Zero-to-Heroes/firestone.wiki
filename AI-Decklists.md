@@ -27,6 +27,8 @@ There are two main caveats with the AI decklists:
 
 ## Data
 
+### Getting data
+
 The contents of all the decklist is publicly available for you to play with. To get the data:
 
 1. Download the file at https://s3-us-west-2.amazonaws.com/static.zerotoheroes.com/hearthstone/data/ai_decks/all_files.json. It lists all the files that contain AI deck data
@@ -90,3 +92,16 @@ The format of each file is not fixed (meaning I don't guarantee any kind of back
     }
 ]
 ```
+
+### Data correctness
+
+One of my first checks was to compare the data produced to the decklists filled in the Hearthstone wiki. And they did not match :)  
+More specifically, the wiki assumes that each card has a known number of copies (usually 1 or 2, maybe more). However, I found instances of games were the actual number of copies played differed from what was in the wiki. 
+
+For instance, if you look at Vesh, first phase, in Normal at https://hearthstone.gamepedia.com/Vesh,_Plague_Lord_of_Murlocs. The wiki says that there is only one copy of Mrgl Mrgl Nyah Nyah in its first phase, and one copy of Plagues of Murlocs. However:  
+* http://replays.firestoneapp.com/?reviewId=5dc84b893f588f000107998f&turn=14 shows 2 copies of Mrgl Mrgl Nyah Nyah being played
+* http://replays.firestoneapp.com/?reviewId=5dc7aa21b42e09000168a3fb shows 3 copies of Plagues of Murlocs being played
+
+So this has led me to think that the decks are always somewhat randomized. Let me know if you can prove me wrong though :)
+
+And one final thing: the games that end up being parsed are for now way smaller (about 10x) than the number in input. I suspect that the code does some too heavy cleaning along the way, and will look into that to increase the sample size.
