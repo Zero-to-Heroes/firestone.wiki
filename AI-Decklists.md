@@ -25,6 +25,11 @@ There are two main caveats with the AI decklists:
 1. We have no single source as to what is in an AI's deck. The decklists are reconstructed by parsing all the matches that Firestone players have played against the AI, and guessing what the possible decklist could be. As a result, the fewer encounters there has been against an AI (like Pyramad), the less reliable the decklist is. Also, it's possible that some errors have crept in the processing itself :)
 2. The Dungeon Run-like encounters like Tombs of Terror often seem to run pseudo-randomized decks. This means that there is a known pool of cards from which the AI deck is built, but the exact composition of the deck is unknown. The tracker thus shows the cards that *might be* in the deck, rather than the definite content.
 
+### Known bugs
+
+* Puppetmaster Lazul (in Galakrond's Awakening) does not have an unambiguous trigger in the logs when she switches form and gets the new deck. I don't really want to hard-code the behavior for this encounter yet, so for now the decklist is not available
+* Reno's deck (in GA, Heroic) is missing a card, probably Raid the Sky Temple
+
 ## Data
 
 ### Getting data
