@@ -36,8 +36,8 @@ There are two main caveats with the AI decklists:
 
 The contents of all the decklist is publicly available for you to play with. To get the data:
 
-1. Download the file at https://s3-us-west-2.amazonaws.com/static.zerotoheroes.com/hearthstone/data/ai_decks/all_files.json. It lists all the files that contain AI deck data
-2. Download each separate file, e.g. https://s3-us-west-2.amazonaws.com/static.zerotoheroes.com/hearthstone/data/ai_decks/innkeeper_expert.json
+1. Download the file at https://static.zerotoheroes.com/hearthstone/data/ai_decks/all_files.json. It lists all the files that contain AI deck data
+2. Download each separate file, e.g. https://static.zerotoheroes.com/hearthstone/data/ai_decks/innkeeper_expert.json
 
 The format of each file is not fixed (meaning I don't guarantee any kind of backward compatibility), but it roughly looks like this:
 
