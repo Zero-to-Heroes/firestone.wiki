@@ -1,6 +1,6 @@
 Starting with 4.3, Firestone supports showing the decklists for some AI opponents. As of the writing of this page (30/01/2020), the following decklists are supported:  
 * Tombs of Terror, Normal and Heroic
-* Galakrond's Awakening
+* Galakrond's Awakening, Normal and Heroic
 * Innkeeper, Normal and Expert
 
 ## Data collection
@@ -23,7 +23,7 @@ There is also some handling for bosses that have different phases, like the Plag
 There are two main caveats with the AI decklists:
 
 1. We have no single source as to what is in an AI's deck. The decklists are reconstructed by parsing all the matches that Firestone players have played against the AI, and guessing what the possible decklist could be. As a result, the fewer encounters there has been against an AI (like Pyramad), the less reliable the decklist is. Also, it's possible that some errors have crept in the processing itself :)
-2. The Dungeon Run-like encounters like Tombs of Terror often seem to run pseudo-randomized decks. This means that there is a known pool of cards from which the AI deck is built, but the exact composition of the deck is unknown. The tracker thus shows the cards that *might be* in the deck, rather than the definite content.
+2. The Dungeon Run-like encounters like Tombs of Terror sometimes seem to run pseudo-randomized decks. This means that there is a known pool of cards from which the AI deck is built, but the exact composition of the deck is unknown. The tracker thus shows the cards that *might be* in the deck, rather than the definite content.
 
 ### Known bugs
 
@@ -108,5 +108,3 @@ For instance, if you look at Vesh, first phase, in Normal at https://hearthstone
 * http://replays.firestoneapp.com/?reviewId=5dc7aa21b42e09000168a3fb shows 3 copies of Plagues of Murlocs being played
 
 So this has led me to think that the decks are always somewhat randomized. Let me know if you can prove me wrong though :)
-
-And one final thing: the games that end up being parsed are for now way smaller (about 10x) than the number in input. I suspect that the code does some too heavy cleaning along the way, and will look into that to increase the sample size.
