@@ -1,0 +1,21 @@
+# What is the Twitch extension
+
+It adds a decklist overlay on the browser, which makes it easy for your users to see what is in your deck, as well as mouse over the cards and copy the deck code.
+
+It also lets your viewers mouse over the cards on the board or in your hand to see what they do in detail.
+
+# How to install it
+
+First you need to login to Twitch from Firestone. Go to Settings > Decktracker > Twitch
+
+![Twitch settings screen](https://i.imgur.com/Zg1yTxu.png)
+
+Once you're logged in, the screen will look like this
+
+![Twitch connected](https://i.imgur.com/HvhH6QY.png)
+
+Then, you need to install the Firestone Twitch extension from https://dashboard.twitch.tv/extensions/jbmhw349lqbus9j8tx4wac18nsja9u (the link is also present on the Firestone Settings screen).
+
+Then you simply have to install it, and no configuration is required.
+
+ATTENTION: from time to time Twitch disconnects you from Firestone. So in case you can't see any interactive overlay on your channel, please first check in the Firestone settings that you are indeed properly logged into Twitch.
