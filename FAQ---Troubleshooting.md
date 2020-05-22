@@ -1,3 +1,22 @@
+### Firestone doesn't work 
+
+#### If the Firestone "loading" window doesn't open when launching HS
+
+This usually means the Overwolf overlay is disabled for Hearthstone. The first step is to check (and enable, if it's off) the overlay for Hearthstone in the Game Settings, as described here: https://support.overwolf.com/support/solutions/articles/9000178795-overwolf-game-settings
+
+#### If the Firestone loading window opens with HS, but there is no deck tracker
+
+First, please check if you can bring the main window while in game by using the hotkey (it's Alt + C by default). If this doesn't work, the best way is to manually bring up Firestone (with the icon on the desktop for instance), then use the "Open a bug" button that will send me all the logs (you can also ping me on Discord). Also, please include your email address if you want me to be able to reply to you :)
+
+If you can bring out the main window but there is no deck tracker in ranked/against AI, please check whether you have a `Decks.log` file in your <Hearthstone install folder>/Log directory (by default, HS is installed in C:\Program Files (x86)). If this is missing, try to simply reboot HS, as sometimes the logs need a reboot to activate the first time.
+
+If there is a `Decks.log` file in the logs repo, but you still don't have a decklist, it might be a permission issue. Please try to run Overwolf and Firestone in Admin mode, or make sure that Hearthstone does not run as Admin.
+
+### My collection isn't synchronized
+
+Same as above: run in Admin mode. 
+Also, make sure that you've started Hearthstone, as the app needs the game to be running to get the collection.
+
 ### My deck isn't tracked in Dungeon Run adventures (like Tombs of Terror)
 
 We read Hearthstone's memory to get the solo adventure decklist and your computer settings may prevent this. The easiest way to fix this is to run Overwolf in Admin mode (quit Overwolf, then right click on it, and select Run as Administrator), or to not run Hearthstone in Admin mode.
@@ -6,11 +25,6 @@ We read Hearthstone's memory to get the solo adventure decklist and your compute
 
 As far as I've been able to tell, the info about the random decks isn't accessible (either from memory or from the logs), so I can't build a decklist for them.  
 I need to take some time to investigate if I could at least make the decklist available for the bosses after the first one, but as of today it is not supported yet.
-
-### My collection isn't synchronized
-
-Same as above: run in Admin mode. 
-Also, make sure that you've started Hearthstone, as the app needs the game to be running to get the collection.
 
 ### My decklist isn't tracked in Friendly games
 
