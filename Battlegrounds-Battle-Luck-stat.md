@@ -17,6 +17,8 @@ It computes how much more (or less) you won compared to what was expected. In sh
 
 It then averages this across all battles, which gives you a score between -1 (impossibly unlucky: all the battles had a 100% chance of winning but you lost them anyway - which should never happen) and 1 (impossibly lucky). A score of 0 means that things were according to the stats.
 
+The final score is then interpolated to give it a wider range for "average" luck around 0, as the extreme cases are really really unlikely.
+
 ## Tie factor
 
 It's the same, but uses the win+tie chance instead of the win alone
