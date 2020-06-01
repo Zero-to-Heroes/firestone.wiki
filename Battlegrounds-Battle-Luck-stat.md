@@ -2,7 +2,7 @@ This page explains how the "Battle luck" works. That info is displayed in the Fi
 
 ## Philosophy
 
-Have a simple indicator that tells you how lucky you were in your battles. Here, "lucky" means getting a more favorable outcome than the one expected. This can mean a win or tie in case of a favored loss, or a win in case of a favored tie.
+Have a simple indicator that tells you how lucky you were in your battles during the run. Here, "lucky" means getting a more favorable outcome than the one expected. This can mean a win or tie in case of a favored loss, or a win in case of a favored tie.
 
 ## How it works
 
