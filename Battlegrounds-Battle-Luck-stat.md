@@ -1,10 +1,8 @@
-This page explains how the "Battle luck" works. That info is displayed in the Firestone Battlegrounds post-match screen.
-
-## Philosophy
-
-Have a simple indicator that tells you how lucky you were in your battles during the run. Here, "lucky" means getting a more favorable outcome than the one expected. This can mean a win or tie in case of a favored loss, or a win in case of a favored tie.
+The Battle Luck is simple indicator that tells you how lucky you were in your battles during the run.  
 
 ## How it works
+
+Here, "lucky" means getting a more favorable outcome than the one expected. This can mean a win or tie in case of a favored loss, or a win in case of a favored tie.
 
 In short, it computes two factors: the "win factor" and the "tie factor".
 
