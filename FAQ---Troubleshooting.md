@@ -12,6 +12,14 @@ If you can bring out the main window but there is no deck tracker in ranked/agai
 
 If there is a `Decks.log` file in the logs repo, but you still don't have a decklist, it might be a permission issue. Please try to run Overwolf and Firestone in Admin mode, or make sure that Hearthstone does not run as Admin.
 
+#### My mouse cursor disappears
+
+This is a rare issue, but it seems to affect several users. I still don't know exactly what the cause could be, so don't hesitate to ping me [on Discord](https://discord.gg/FhEHn8w) if this affects you.
+
+Possible things you can try:
+- Change Hearthstone from Windowed mode to Full Screen, or the other way around
+- Exit Overwolf, then run Hearthstone, then launch Firestone (just play a game against the AI to make sure it properly detects the game, as launching OW after Hearthstone can sometimes mess things up).
+
 ### My collection isn't synchronized
 
 Same as above: run in Admin mode. 
