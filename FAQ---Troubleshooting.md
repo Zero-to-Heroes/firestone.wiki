@@ -12,6 +12,11 @@ If you can bring out the main window but there is no deck tracker in ranked/agai
 
 If there is a `Decks.log` file in the logs repo, but you still don't have a decklist, it might be a permission issue. Please try to run Overwolf and Firestone in Admin mode, or make sure that Hearthstone does not run as Admin.
 
+#### One more thing to check
+
+Check that your in-game clock indicates the correct time. I've seen a few cases where the game clock would not report the correct time, as in https://eu.forums.blizzard.com/en/hearthstone/t/in-game-clock-bug/3943. This causes the app to not behave properly.  
+I'm currently trying to figure out a way to handle this case without breaking everything, but the fix might take some time.
+
 #### My mouse cursor disappears
 
 This is a rare issue, but it seems to affect several users. I still don't know exactly what the cause could be, so don't hesitate to ping me [on Discord](https://discord.gg/FhEHn8w) if this affects you.
