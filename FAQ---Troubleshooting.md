@@ -15,7 +15,9 @@ If there is a `Decks.log` file in the logs repo, but you still don't have a deck
 #### One more thing to check
 
 Check that your in-game clock indicates the correct time. I've seen a few cases where the game clock would not report the correct time, as in https://eu.forums.blizzard.com/en/hearthstone/t/in-game-clock-bug/3943. This causes the app to not behave properly.  
-I'm currently trying to figure out a way to handle this case without breaking everything, but the fix might take some time.
+From what we've seen, this can happen if your system time is not configured properly, typically the "Adjust for daylight saving time automatically" option is deactivated:
+
+![](https://i.imgur.com/VcdSS4h.png)
 
 #### My mouse cursor disappears
 
