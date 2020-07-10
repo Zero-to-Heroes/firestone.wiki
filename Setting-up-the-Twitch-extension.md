@@ -4,7 +4,7 @@ It adds a decklist overlay on the browser, which makes it easy for your users to
 
 It also lets your viewers mouse over the cards on the board or in your hand to see what they do in detail.
 
-# How to install it
+# Firestone configuration
 
 First you need to login to Twitch from Firestone. Go to Settings > Decktracker > Twitch
 
@@ -13,6 +13,23 @@ First you need to login to Twitch from Firestone. Go to Settings > Decktracker >
 Once you're logged in, the screen will look like this
 
 ![Twitch connected](https://i.imgur.com/HvhH6QY.png)
+
+You have nothing more to do, the tracker overlays (tracker, opponent tracker, secret helper counters, etc) will be automatically captured on stream.
+
+## Capturing the Main Window and the Battlegrounds window
+
+By default, Firestone's main window and the Battlegrounds window are not overlays. This means you can move them outside of the game area, but on the other hand they are not captured on stream. 
+
+To capture them, you have two options:  
+- move them to a second screen, and capture the whole screen
+- enable the two "overlay" options shown below. This will bind the windows to the game screen (so no more dragging them outside) and will let OBS automatically capture them (changing these options may force Firestone to close and open back up once):
+
+![main window setting](https://i.imgur.com/NJWX0Qp.png)
+
+![battlegrounds window setting](https://i.imgur.com/eNghZ23.png)
+
+
+# Installing the Twitch extension
 
 Then, you need to install the Firestone Twitch extension from https://dashboard.twitch.tv/extensions/jbmhw349lqbus9j8tx4wac18nsja9u (the link is also present on the Firestone Settings screen).
 
