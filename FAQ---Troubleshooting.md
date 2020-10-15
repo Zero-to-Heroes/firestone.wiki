@@ -1,5 +1,12 @@
 ### Firestone doesn't work 
 
+#### If you can't launch Firestone on the desktop
+
+Meaning HS is not running, and nothing happens when you double click on the Firestone icon.
+
+In that case, you will have to create a log zip and send it to me manually (on Discord for instance).  
+To create the zip, please have a look there: https://support.overwolf.com/en/support/solutions/articles/9000176827-how-to-get-your-overwolf-logs
+
 #### If the Firestone "loading" window doesn't open when launching HS
 
 This usually means the Overwolf overlay is disabled for Hearthstone. The first step is to check (and enable, if it's off) the overlay for Hearthstone in the Game Settings, as described here: https://support.overwolf.com/support/solutions/articles/9000178795-overwolf-game-settings
