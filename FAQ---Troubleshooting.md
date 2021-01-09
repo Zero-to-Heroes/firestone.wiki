@@ -52,7 +52,7 @@ I need to take some time to investigate if I could at least make the decklist av
 
 ### My decklist isn't tracked in Friendly games
 
-This feature is in the pipe, but it's not implemented yet (we also need to implement some memory reading here)
+This usually means that Firestone didn't manage to read the memory, so see the "Collection is not synchronized" paragraph :)
 
 ### My anti-virus flags Firestone as a malware
 
