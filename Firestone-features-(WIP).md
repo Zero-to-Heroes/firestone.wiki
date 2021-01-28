@@ -1,5 +1,20 @@
 Trying to list all the features of Firestone, before turning that into a nicer-looking page.
 
+- [Introduction](#introduction)
+- [Decktracker](#decktracker)
+- [Ladder stats](#ladder-stats)
+- [Battlegrounds](#battlegrounds)
+  * [Stats](#stats)
+  * [In-game app](#in-game-app)
+    + [Overlay](#overlay)
+    + [Second-screen app](#second-screen-app)
+- [Duels](#duels)
+  * [Stats](#stats-1)
+  * [Tracker](#tracker)
+- [Achievements](#achievements)
+- [Collection](#collection)
+- [Twitch](#twitch)
+
 # Introduction
 
 Explain what Firestone is.
@@ -10,6 +25,9 @@ Explain what Firestone is.
 # Decktracker
 
 * Player decklist (constructed, solo modes, friendly matches, duels, arena)
+
+
+
 * Opponent card tracking (shows cards played)
 * Opponent decklists against AI (Dungeon Run-like modes like ToT, Book of Heroes, etc.)
 * Opponent hand card tracking
