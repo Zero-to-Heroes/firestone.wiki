@@ -26,6 +26,9 @@ Explain what Firestone is.
 ![replays](https://i.imgur.com/3Qwv1AN.png)
 
 * Stats by deck (matches played, winrate by opponent class and by play/coin)
+
+![deck stats](https://i.imgur.com/u51KOOv.png)
+
 * Can filter stats by time period (including "last patch" or "current season"), by format (standard / wild), by rank, and sort them by various criteria
 
 ![ladder stats](https://i.imgur.com/T5bg4De.png)
@@ -60,6 +63,9 @@ Explain what Firestone is.
 on top of the game UI
 * Icon for last opponent
 * On mouse over: show opponent's last known warband, triples since last time met, last tavern upgrade timing
+
+
+
 * Combat simulator odds widget
   * Also includes the ability to show an example of how the simulator arrived to a certain outcome, to see how you could have achieved that 0.1% chance for instance.
 * List of minions, by tavern tier
@@ -90,14 +96,25 @@ app that can be brought up with hotkeys, or left visible on a second screen
 * Overview of your past runs
   * All matches played, treasures picked and cards picked
   * Shows the rewards
+
+![duels run overview](https://i.imgur.com/09KcKXk.png)
+
 * Stats on your decks (useful if you use the same deck over multiple runs)
-* See the latest decks that got to 12 wins
+
+![duels deck](https://i.imgur.com/jH51Mw6.png)
+
+* See the latest decks that got to 12 wins, as well as the dust cost to craft them, and see the missing cards
+
+![duels 12 wins overview](https://i.imgur.com/JqObNMk.png)
+![duels 12 wins details](https://i.imgur.com/7T8oeGS.png)
 
 ## Tracker
 
 * Recap passive buffs (+ the usual decktracking stuff)
 
 # Achievements
+
+![achievments recap](https://i.imgur.com/693axe6.png)
 
 * All your HS achievements are only one hotkey away (instead of going through all the in-game menus)
 * Get a popup when you complete an achievement that recaps what that achievement is about (the in-game toast only gives you the achievement name)
