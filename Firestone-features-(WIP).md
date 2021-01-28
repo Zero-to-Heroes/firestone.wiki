@@ -117,7 +117,13 @@ app that can be brought up with hotkeys, or left visible on a second screen
 ![achievments recap](https://i.imgur.com/693axe6.png)
 
 * All your HS achievements are only one hotkey away (instead of going through all the in-game menus)
+
+![hs achievements](https://i.imgur.com/SCCeJkc.png)
+
 * Get a popup when you complete an achievement that recaps what that achievement is about (the in-game toast only gives you the achievement name)
+
+*[hs achievement popup](https://i.imgur.com/yhh7VXN.mp4)
+
 * Adds hundreds of new achievements, linked to old game modes (solo adventures), deckbuilding and more.
 
 # Collection
