@@ -17,6 +17,7 @@ Explain what Firestone is.
   * Shows an icon with the card image if the card in hand is known
   * Shows buffs that the card received
 * Counters
+* Recaps the game-changing cards that were played (cards that have an effect on the whole game, like Luna's Pocket Galaxy or the Passive buffs in Duels)
 
 # Ladder stats
 
@@ -44,20 +45,58 @@ on top of the game UI
 * On mouse over: show opponent's last known warband, triples since last time met, last tavern upgrade timing
 * Combat simulator odds widget
   * Also includes the ability to show an example of how the simulator arrived to a certain outcome, to see how you could have achieved that 0.1% chance for instance.
+* List of minions, by tavern tier
+* Turn counter
 
 ### Second-screen app
 
 app that can be brought up with hotkeys, or left visible on a second screen
 * Hero selection screen: show the above stats for all offered heroes
+* During match: 
+  * all opponents with last known board, current tavern tier, tavern upgrade timings, triples since last encounter.
+  * icon to identify quickly the last opponent
+  * battle simulation results
+  * face-offs with each opponent
+* After match: post-match stats
+  * HP over turn graph for each hero
+  * Combat winrate for main hero (+ comparison with community average for the hero)
+  * Warband total stats over turn for main hero (+ comparison with community average for the hero)
+  * Composition by tribe over turn
+  * Various stats on the run (coins wasted, rerolls, triples, etc.)
 
 
 # Duels
 
+## Stats
+
+* Winrates, popularity, win distribution for each hero / hero power / signature treasure / treasure / passive
+* Overview of your past runs
+  * All matches played, treasures picked and cards picked
+  * Shows the rewards
+* Stats on your decks (useful if you use the same deck over multiple runs)
+* See the latest decks that got to 12 wins
+
+## Tracker
+
+* Recap passive buffs (+ the usual decktracking stuff)
+
 # Achievements
+
+* All your HS achievements are only one hotkey away (instead of going through all the in-game menus)
+* Get a popup when you complete an achievement that recaps what that achievement is about (the in-game toast only gives you the achievement name)
+* Adds hundreds of new achievements, linked to old game modes (solo adventures), deckbuilding and more.
 
 # Collection
 
+* See stats on your collection
+* Browse all cards easily, and play the sounds the cards make in-game
+* Pity timers
+* Get notifications when opening packs when you have new cards
 
 # Twitch
 
-# In development
+* Twitch extension, though it's not super developed
+* Can mouse over minions on board, cards in hand, hero powers to see the full picture
+* Can display the decklist in non-BG
+* In BG, can mouse over the opponent's portrait in the leaderboard to see the last board info. Also adds the combat simulation widget, with the ability to see example of simulations (useful if you want to see how you could have gotten that 0.1% chance)
+
