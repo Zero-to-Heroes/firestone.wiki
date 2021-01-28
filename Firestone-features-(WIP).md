@@ -122,16 +122,26 @@ app that can be brought up with hotkeys, or left visible on a second screen
 
 * Get a popup when you complete an achievement that recaps what that achievement is about (the in-game toast only gives you the achievement name)
 
-*[hs achievement popup](https://i.imgur.com/yhh7VXN.mp4)
+![hs achievement popup](https://s2.gifyu.com/images/hs_achievement_popup_2.md.gif)
 
 * Adds hundreds of new achievements, linked to old game modes (solo adventures), deckbuilding and more.
+
+![deckbuilding achievements](https://i.imgur.com/HUzwMkR.png)
 
 # Collection
 
 * See stats on your collection
+
+![collection stats](https://i.imgur.com/OCiTltn.png)
+
 * Browse all cards easily, and play the sounds the cards make in-game
+
+![card details](https://i.imgur.com/K5YBSCD.png)
+
 * Pity timers
 * Get notifications when opening packs when you have new cards
+
+![card notif](https://i.imgur.com/N7TQcwy.png)
 
 # Twitch
 
