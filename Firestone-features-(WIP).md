@@ -22,8 +22,14 @@ Explain what Firestone is.
 # Ladder stats
 
 * Replays of all games
+
+![replays](https://i.imgur.com/3Qwv1AN.png)
+
 * Stats by deck (matches played, winrate by opponent class and by play/coin)
 * Can filter stats by time period (including "last patch" or "current season"), by format (standard / wild), by rank, and sort them by various criteria
+
+![ladder stats](https://i.imgur.com/T5bg4De.png)
+
 
 # Battlegrounds
 
@@ -31,9 +37,20 @@ Explain what Firestone is.
 
 * Personal stats (there are a few community stats as well)
 * Hero stats: average position, games played, average MMR delta (no community), top1 / top4 %, combat winrate per turn, warband stats per turn, show last warbands with this hero
-* MMR graph
+
+![bg heroes](https://i.imgur.com/MA1P0R6.png)
+
+* MMR graph (time filter can be changed)
+
+![bg mmr](https://i.imgur.com/fk8srmv.png)
+
 * "Records broken": show, for each stat computed in the post-match stats screen, your best score for that stat and the hero that achieved this record.
+
+![records broken](https://i.imgur.com/01voGXi.png)
+
 * BG replays
+
+![bg replays](https://i.imgur.com/a1XXPXd.png)
 
 
 ## In-game app
