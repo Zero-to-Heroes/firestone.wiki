@@ -24,18 +24,22 @@ Explain what Firestone is.
 
 # Decktracker
 
+![tracker overview](https://i.imgur.com/oWVB472.png)
+
 * Player decklist (constructed, solo modes, friendly matches, duels, arena)
-
-
-
 * Opponent card tracking (shows cards played)
 * Opponent decklists against AI (Dungeon Run-like modes like ToT, Book of Heroes, etc.)
 * Opponent hand card tracking
   * Turn at which the card was drawn
   * Shows an icon with the card image if the card in hand is known
   * Shows buffs that the card received
-* Counters
+* Various counters
+
+![jade counter](https://i.imgur.com/qDr0Het.png)
+
 * Recaps the game-changing cards that were played (cards that have an effect on the whole game, like Luna's Pocket Galaxy or the Passive buffs in Duels)
+
+![game changing effect](https://i.imgur.com/IawRZc9.png)
 
 # Ladder stats
 
@@ -79,31 +83,41 @@ Explain what Firestone is.
 ### Overlay
 
 on top of the game UI
+
+![bg overlay](https://i.imgur.com/jhG0zOs.png)
+
 * Icon for last opponent
 * On mouse over: show opponent's last known warband, triples since last time met, last tavern upgrade timing
-
-
-
 * Combat simulator odds widget
   * Also includes the ability to show an example of how the simulator arrived to a certain outcome, to see how you could have achieved that 0.1% chance for instance.
 * List of minions, by tavern tier
 * Turn counter
 
+![bg last opponent info](https://i.imgur.com/tYull3z.png)
+
 ### Second-screen app
 
 app that can be brought up with hotkeys, or left visible on a second screen
 * Hero selection screen: show the above stats for all offered heroes
+
+![bg hero selection](https://i.imgur.com/2C78qgx.png)
+
 * During match: 
   * all opponents with last known board, current tavern tier, tavern upgrade timings, triples since last encounter.
   * icon to identify quickly the last opponent
   * battle simulation results
   * face-offs with each opponent
+
+![bg in-game](https://i.imgur.com/HqYYKBG.png)
+
 * After match: post-match stats
   * HP over turn graph for each hero
   * Combat winrate for main hero (+ comparison with community average for the hero)
   * Warband total stats over turn for main hero (+ comparison with community average for the hero)
   * Composition by tribe over turn
   * Various stats on the run (coins wasted, rerolls, triples, etc.)
+
+![bg post-match stats](https://i.imgur.com/YqgGF7M.png)
 
 
 # Duels
