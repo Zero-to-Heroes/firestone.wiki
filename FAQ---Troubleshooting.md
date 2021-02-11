@@ -1,9 +1,11 @@
 ### Table of Contents
 
+- [Table of Contents](#table-of-contents)
 - [Firestone doesn't work](#firestone-doesn-t-work)
   * [If you can't launch Firestone on the desktop](#if-you-can-t-launch-firestone-on-the-desktop)
   * [If the Firestone "loading" window doesn't open when launching HS](#if-the-firestone--loading--window-doesn-t-open-when-launching-hs)
   * [If the Firestone loading window opens with HS, but there is no deck tracker](#if-the-firestone-loading-window-opens-with-hs--but-there-is-no-deck-tracker)
+  * [The decktracker used to be here, but now it disappeared!](#the-decktracker-used-to-be-here--but-now-it-disappeared-)
   * [One more thing to check](#one-more-thing-to-check)
   * [My mouse cursor disappears](#my-mouse-cursor-disappears)
 - [My collection isn't synchronized](#my-collection-isn-t-synchronized)
