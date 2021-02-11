@@ -1,6 +1,5 @@
 ### Table of Contents
 
-- [Table of Contents](#table-of-contents)
 - [Firestone doesn't work](#firestone-doesn-t-work)
   * [If you can't launch Firestone on the desktop](#if-you-can-t-launch-firestone-on-the-desktop)
   * [If the Firestone "loading" window doesn't open when launching HS](#if-the-firestone--loading--window-doesn-t-open-when-launching-hs)
