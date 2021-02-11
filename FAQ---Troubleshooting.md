@@ -1,3 +1,18 @@
+### Table of Contents
+
+- [Firestone doesn't work](#firestone-doesn-t-work)
+  * [If you can't launch Firestone on the desktop](#if-you-can-t-launch-firestone-on-the-desktop)
+  * [If the Firestone "loading" window doesn't open when launching HS](#if-the-firestone--loading--window-doesn-t-open-when-launching-hs)
+  * [If the Firestone loading window opens with HS, but there is no deck tracker](#if-the-firestone-loading-window-opens-with-hs--but-there-is-no-deck-tracker)
+  * [One more thing to check](#one-more-thing-to-check)
+  * [My mouse cursor disappears](#my-mouse-cursor-disappears)
+- [My collection isn't synchronized](#my-collection-isn-t-synchronized)
+- [My deck isn't tracked in Dungeon Run adventures (like Tombs of Terror)](#my-deck-isn-t-tracked-in-dungeon-run-adventures--like-tombs-of-terror-)
+- [Adventure random decks are not tracked](#adventure-random-decks-are-not-tracked)
+- [My decklist isn't tracked in Friendly games](#my-decklist-isn-t-tracked-in-friendly-games)
+- [My anti-virus flags Firestone as a malware](#my-anti-virus-flags-firestone-as-a-malware)
+- [Hearthstone lags](#hearthstone-lags)
+
 ### Firestone doesn't work 
 
 #### If you can't launch Firestone on the desktop
