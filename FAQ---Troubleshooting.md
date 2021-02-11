@@ -36,6 +36,10 @@ If there is a `Decks.log` file in the logs repo, but you still don't have a deck
 
 If this doesn't work, try resetting your settings (there is a button in the General tab of the settings panel). Be careful, this will reset ALL your settings, including your Twitch login details, so you might have to go through the various tabs to make sure the app is configured in the way you want it to be.
 
+#### The decktracker used to be here, but now it disappeared!
+
+For some mysterious reasons, the tracker sometimes goes off-screen, and the app fails to detect that it should be brought back in view. You can use the "Reset positions" button on the Decktracker settings to fix this.
+
 #### One more thing to check
 
 Check that your in-game clock indicates the correct time. I've seen a few cases where the game clock would not report the correct time, as in https://eu.forums.blizzard.com/en/hearthstone/t/in-game-clock-bug/3943. This causes the app to not behave properly.  
