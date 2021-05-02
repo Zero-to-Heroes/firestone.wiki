@@ -1,5 +1,18 @@
 ### Table of Contents
 
+- [I can't see my lifetime packs / my collection is not synchronized](#i-can-t-see-my-lifetime-packs---my-collection-is-not-synchronized)
+- [The decktracker doesn't appear / Firestone](#the-decktracker-doesn-t-appear---firestone)
+- [Nothing happens when I launch the app / I have a blank screen / the "loading the goods" message never disappears](#nothing-happens-when-i-launch-the-app---i-have-a-blank-screen---the--loading-the-goods--message-never-disappears)
+- [The decktracker doesn't recognize my deck](#the-decktracker-doesn-t-recognize-my-deck)
+- [If you can't launch Firestone on the desktop](#if-you-can-t-launch-firestone-on-the-desktop)
+- [The decktracker used to be here, but now it disappeared!](#the-decktracker-used-to-be-here--but-now-it-disappeared-)
+  * [One more thing to check](#one-more-thing-to-check)
+- [My deck isn't tracked in Dungeon Run adventures (like Tombs of Terror)](#my-deck-isn-t-tracked-in-dungeon-run-adventures--like-tombs-of-terror-)
+- [Adventure random decks are not tracked](#adventure-random-decks-are-not-tracked)
+- [My decklist isn't tracked in Friendly games](#my-decklist-isn-t-tracked-in-friendly-games)
+- [My anti-virus flags Firestone as a malware](#my-anti-virus-flags-firestone-as-a-malware)
+- [Hearthstone lags](#hearthstone-lags)
+
 ### I can't see my lifetime packs / my collection is not synchronized
 
 This usually happens when the app can't access the game's memory. Running Firestone as admin usually solves the issue (you might have to restart Overwolf and/or HS).
