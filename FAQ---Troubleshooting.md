@@ -1,7 +1,7 @@
 ### Table of Contents
 
 - [I can't see my lifetime packs / my collection is not synchronized](#i-can-t-see-my-lifetime-packs---my-collection-is-not-synchronized)
-- [The decktracker doesn't appear / Firestone](#the-decktracker-doesn-t-appear---firestone)
+- [The decktracker doesn't appear](#the-decktracker-doesn-t-appear---firestone)
 - [Nothing happens when I launch the app / I have a blank screen / the "loading the goods" message never disappears](#nothing-happens-when-i-launch-the-app---i-have-a-blank-screen---the--loading-the-goods--message-never-disappears)
 - [The decktracker doesn't recognize my deck](#the-decktracker-doesn-t-recognize-my-deck)
 - [If you can't launch Firestone on the desktop](#if-you-can-t-launch-firestone-on-the-desktop)
@@ -17,9 +17,11 @@
 
 This usually happens when the app can't access the game's memory. Running Firestone as admin usually solves the issue (you might have to restart Overwolf and/or HS).
 
-### The decktracker doesn't appear / Firestone 
+### The decktracker doesn't appear
 
 This usually means the Overwolf overlay is disabled for Hearthstone. The first step is to check (and enable, if it's off) the overlay for Hearthstone in the Game Settings, as described here: https://support.overwolf.com/support/solutions/articles/9000178795-overwolf-game-settings
+
+Another possibiliy: for some mysterious reasons, the tracker sometimes goes off-screen, and the app fails to detect that it should be brought back in view. You can use the "Reset positions" button on the Decktracker settings to fix this.
 
 ### Nothing happens when I launch the app / I have a blank screen / the "loading the goods" message never disappears
 
@@ -39,10 +41,6 @@ Meaning Hearthstone (HS) is not running, and nothing happens when you double cli
 
 In that case, you will have to create a log zip and send it to me manually (on Discord for instance).  
 To create the zip, please have a look there: https://support.overwolf.com/en/support/solutions/articles/9000176827-how-to-get-your-overwolf-logs
-
-### The decktracker used to be here, but now it disappeared!
-
-For some mysterious reasons, the tracker sometimes goes off-screen, and the app fails to detect that it should be brought back in view. You can use the "Reset positions" button on the Decktracker settings to fix this.
 
 ### One more thing to check
 
