@@ -1,3 +1,9 @@
+- [What is it?](#what-is-it-)
+- [Limitations](#limitations)
+  * [When I hit "Simulate" several times in a row it gives a different result every time!](#when-i-hit--simulate--several-times-in-a-row-it-gives-a-different-result-every-time-)
+  * [Known bugs / missing features](#known-bugs---missing-features)
+- [Premium-only?](#premium-only-)
+
 # What is it?
 
 After a battle or after the game, you can now head to the "Battles" tab view all your past battles. There, you can reorder the minions on your (or your opponent's) board, and re-trigger a simulation to help you find out what the optimal placement would have been.  
