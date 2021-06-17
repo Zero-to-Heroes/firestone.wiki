@@ -2,7 +2,7 @@
 - [Limitations](#limitations)
   * [When I hit "Simulate" several times in a row it gives a different result every time!](#when-i-hit--simulate--several-times-in-a-row-it-gives-a-different-result-every-time-)
   * [Known bugs / missing features](#known-bugs---missing-features)
-- [Premium-only?](#premium-only-)
+- [Premium-only?](#premium-only)
 
 # What is it?
 
