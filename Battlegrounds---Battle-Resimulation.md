@@ -2,7 +2,6 @@
 - [Limitations](#limitations)
   * [When I hit "Simulate" several times in a row it gives a different result every time!](#when-i-hit--simulate--several-times-in-a-row-it-gives-a-different-result-every-time-)
   * [Known bugs / missing features](#known-bugs---missing-features)
-- [Premium-only?](#premium-only)
 
 # What is it?
 
@@ -25,10 +24,3 @@ Hero powers are not handled yet. This means that for targeted hero powers, like 
 Al'akir's hero power is also not properly supported yet. The simulator assumes that the divine shield + windfury info comes from the board state itself, so if you move your leftmost minion the buff will be reapplied. I plan on solving this in a future update.
 
 There is for now no way to set the number of simulations (it is always 10,000). This as well might be added in a future update.
-
-# Premium-only?
-
-Each month there are more and more of you who kindly choose to support me, and I wanted to do something for them. Also, having more subscribers mean that I'm less dependent on ad revenues, which is always a good thing :)  
-
-I've been wondering for a while about what kind of feature would be a good fit for premium subscribers. I didn't want to restrict the access to the data itself, which is why all the stats are free on Firestone.  
-This particular feature seemed like a good experiment: the data is interesting, but not vital, which is exactly what I'm looking for :)
