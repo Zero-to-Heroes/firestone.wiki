@@ -29,6 +29,8 @@ Some ISP / routers / countries (!) seem to block requests to Amazon's storage. P
 
 If you get an error, this means that there is an issue with your router / ISP / VPN that blocks access to AWS.
 
+One thing you can try is check whether parental control is active at any level, as it's a known cause for this issue.
+
 ### The decktracker doesn't recognize my deck
 
 Please check whether you have a `Decks.log` file in your <Hearthstone install folder>/Log directory (by default, HS is installed in C:\Program Files (x86)). If this is missing, try to simply reboot HS, as sometimes the logs need a reboot to activate the first time.
