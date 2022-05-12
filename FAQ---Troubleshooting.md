@@ -1,5 +1,6 @@
 ## Checklist
 
+* (Especially after a new patch) Close HS, close Firestone, restart Firestone, restart HS. This will force the app update (updating while the game is running does not always work well)
 * Check that the Overwolf overlay is enabled: https://support.overwolf.com/support/solutions/articles/9000178795-overwolf-game-settings
 * Run Firestone as admin (you'll have to close Overwolf and reopen it afterwards)
 * Check whether you have a `Decks.log` file in your <Hearthstone install folder>/Log directory. If not, reboot HS
