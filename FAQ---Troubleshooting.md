@@ -3,8 +3,8 @@
 * (Especially after a new patch) Close HS, close Firestone, restart Firestone, restart HS. This will force the app update (updating while the game is running does not always work well)
 * Check that the Overwolf overlay is enabled: https://support.overwolf.com/support/solutions/articles/9000178795-overwolf-game-settings
 * Run Firestone as admin (you'll have to close Overwolf and reopen it afterwards)
-* Check whether you have a `Decks.log` file in your <Hearthstone install folder>/Log directory. If not, reboot HS
-* Check if you can access https://static.zerotoheroes.com/hearthstone/jsoncards/cards_enUS.json from your browser. If not, this means that there is an issue with your router / ISP / VPN that blocks access to AWS. Parental control is also known cause for this issue.
+* Check (while HS is running) whether you have a `Decks.log` file in your <Hearthstone install folder>/Log directory. If not, reboot HS
+* Check if you can access https://static.zerotoheroes.com/hearthstone/jsoncards/cards_enUS.json from your browser. If not, this means that there is an issue with your router / ISP / VPN that blocks access to AWS. Parental control is also known cause for this issue. **IMPORTANT**: this seems to be a more a more prevalent cause of issue recently, so please check your parental control settings (also with your ISP), and whitelist https://static.zerotoheroes.com and https://static.firestoneapp.com 
 * Check if you can launch Firestone on the desktop (meaning when HS is not running). If nothing happens, please create a log zip and send it to me manually (on Discord for instance). See https://support.overwolf.com/en/support/solutions/articles/9000176827-how-to-get-your-overwolf-logs
 * Check that your in-game clock indicates the correct time. This can happen if your system time is not configured properly, typically the "Adjust for daylight saving time automatically" option is deactivated
 * If everything fails, and if your game is installed under C:\Program Files or C:\Program Files (x86), try moving the game to another folder. These folders are protected and might cause some issue when the app tries to read the game's information
