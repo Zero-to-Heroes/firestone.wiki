@@ -8,3 +8,13 @@
 * Check if you can launch Firestone on the desktop (meaning when HS is not running). If nothing happens, please create a log zip and send it to me manually (on Discord for instance). See https://support.overwolf.com/en/support/solutions/articles/9000176827-how-to-get-your-overwolf-logs
 * Check that your in-game clock indicates the correct time. This can happen if your system time is not configured properly, typically the "Adjust for daylight saving time automatically" option is deactivated
 * If everything fails, and if your game is installed under C:\Program Files or C:\Program Files (x86), try moving the game to another folder. These folders are protected and might cause some issue when the app tries to read the game's information
+
+## Run as admin
+
+A bit more details on all the steps needed to run as admin:  
+* Close HS
+* Close Overwolf
+* Change Firestone and/or Overwolf shortcuts to "run as admin"
+![image](https://user-images.githubusercontent.com/7889624/174729070-a0a5fcf0-c26f-44c7-8622-713c05d42a84.png)
+* Restart Overwolf
+* Then you can restart HS
