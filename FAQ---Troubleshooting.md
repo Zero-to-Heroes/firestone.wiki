@@ -18,3 +18,9 @@ A bit more details on all the steps needed to run as admin:
 ![image](https://user-images.githubusercontent.com/7889624/174729070-a0a5fcf0-c26f-44c7-8622-713c05d42a84.png)
 * Restart Overwolf
 * Then you can restart HS
+
+## Other more specific issues
+
+### Virgin media
+
+If you're using Virgin Media to connect (at least from the UK), it looks like "Virgin media child safe" could prevent access to some data that Firestone needs to work. I have no idea why that is so, but deactivating it seems to solve the issue.
