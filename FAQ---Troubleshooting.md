@@ -24,3 +24,9 @@ A bit more details on all the steps needed to run as admin:
 ### Virgin media
 
 If you're using Virgin Media to connect (at least from the UK), it looks like "Virgin media child safe" could prevent access to some data that Firestone needs to work. I have no idea why that is so, but deactivating it seems to solve the issue.
+
+### Other things to try
+
+From another user who had the same issue:
+
+> None of the things you listed were an issue, but my partner figured out what was wrong and I wanted to send it to you to help others with the same issue if all other things do not work. He had me change network adapter DNS settings to Google's DNS [Primary 8.8.8.8 and Secondary 8.8.4.4]. 
