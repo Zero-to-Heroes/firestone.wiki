@@ -30,3 +30,13 @@ If you're using Virgin Media to connect (at least from the UK), it looks like "V
 From another user who had the same issue:
 
 > None of the things you listed were an issue, but my partner figured out what was wrong and I wanted to send it to you to help others with the same issue if all other things do not work. He had me change network adapter DNS settings to Google's DNS [Primary 8.8.8.8 and Secondary 8.8.4.4]. 
+
+More detailed instructions:
+
+1. Control Panel\Network and Internet\Network Connections
+2. Right Click on the type of connection you use
+3. Find "Internet Protocol Version 4 (TCP/IPv4)" under "This connection uses the following items"
+4. Click Properties
+5. Select Use the following DNS Server
+6. Set to 8.8.8.8 (Google) 
+7. Close and open Firestone. 
