@@ -21,9 +21,11 @@ A bit more details on all the steps needed to run as admin:
 
 ## Other more specific issues
 
-### Virgin media
+### Virgin media, Web Safe
 
 If you're using Virgin Media to connect (at least from the UK), it looks like "Virgin media child safe" could prevent access to some data that Firestone needs to work. I have no idea why that is so, but deactivating it seems to solve the issue.
+
+There have been other similar issues with Web Safe, and adding an exception for static.zerotoheroes.com seems to do the trick.
 
 ### Other things to try
 
