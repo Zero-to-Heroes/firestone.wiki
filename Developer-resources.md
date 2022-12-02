@@ -10,5 +10,14 @@ A few placeholders used at various places in the APIs:
 ## Battlegrounds
 
 * Hero stats: https://static.zerotoheroes.com/api/bgs/heroes/bgs-global-stats-%tribeSuffix%-%timeSuffix%.gz.json
+    * https://github.com/Zero-to-Heroes/cron-build-bgs-hero-stats
 * Perfect games: https://static.zerotoheroes.com/api/bgs-perfect-games.json
+    * https://github.com/Zero-to-Heroes/trigger-publish-bgs-perfect-game
 * Quest stats: https://static.zerotoheroes.com/api/bgs/quests/bgs-global-stats-%timeSuffix%.gz.json
+    * https://github.com/Zero-to-Heroes/cron-build-bgs-hero-stats
+
+## Duels
+
+* Hero / hero power / signature treasure: https://static.zerotoheroes.com/api/duels/duels-global-stats-hero-class-%mmr%-%date%.gz.json
+* High-wins decks: https://static.zerotoheroes.com/api/duels/duels-global-stats-hero-class-decks.gz.json
+* Buckets: https://static.zerotoheroes.com/api/duels/duels-buckets.gz.json
