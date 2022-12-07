@@ -7,6 +7,11 @@ A few placeholders used at various places in the APIs:
 * %timeSuffix% can be replaced by 'all-time', 'past-three', 'past-seven' or 'last-patch' to get data for different time periods
 * %tribeSuffix% is either 'all-tribes' (recommended), or a combination of five tribes, separated by a hyphen (-), and using the tribe id as defined in https://github.com/Zero-to-Heroes/hs-reference-data/blob/master/src/enums/race.ts (but the sample size is usually too small)
 
+## General
+
+* All cards: https://static.firestoneapp.com/data/cards/cards_enUS.gz.json
+    * Other languages are also accessible by replacing enUS with a language code supported by HS
+
 ## Battlegrounds
 
 * Hero stats: https://static.zerotoheroes.com/api/bgs/heroes/bgs-global-stats-%tribeSuffix%-%timeSuffix%.gz.json
