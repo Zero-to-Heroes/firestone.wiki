@@ -2,7 +2,7 @@ WARNING: modding Hearthstone is against the game's Terms of Services and could g
 
 # Important
 
-You will need to 
+You will need to use tehe "Refresh Engine" button every time a new Hearthstone client patch is downloaded. The client uses a special version of the libraries that prevents the mods engine from working, and that button replaces them with their standard version.
 
 # How to mod
 
