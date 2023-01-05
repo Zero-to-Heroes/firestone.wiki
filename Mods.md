@@ -4,11 +4,17 @@ WARNING: modding Hearthstone is against the game's Terms of Services and could g
 
 You will need to use tehe "Refresh Engine" button every time a new Hearthstone client patch is downloaded. The client uses a special version of the libraries that prevents the mods engine from working, and that button replaces them with their standard version.
 
-# How to mod
+# Installing mods
 
-[MelonLoader](https://melonwiki.xyz) is a pretty easy way to install Mods to add features to the game. Just install it, then you can add / develop your own mods.
+First, you will need to enable mods support inside Firestone from the Settings > General > Mods section (the game needs to be closed for this).
 
-It is also advised to add the libs your mod depends on to the "UserLibs" folder, as every .dll listed in the "Mods" folder will be listed as a plugin inside the app.
+You should follow each mod's specific instructions, but the gist is:  
+* Copy the mod main file to the `Hearthstone/Mods` folder
+* Copy the mod dependencies to the `Hearthstone/UserLibs` folder
+
+Then restart the game. 
+
+NOTE: once mods are activated, you will see a console starting up at the same time at the game. This simply contains some logs for mods, and will be removed in future iterations.
 
 # Known mods
 
@@ -16,3 +22,12 @@ WARNING: these mods are created and maintained by the community, so I can't offe
 And as mentioned above, modding HS is against the game's ToS, so I am not endorsing any of them. However, I have personally reviewed them, and think that what they do is "safe" and shouldn't risk you a ban (but, see the warning at the top of the page).
 
 * [AutoSquelch](https://github.com/sebastientromp/hs-melon-auto-squelch). Never see your opponent's emotes.
+
+# Developing mods
+
+Firestone ships with an integrated version of [MelonLoader](https://melonwiki.xyz) (on the beta build only). It is a pretty easy way to install Mods to add features to the game.  
+You can also install MelonLoader yourself. 
+
+See the MelonLoader documentation for developing Melon Mods, or look at existing mods. Or ping me on [Discord](https://discord.gg/FhEHn8w)
+
+Hearthstone- and Firestone-specific capabilities (like knowing the deck state of both players) will be available later on for you to use in your mods. So you could in theory build a fully integrated tracker :)
