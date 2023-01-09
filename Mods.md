@@ -22,6 +22,7 @@ WARNING: these mods are created and maintained by the community, so I can't offe
 And as mentioned above, modding HS is against the game's ToS, so I am not endorsing any of them. However, I have personally reviewed them, and think that what they do is "safe" and shouldn't risk you a ban (but, see the warning at the top of the page).
 
 * [AutoSquelch](https://github.com/sebastientromp/hs-melon-auto-squelch). Never see your opponent's emotes.
+* [Hide Mercenary Emote](https://github.com/sebastientromp/hs-melon-hide-mercenary-emotes). Remove the lines / bubbles said by some mercs (e.g. Diamond portraits)
 
 # Developing mods
 
