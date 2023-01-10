@@ -23,6 +23,7 @@ And as mentioned above, modding HS is against the game's ToS, so I am not endors
 
 * [AutoSquelch](https://github.com/sebastientromp/hs-melon-auto-squelch). Never see your opponent's emotes.
 * [Hide Mercenary Emote](https://github.com/sebastientromp/hs-melon-hide-mercenary-emotes). Remove the lines / bubbles said by some mercs (e.g. Diamond portraits)
+* [Show Collection Exact Card Count](https://github.com/sebastientromp/hs-melon-show-collection-exact-card-count). Replace the "9+" in your collection with the exact card count
 
 # Developing mods
 
