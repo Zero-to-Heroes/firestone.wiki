@@ -26,6 +26,7 @@ And as mentioned above, modding HS is against the game's ToS, so I am not endors
 * [Show Collection Exact Card Count](https://github.com/sebastientromp/hs-melon-show-collection-exact-card-count). Replace the "9+" in your collection with the exact card count
 * [Random Mercenary Skin](https://github.com/sebastientromp/hs-melon-random-mercenary-skin). Picks a random skin (from the ones you have unlocked in game) for your mercs
 * [Random Battlegrounds Hero Skin](https://github.com/sebastientromp/hs-melon-random-battlegrounds-skin). Picks a random skin (from the ones you have unlocked in game) for your Battlegrounds hero
+* [Random Battlegrounds Strike](https://github.com/sebastientromp/hs-melon-random-battlegrounds-strike). Picks a random strike(from the ones you have unlocked in game) at the start of each BG game
 * [Increase Animation Speed vs AI](https://github.com/sebastientromp/hs-melon-increase-game-speed-vs-ai). Makes the animation at 4x speed when playing against the AI. WARNING: caution when using this mod, as increasing the game speed (even against the AI) might be frowned upon by Blizzard
 
 # Developing mods
@@ -36,3 +37,9 @@ You can also install MelonLoader yourself.
 See the MelonLoader documentation for developing Melon Mods, or look at existing mods. Or ping me on [Discord](https://discord.gg/FhEHn8w)
 
 Hearthstone- and Firestone-specific capabilities (like knowing the deck state of both players) will be available later on for you to use in your mods. So you could in theory build a fully integrated tracker :)
+
+## Mods that are definitely not OK
+
+* Mods that give you an unfair advantage / cheating
+* Mods that give you access to cosmetics that you haven't unlocked
+* More generally, any mod that gives you access to some things which you should otherwise buy with in-game resources or real currency
