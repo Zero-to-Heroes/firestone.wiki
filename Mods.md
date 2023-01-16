@@ -27,7 +27,8 @@ And as mentioned above, modding HS is against the game's ToS, so I am not endors
 * [Random Mercenary Skin](https://github.com/sebastientromp/hs-melon-random-mercenary-skin). Picks a random skin (from the ones you have unlocked in game) for your mercs
 * [Random Battlegrounds Bob Skin](https://github.com/sebastientromp/hs-melon-random-battlegrounds-bob-skin). Picks a random skin (from the ones you have unlocked in game) for your Battlegrounds bartender
 * [Random Battlegrounds Hero Skin](https://github.com/sebastientromp/hs-melon-random-battlegrounds-skin). Picks a random skin (from the ones you have unlocked in game) for your Battlegrounds hero
-* [Random Battlegrounds Strike](https://github.com/sebastientromp/hs-melon-random-battlegrounds-strike). Picks a random strike(from the ones you have unlocked in game) at the start of each BG game
+* [Random Battlegrounds Strike](https://github.com/sebastientromp/hs-melon-random-battlegrounds-strike). Picks a random strike (from the ones you have unlocked in game) at the start of each BG game
+* [Random Battlegrounds Board](https://github.com/sebastientromp/hs-melon-random-battlegrounds-board). Picks a random board (from the ones you have unlocked in game) at the start of each BG game
 * [Increase Animation Speed vs AI](https://github.com/sebastientromp/hs-melon-increase-game-speed-vs-ai). Makes the animation at 4x speed when playing against the AI. WARNING: caution when using this mod, as increasing the game speed (even against the AI) might be frowned upon by Blizzard
 
 # Developing mods
