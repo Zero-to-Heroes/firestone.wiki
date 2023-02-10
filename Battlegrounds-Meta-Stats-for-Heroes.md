@@ -62,5 +62,5 @@ They work in a similar fashion. If you are interested in having the details let 
 
 # Conclusion
 
-What do you think? Is this a valid way to proceed? How would you improve it?  
+❓ What do you think? Is this a valid way to proceed? How would you improve it?  
 Don't hesitate to reach me on Discord for any question / suggestion (link is on the repo's README.md).
