@@ -60,6 +60,19 @@ The downsides are:
 
 They work in a similar fashion. If you are interested in having the details let me know, and I will add the info here. But the general philosophy is the same.
 
+## True rank
+
+I've been looking for a way to integrate the sample size into the average position stat (because the fewer games you have for a hero, the less reliable the stat is).  
+By default, the app will now show you the "True Rank" of each hero, which is:
+
+```
+trueRank = averagePosition + 3 * standardError
+```
+where
+```
+standardError = standardDeviation / sqrt(sampleSize)
+```
+
 # Conclusion
 
 ❓ What do you think? Is this a valid way to proceed? How would you improve it?  
