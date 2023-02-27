@@ -17,7 +17,7 @@ A bit more details on all the steps needed to run as admin:
 * Close Overwolf
 * Change Firestone and/or Overwolf shortcuts to "run as admin"
 ![image](https://user-images.githubusercontent.com/7889624/174729070-a0a5fcf0-c26f-44c7-8622-713c05d42a84.png)
-* Restart Overwolf
+* Restart Overwolf (some users had to restart their full computer)
 * Then you can restart HS
 
 ## Other more specific issues
