@@ -9,5 +9,5 @@ The first option I will explore is to offer a real premium plan. Today, you can 
 My guideline for now will be: data that you (the users) provide should stay free. So I want to limit the features to Quality of Life things, or features that require some advanced processing.   
 
 Options:  
-- Move the BG hero selection overlay to premium-only. The information is already available in the BG window (that you can bring up with Alt + B), and overlaying the information on the hero selection screen is just convenience.  
+- Move the BG hero selection overlay and hero tier information to premium-only. The information is already available in the BG window (that you can bring up with Alt + B), and overlaying the information on the hero selection screen is just convenience.  
 - ...
