@@ -10,4 +10,4 @@ My guideline for now will be: data that you (the users) provide should stay free
 
 Options:  
 - Move the BG hero selection overlay and hero tier information to premium-only. The information is already available in the BG window (that you can bring up with Alt + B), and overlaying the information on the hero selection screen is just convenience.  
-- ...
+- Same for BG achievements info
