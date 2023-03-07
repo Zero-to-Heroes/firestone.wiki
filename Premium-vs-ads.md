@@ -1,4 +1,4 @@
-The digital ads revenue model is starting to show its limits. In April, ad revenues for Firestone per (non-subscribed) user will roughly be 0.25% of what it was in 2022. This means that the current business model is not viable for me anymore, and forces me to rethink how Firestone generates revenue (or stop working on it full-time).
+The digital ads revenue model is starting to show its limits. In April, ad revenues for Firestone per (non-subscribed) user will roughly be 25% of what it was in 2022. This means that the current business model is not viable for me anymore, and forces me to rethink how Firestone generates revenue (or stop working on it full-time).
 
 IMPORTANT: everything that is listed below may change, this is just me exploring options.
 
