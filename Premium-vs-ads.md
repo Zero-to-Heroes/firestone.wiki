@@ -1,6 +1,18 @@
 The digital ads revenue model is starting to show its limits. In April, ad revenues for Firestone per (non-subscribed) user will roughly be 25% of what it was in 2022. This means that the current business model is not viable for me anymore, and forces me to rethink how Firestone generates revenue (or stop working on it full-time).
 
-IMPORTANT: everything that is listed below may change, this is just me exploring options.
+## Second ad space
+
+The space to the right of the app's main window used to contain a single ad space at the bottom, with room at the top for more information. On many screens, nothing was shown there at all.  
+The right column will now contain another ad space. This lets me rework the app in the following way:  
+- for free users, the right side of the app is now dedicated to ads
+- for premium users, the right side will now be fully available to display information, and if there is no information at all, it will be collapsed to give more room to the main content.
+
+<img src="https://user-images.githubusercontent.com/7889624/226454019-4e1d82b0-eaba-4c8a-87f1-472201f04347.png"  width="600">
+
+I think it is not too bad. Most of the information that used to be there can be seen it via other (though less convenient) means directly from the app as well. As for the information that is now exclusive to premium users, I feel that it's usually not vital information, but rather nice-to-have bonuses (like the cards history).
+
+As usual, I'm open to feedback, so let me know what you think on [Discord](https://discord.gg/FhEHn8w)
+
 
 ## Real premium plan
 
@@ -56,16 +68,3 @@ The following features are only available to premium users, starting version 11.
 - See your detailed cards and packs history
 
 <img src="https://user-images.githubusercontent.com/7889624/226453238-13cd80d9-9aed-44d1-9286-53573600544e.png"  width="600">
-
-## Second ad space
-
-The space to the right of the app's main window used to contain a single ad space at the bottom, with room at the top for more information. On many screens, nothing was shown there at all.  
-The right column will now contain another ad space. This lets me rework the app in the following way:  
-- for free users, the right side of the app is now dedicated to ads
-- for premium users, the right side will now be fully available to display information, and if there is no information at all, it will be collapsed to give more room to the main content.
-
-<img src="https://user-images.githubusercontent.com/7889624/226454019-4e1d82b0-eaba-4c8a-87f1-472201f04347.png"  width="600">
-
-I think it is not too bad. Most of the information that used to be there can be seen it via other (though less convenient) means directly from the app as well. As for the information that is now exclusive to premium users, I feel that it's usually not vital information, but rather nice-to-have bonuses (like the cards history).
-
-As usual, I'm open to feedback, so let me know what you think on [Discord](https://discord.gg/FhEHn8w)
