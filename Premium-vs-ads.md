@@ -32,6 +32,10 @@ The following features are only available to premium users, starting version 11.
 
 <img src="https://user-images.githubusercontent.com/7889624/226450640-ffb2d686-b1de-4633-944a-69b0f8f983df.png"  width="600">
 
+- Quickly see all the heroes information by pressing "Tab" while in the lobby
+
+<img src="https://user-images.githubusercontent.com/7889624/226672120-67ec0fb1-2f19-4fa8-8d3b-56773c7ff312.png"  width="600">
+
 - See the tier list and MMR / tribes filter on the BG window during hero selection (you need to go to the app's main window to get the info otherwise)
 
 <img src="https://user-images.githubusercontent.com/7889624/226657746-227867a6-e235-4d02-86aa-7b39996621ef.png"  width="600">
