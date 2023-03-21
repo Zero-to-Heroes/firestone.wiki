@@ -1,6 +1,6 @@
 The digital ads revenue model is starting to show its limits. In April, ad revenues for Firestone per (non-subscribed) user will roughly be 25% of what it was in 2022. This means that the current business model is not viable for me anymore, and forces me to rethink how Firestone generates revenue (or stop working on it full-time).
 
-## Second ad space
+## Second ad space for free users
 
 The space to the right of the app's main window used to contain a single ad space at the bottom, with room at the top for more information. On many screens, nothing was shown there at all.  
 The right column will now contain another ad space. This lets me rework the app in the following way:  
@@ -16,28 +16,26 @@ As usual, I'm open to feedback, so let me know what you think on [Discord](https
 
 ## Real premium plan
 
-The first option I will explore is to offer a real premium plan. Today, you can subscribe for $3 / month to support me and remove the ads. I want to move the price to $5 / month, and offer real features to premium subscribers.
+As for the features that will be premium-only, I'm still thinking about it. 
 
-As for the features that will be premium-only, I'm still thinking about it. Pure QoL features are a good candidate (like showing things in the overlay that you can access otherwise). As much as possible, I want to keep the data (that you, the community, provide) free. There might be paid features around the data if they require some more advanced processing, but basic stats should stay free.
+The additional ad space for free users means that any information that used to be in the sidebar is now premium-exclusive. In most cases, this was QoL, nice to have stats / information that is not critical to using the product, so I think that giving this to users who financially support the app is ok.
+
+Pure QoL features are good candidates (like showing things in the overlay that you can access otherwise). As much as possible, I want to keep the data (that you, the community, provide) free. There might be paid features around the data if they require some more advanced processing, but basic stats should stay free.
+
+
 
 
 ### Premium features
 
-The following features are only available to premium users, starting version 11.0:  
+The following features are only available to premium users, starting version 11.0
+
+#### Battlegrounds
 
 - BG hero selection overlay and hero tier information to premium-only. The information is already available in the BG window (that you can bring up with Alt + B), and overlaying the information on the hero selection screen is just convenience.  
 
 <img src="https://user-images.githubusercontent.com/7889624/226450640-ffb2d686-b1de-4633-944a-69b0f8f983df.png"  width="600">
 
 - The ability to use a remote battle simulator. This is mostly useful if the local simulation causes some lag on your machine, as getting the results from the remote simulator is slower than running the sim locally.
-
-- See the deck overview as well as the last replays for that deck, directly on the deck page
-
-<img src="https://user-images.githubusercontent.com/7889624/226451140-89c5a319-fbcf-4c2b-b502-289e0ee74276.png"  width="600">
-
-- More comfortable view for the Deckbuilder, which can now take the whole app space
-
-<img src="https://user-images.githubusercontent.com/7889624/226451591-6b9e3ac1-93c5-4e73-adc1-5d21309dcbde.png"  width="600">
 
 - Tier list summary on the BG heroes page (even if you change the hero sorting 
 
@@ -47,9 +45,23 @@ The following features are only available to premium users, starting version 11.
 
 <img src="https://user-images.githubusercontent.com/7889624/226452046-0aba893f-fd77-4d71-a312-bf311f0fd302.png"  width="600">
 
+#### Constructed
+
+- See the deck overview as well as the last replays for that deck, directly on the deck page
+
+<img src="https://user-images.githubusercontent.com/7889624/226451140-89c5a319-fbcf-4c2b-b502-289e0ee74276.png"  width="600">
+
+- More comfortable view for the Deckbuilder, which can now take the whole app space
+
+<img src="https://user-images.githubusercontent.com/7889624/226451591-6b9e3ac1-93c5-4e73-adc1-5d21309dcbde.png"  width="600">
+
+#### Mercenaries
+
 - More room on the Mercenaries page, to show all the Coins columns by default
 
 <img src="https://user-images.githubusercontent.com/7889624/226452317-4189fed4-356f-47f5-95e9-708909a5de05.png"  width="600">
+
+#### Duels
 
 - Stats summary aggregated over all your Duels runs
 
@@ -59,13 +71,19 @@ The following features are only available to premium users, starting version 11.
 
 <img src="https://user-images.githubusercontent.com/7889624/226452728-49609b97-7b7a-42b2-a25d-332d92393113.png"  width="600">
 
+#### Arena
+
 - Stats summary aggregated over all your Arena runs
 
 <img src="https://user-images.githubusercontent.com/7889624/226452806-01f291fb-8bec-4ffd-83e5-9cd6f7880846.png"  width="600">
 
+#### Replays
+
 - Detailed recap of any past match's stats in the Replays tab (only for Battlegrounds for now):
 
 <img src="https://user-images.githubusercontent.com/7889624/226453118-8f6cb8bd-6d9e-464f-997b-855dae7e0e98.png"  width="600">
+
+#### Collection
 
 - See your chronological cards and packs history (all-time packs are still available to all users for free)
 
