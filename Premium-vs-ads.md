@@ -29,6 +29,8 @@ The following features are only available to premium users, starting version 11.
 
 <img src="https://user-images.githubusercontent.com/7889624/226450640-ffb2d686-b1de-4633-944a-69b0f8f983df.png"  width="600">
 
+- The ability to use a remote battle simulator. This is mostly useful if the local simulation causes some lag on your machine, as getting the results from the remote simulator is slower than running the sim locally.
+
 - See the deck overview as well as the last replays for that deck, directly on the deck page
 
 <img src="https://user-images.githubusercontent.com/7889624/226451140-89c5a319-fbcf-4c2b-b502-289e0ee74276.png"  width="600">
