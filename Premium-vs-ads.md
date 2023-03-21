@@ -22,9 +22,6 @@ The additional ad space for free users means that any information that used to b
 
 Pure QoL features are good candidates (like showing things in the overlay that you can access otherwise). As much as possible, I want to keep the data (that you, the community, provide) free. There might be paid features around the data if they require some more advanced processing, but basic stats should stay free.
 
-
-
-
 ### Premium features
 
 The following features are only available to premium users, starting version 11.0
@@ -35,9 +32,26 @@ The following features are only available to premium users, starting version 11.
 
 <img src="https://user-images.githubusercontent.com/7889624/226450640-ffb2d686-b1de-4633-944a-69b0f8f983df.png"  width="600">
 
+- See the tier list and MMR / tribes filter on the BG window during hero selection (you need to go to the app's main window to get the info otherwise)
+
+<img src="https://user-images.githubusercontent.com/7889624/226657746-227867a6-e235-4d02-86aa-7b39996621ef.png"  width="600">
+
+- View your win/loss records against all the opponents of the lobby
+
+<img src="https://user-images.githubusercontent.com/7889624/226663955-a491b974-3f7e-4b71-a126-32cc0fd1f4a1.png"  width="800">
+
+- View detailed stats during and at the end of your match
+
+<img src="https://user-images.githubusercontent.com/7889624/226664330-e362b385-fd72-4dc2-90ac-79b342d7957c.png"  width="600">
+
+- See a graph of your winrate odds, fight by fight
+
+<img src="https://user-images.githubusercontent.com/7889624/226668953-d3ab39c3-8eec-48f9-9329-61df208aa309.png"  width="600">
+
+
 - The ability to use a remote battle simulator. This is mostly useful if the local simulation causes some lag on your machine, as getting the results from the remote simulator is slower than running the sim locally.
 
-- Tier list summary on the BG heroes page (even if you change the hero sorting 
+- Tier list summary on the BG heroes page (even if you change the hero sorting)
 
 <img src="https://user-images.githubusercontent.com/7889624/226451893-4f66f3e7-72bd-47d0-a8d5-f1338b6ae357.png"  width="600">
 
