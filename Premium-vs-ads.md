@@ -65,6 +65,6 @@ The following features are only available to premium users, starting version 11.
 
 <img src="https://user-images.githubusercontent.com/7889624/226453118-8f6cb8bd-6d9e-464f-997b-855dae7e0e98.png"  width="600">
 
-- See your detailed cards and packs history
+- See your chronological cards and packs history (all-time packs are still available to all users for free)
 
 <img src="https://user-images.githubusercontent.com/7889624/226453238-13cd80d9-9aed-44d1-9286-53573600544e.png"  width="600">
