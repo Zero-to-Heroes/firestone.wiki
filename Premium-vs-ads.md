@@ -36,6 +36,10 @@ The following features are only available to premium users, starting version 11.
 
 <img src="https://user-images.githubusercontent.com/7889624/226672120-67ec0fb1-2f19-4fa8-8d3b-56773c7ff312.png"  width="600">
 
+- View the strategy tips for your current hero directly in the overlay
+
+<img src="https://user-images.githubusercontent.com/7889624/226881489-d9035458-f616-4e2f-bb11-8111a295b8dd.png"  width="600">
+
 - See the tier list and MMR / tribes filter on the BG window during hero selection (you need to go to the app's main window to get the info otherwise)
 
 <img src="https://user-images.githubusercontent.com/7889624/226657746-227867a6-e235-4d02-86aa-7b39996621ef.png"  width="600">
