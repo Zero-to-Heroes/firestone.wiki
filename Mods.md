@@ -1,4 +1,5 @@
-WARNING: modding Hearthstone is against the game's Terms of Services and could get you banned. So use these at your own risk.
+WARNING: modding Hearthstone is against the game's Terms of Services and could get you banned. So use these at your own risk.  
+WARNING: Firestone Mod Manager is for now only available on the beta version of the app. See https://github.com/Zero-to-Heroes/firestone/blob/master/beta-test.md
 
 # Important
 
