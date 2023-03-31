@@ -26,6 +26,15 @@ Pure QoL features are good candidates (like showing things in the overlay that y
 
 The following features are only available to premium users, starting version 11.0
 
+#### Website
+
+Premium users will have full access to https://www.firestoneapp.gg, which will provide some of the information that is present in the app but directly on the website, to be accessed from everywhere.
+
+<img src="https://user-images.githubusercontent.com/7889624/229134748-04a14ad6-2f78-4be7-96ab-d93c1b7a52c1.png"  width="600">
+
+The following sections are available at the moment:  
+- Battlegrounds: see meta hero stats
+
 #### Battlegrounds
 
 - BG hero selection overlay and hero tier information to premium-only. The information is already available in the BG window (that you can bring up with Alt + B), and overlaying the information on the hero selection screen is just convenience.  
