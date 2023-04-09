@@ -6,6 +6,9 @@
 * Check (while HS is running) whether you have a `Decks.log` file in your <Hearthstone install folder>/Log directory. If not, reboot HS
 * Check if you can access https://static.zerotoheroes.com/hearthstone/jsoncards/cards_enUS.json from your browser. If not, this means that there is an issue with your router / ISP / VPN that blocks access to AWS. Parental control is also known cause for this issue. **IMPORTANT**: this seems to be a more a more prevalent cause of issue recently, so please check your parental control settings (also with your ISP), and whitelist https://static.zerotoheroes.com and https://static.firestoneapp.com 
 * Check if you can launch Firestone on the desktop (meaning when HS is not running). If nothing happens, please create a log zip and send it to me manually (on Discord for instance). See https://support.overwolf.com/en/support/solutions/articles/9000176827-how-to-get-your-overwolf-logs
+* If you can't see some widgets (e.g. you can't see your tracker, but can see the turn at which cards have been drawn in the opponent's hand), it's possible that they have moved off-screen. You can reset (all) widget positions using this button in the settings:
+<img src="https://user-images.githubusercontent.com/7889624/230759454-fa0a45a8-ae97-47f0-a2c9-f1d26cd531a4.png"  width="600">
+
 * If Firestone is flashing / blinking, it could be an issue with a new Lenovo app called LegionZone. Try deactivating it to see if it solve the issue.
 * Check that your in-game clock indicates the correct time. This can happen if your system time is not configured properly, typically the "Adjust for daylight saving time automatically" option is deactivated
 * If everything fails, and if your game is installed under C:\Program Files or C:\Program Files (x86), try moving the game to another folder. These folders are protected and might cause some issue when the app tries to read the game's information
