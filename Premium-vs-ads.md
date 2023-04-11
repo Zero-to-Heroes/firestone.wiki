@@ -119,3 +119,8 @@ The following sections are available at the moment:
 - See your chronological cards and packs history (all-time packs are still available to all users for free)
 
 <img src="https://user-images.githubusercontent.com/7889624/226453238-13cd80d9-9aed-44d1-9286-53573600544e.png"  width="600">
+
+- See detailed stats for the cards you've collected on each set
+
+<img src="https://user-images.githubusercontent.com/7889624/231276436-f08caaa7-e580-4aef-b675-fd7d0ad30c56.png"  width="600">
+
