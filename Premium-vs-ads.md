@@ -30,10 +30,15 @@ The following features are only available to premium users, starting version 11.
 
 Premium users will have full access to https://www.firestoneapp.gg, which will provide some of the information that is present in the app but directly on the website, to be accessed from everywhere.
 
-<img src="https://user-images.githubusercontent.com/7889624/229134748-04a14ad6-2f78-4be7-96ab-d93c1b7a52c1.png"  width="600">
-
 The following sections are available at the moment:  
-- Battlegrounds: see meta hero stats
+- Battlegrounds: see meta hero stats, filtering by tribe and seeing each tribe's impact on a hero's average placement
+
+<img src="https://user-images.githubusercontent.com/7889624/232516690-1a242997-126d-4f99-b200-f5dc2d383f36.png"  width="600">
+
+- Duels: browse all the hero / hero power / signature / active / passive treasure data, along with a ton of filters
+
+<img src="https://user-images.githubusercontent.com/7889624/232516836-e13f692d-c3fb-46b3-89c8-325fbaedf51f.png"  width="600">
+
 
 #### Battlegrounds
 
