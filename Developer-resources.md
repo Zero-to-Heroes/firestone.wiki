@@ -15,6 +15,7 @@ A few placeholders used at various places in the APIs:
 ## Battlegrounds
 
 * Hero stats: https://static.zerotoheroes.com/api/bgs/heroes/bgs-global-stats-%tribeSuffix%-%timeSuffix%.gz.json
+    * e.g. https://static.zerotoheroes.com/api/bgs/heroes/bgs-global-stats-all-tribes-last-patch.gz.json
     * https://github.com/Zero-to-Heroes/cron-build-bgs-hero-stats
 * Perfect games: https://static.zerotoheroes.com/api/bgs-perfect-games.json
     * https://github.com/Zero-to-Heroes/trigger-publish-bgs-perfect-game
