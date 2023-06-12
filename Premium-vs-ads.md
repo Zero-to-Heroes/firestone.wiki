@@ -39,6 +39,10 @@ The following sections are available at the moment:
 
 <img src="https://user-images.githubusercontent.com/7889624/232516836-e13f692d-c3fb-46b3-89c8-325fbaedf51f.png"  width="600">
 
+- Profile page: get an overview of your Hearthstone profile, and share it with others
+
+<img src="https://github.com/Zero-to-Heroes/firestone/assets/7889624/f9204b6d-e394-4ed5-a98e-0e1f6543f9c3"  width="600">
+
 
 #### Battlegrounds
 
