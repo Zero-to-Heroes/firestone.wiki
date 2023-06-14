@@ -1,32 +1,10 @@
-The digital ads revenue model is starting to show its limits. In April, ad revenues for Firestone per (non-subscribed) user will roughly be 25% of what it was in 2022. This means that the current business model is not viable for me anymore, and forces me to rethink how Firestone generates revenue (or stop working on it full-time).
+This page is a summary of what you'll get if you become a premium user.
 
-## Second ad space for free users
-
-The space to the right of the app's main window used to contain a single ad space at the bottom, with room at the top for more information. On many screens, nothing was shown there at all.  
-The right column will now contain another ad space. This lets me rework the app in the following way:  
-- for free users, the right side of the app is now dedicated to ads
-- for premium users, the right side will now be fully available to display information, and if there is no information at all, it will be collapsed to give more room to the main content.
-
-<img src="https://user-images.githubusercontent.com/7889624/226454019-4e1d82b0-eaba-4c8a-87f1-472201f04347.png"  width="600">
-
-I think it is not too bad. Most of the information that used to be there can be seen it via other (though less convenient) means directly from the app as well. As for the information that is now exclusive to premium users, I feel that it's usually not vital information, but rather nice-to-have bonuses (like the cards history).
-
-As usual, I'm open to feedback, so let me know what you think on [Discord](https://discord.gg/FhEHn8w)
-
-
-## Real premium plan
-
-As for the features that will be premium-only, I'm still thinking about it. 
-
-The additional ad space for free users means that any information that used to be in the sidebar is now premium-exclusive. In most cases, this was QoL, nice to have stats / information that is not critical to using the product, so I think that giving this to users who financially support the app is ok.
-
-Pure QoL features are good candidates (like showing things in the overlay that you can access otherwise). As much as possible, I want to keep the data (that you, the community, provide) free. There might be paid features around the data if they require some more advanced processing, but basic stats should stay free.
-
-### Premium features
+## Premium features
 
 The following features are only available to premium users, starting version 11.0
 
-#### Website
+### Website
 
 Premium users will have full access to https://www.firestoneapp.gg, which will provide some of the information that is present in the app but directly on the website, to be accessed from everywhere.
 
@@ -44,7 +22,7 @@ The following sections are available at the moment:
 <img src="https://github.com/Zero-to-Heroes/firestone/assets/7889624/f9204b6d-e394-4ed5-a98e-0e1f6543f9c3"  width="600">
 
 
-#### Battlegrounds
+### Battlegrounds
 
 - BG hero selection overlay and hero tier information to premium-only. The information is already available in the BG window (that you can bring up with Alt + B), and overlaying the information on the hero selection screen is just convenience.  
 
@@ -85,7 +63,7 @@ The following sections are available at the moment:
 
 <img src="https://user-images.githubusercontent.com/7889624/226452046-0aba893f-fd77-4d71-a312-bf311f0fd302.png"  width="600">
 
-#### Constructed
+### Constructed
 
 - See the deck overview as well as the last replays for that deck, directly on the deck page
 
@@ -95,13 +73,13 @@ The following sections are available at the moment:
 
 <img src="https://user-images.githubusercontent.com/7889624/226451591-6b9e3ac1-93c5-4e73-adc1-5d21309dcbde.png"  width="600">
 
-#### Mercenaries
+### Mercenaries
 
 - More room on the Mercenaries page, to show all the Coins columns by default
 
 <img src="https://user-images.githubusercontent.com/7889624/226452317-4189fed4-356f-47f5-95e9-708909a5de05.png"  width="600">
 
-#### Duels
+### Duels
 
 - Stats summary aggregated over all your Duels runs
 
@@ -111,19 +89,19 @@ The following sections are available at the moment:
 
 <img src="https://user-images.githubusercontent.com/7889624/226452728-49609b97-7b7a-42b2-a25d-332d92393113.png"  width="600">
 
-#### Arena
+### Arena
 
 - Stats summary aggregated over all your Arena runs
 
 <img src="https://user-images.githubusercontent.com/7889624/226452806-01f291fb-8bec-4ffd-83e5-9cd6f7880846.png"  width="600">
 
-#### Replays
+### Replays
 
 - Detailed recap of any past match's stats in the Replays tab (only for Battlegrounds for now):
 
 <img src="https://user-images.githubusercontent.com/7889624/226453118-8f6cb8bd-6d9e-464f-997b-855dae7e0e98.png"  width="600">
 
-#### Collection
+### Collection
 
 - See your chronological cards and packs history (all-time packs are still available to all users for free)
 
