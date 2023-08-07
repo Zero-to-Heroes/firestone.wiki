@@ -40,6 +40,10 @@ The following sections are available at the moment:
 
 <img src="https://user-images.githubusercontent.com/7889624/226657746-227867a6-e235-4d02-86aa-7b39996621ef.png"  width="600">
 
+- See the Quests' average turns to complete and the Rewards' average final placement for your current Hero and MMR range.
+
+https://github.com/Zero-to-Heroes/firestone/assets/7889624/5347ba1a-3880-4dac-880e-6ecf1e79f51f
+
 - View your win/loss records against all the opponents of the lobby
 
 <img src="https://user-images.githubusercontent.com/7889624/226663955-a491b974-3f7e-4b71-a126-32cc0fd1f4a1.png"  width="800">
