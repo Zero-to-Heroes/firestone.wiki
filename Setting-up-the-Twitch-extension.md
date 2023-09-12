@@ -6,7 +6,7 @@ It also lets your viewers mouse over the cards on the board or in your hand to s
 
 # Firestone configuration
 
-First you need to login to Twitch from Firestone. Go to Settings > Decktracker > Twitch
+First you need to login to Twitch from Firestone. Go to Settings > General > Twitch
 
 ![Twitch settings screen](https://user-images.githubusercontent.com/7889624/226987817-46e9b9a9-c2c7-42a4-ba79-0403a55bbc91.png)
 
