@@ -19,6 +19,9 @@ You have nothing more to do, the tracker overlays (tracker, opponent tracker, se
 
 ## Capturing the Main Window and the Battlegrounds window
 
+_If you're only interested in streaming your gameplay, you can probably ignore this section._
+
+Firestone has two main windows that let you show your stats to your viewers - one specific to Battlegrounds that has stats for your current game, and one that has all the stats for your past games. 
 By default, Firestone's main window and the Battlegrounds window are not overlays. This means you can move them outside of the game area, but on the other hand they are not captured on stream. 
 
 To capture them, you have two options:  
