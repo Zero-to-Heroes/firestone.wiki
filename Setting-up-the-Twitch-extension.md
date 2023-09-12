@@ -17,6 +17,10 @@ Once you're logged in, the screen will look like this
 
 You have nothing more to do, the tracker overlays (tracker, opponent tracker, secret helper counters, etc) will be automatically captured on stream.
 
+## Capturing the tracker and overlays
+
+By default, it should just work. However, if your Firestone overlays don't show up in-game, you can check this troubleshooting guide: https://support.overwolf.com/en/support/solutions/articles/9000176947-how-to-show-overwolf-in-game-while-streaming
+
 ## Capturing the Main Window and the Battlegrounds window
 
 _If you're only interested in streaming your gameplay, you can probably ignore this section._
