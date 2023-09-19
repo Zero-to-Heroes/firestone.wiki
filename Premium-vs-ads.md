@@ -44,6 +44,8 @@ The following sections are available at the moment:
 
 https://github.com/Zero-to-Heroes/firestone/assets/7889624/5347ba1a-3880-4dac-880e-6ecf1e79f51f
 
+- Auto-highlight some minions in the tavern, based on your hero (e.g. automatically flag Freedealing Gambler when you're Patches, or any Golden minion in the tavern)
+
 - View your win/loss records against all the opponents of the lobby
 
 <img src="https://user-images.githubusercontent.com/7889624/226663955-a491b974-3f7e-4b71-a126-32cc0fd1f4a1.png"  width="800">
