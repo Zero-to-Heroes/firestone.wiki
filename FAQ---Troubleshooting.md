@@ -23,6 +23,21 @@ A bit more details on all the steps needed to run as admin:
 * Restart Overwolf (some users had to restart their full computer)
 * Then you can restart HS
 
+### Check if the app is running as admin
+
+1. Open the Task Manager (Ctrl + Shift + Esc), the go to the Details tab. Right click on the header bar and click on Select Columns
+
+![image](https://github.com/Zero-to-Heroes/firestone/assets/7889624/aa69b7c5-14a7-437f-a323-a1a530b59c67)
+
+2. Make sure that the Elevated column is checked
+
+![image](https://github.com/Zero-to-Heroes/firestone/assets/7889624/b47d0508-685b-4acc-8eab-bb027c30c713)
+
+3. Now navigate to the Firestone entry in the list. If Firestone is running as admin, it should say Yes in the related Elevated column (which is not the case for me in the screenshot)
+
+![image](https://github.com/Zero-to-Heroes/firestone/assets/7889624/fea247cf-2905-40db-a84d-b77d77ac2cd5)
+
+
 ## Other more specific issues
 
 ### Virgin media, Web Safe
