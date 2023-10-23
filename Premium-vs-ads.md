@@ -35,6 +35,8 @@ The following features are only available to premium users.
 
 ### Constructed
 
+- See the current meta decks by rank bracket, as well as archetype stats and detailed stats at the card level ([see video](https://github.com/Zero-to-Heroes/firestone/assets/7889624/5ff7a4ec-ad27-490b-84b0-aa99b7308273))
+
 - See the deck overview as well as the last replays for that deck, directly on the deck page ([see picture](https://user-images.githubusercontent.com/7889624/226451140-89c5a319-fbcf-4c2b-b502-289e0ee74276.png)).
 
 - More comfortable view for the Deckbuilder, which can now take the whole app space ([see picture](https://user-images.githubusercontent.com/7889624/226451591-6b9e3ac1-93c5-4e73-adc1-5d21309dcbde.png)).
