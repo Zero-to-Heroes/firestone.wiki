@@ -9,7 +9,7 @@ The following features are only available to premium users.
 
 - BG hero selection overlay and hero tier information to premium-only. The information is already available in the BG window (that you can bring up with Alt + B), and overlaying the information on the hero selection screen is just convenience ([see picture](https://user-images.githubusercontent.com/7889624/226450640-ffb2d686-b1de-4633-944a-69b0f8f983df.png)).
 
-- Quickly see all the heroes information by pressing "Tab" while in the lobby ([see picture](https://user-images.githubusercontent.com/7889624/226672120-67ec0fb1-2f19-4fa8-8d3b-56773c7ff312.png.png)).
+- Quickly see all the heroes information by pressing "Tab" while in the lobby ([see picture](https://user-images.githubusercontent.com/7889624/226672120-67ec0fb1-2f19-4fa8-8d3b-56773c7ff312.png)).
 
 - View the strategy tips for your current hero directly in the overlay ([see picture](https://user-images.githubusercontent.com/7889624/226881489-d9035458-f616-4e2f-bb11-8111a295b8dd.png)).
 
