@@ -5,7 +5,7 @@ Its main components are:
 - an in-game overlay for Mercenaries
 - a hub to collect and view all kind of stats, both personal and about the general meta, for the main game modes
 
-# In-game tracker
+# In-game deck tracker and overlays
 
 This includes information that is common to all deck-based modes (Ladder, Duels, Arena, Tavern Brawl)
 
@@ -30,6 +30,8 @@ This includes information that is common to all deck-based modes (Ladder, Duels,
 * The app can automatically import the opponent decklists when playing against the AI (Dungeon Run-like modes like Tombs of Terror, Book of Heroes, etc.)
 
 # Constructed
+
+* 
 
 # Duels
 
