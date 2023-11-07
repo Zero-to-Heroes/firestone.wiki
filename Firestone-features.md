@@ -1,43 +1,38 @@
-Trying to list all the features of Firestone, before turning that into a nicer-looking page.
+Firestone is an in-game companion app for Hearthstone, that includes everything you need while playing. 
+Its main components are:
+- an in-game decktracker and overlays for all Constructed modes
+- an in-game overlay and live info window for Battlegrounds
+- an in-game overlay for Mercenaries
+- a hub to collect and view all kind of stats, both personal and about the general meta, for the main game modes
 
-- [Introduction](#introduction)
-- [Decktracker](#decktracker)
-- [Ladder stats](#ladder-stats)
-- [Battlegrounds](#battlegrounds)
-  * [Stats](#stats)
-  * [In-game app](#in-game-app)
-    + [Overlay](#overlay)
-    + [Second-screen app](#second-screen-app)
-- [Duels](#duels)
-  * [Stats](#stats-1)
-  * [Tracker](#tracker)
-- [Achievements](#achievements)
-- [Collection](#collection)
-- [Twitch](#twitch)
+# Constructed
 
-# Introduction
+This includes information that is common to all deck-based modes (Ladder, Duels, Arena, Tavern Brawl)
 
-Explain what Firestone is.
+## Decktracker
 
-* In-game app, no need for another website
-* Nothing behind a paywall, app is financed by ads (and you can support the app to get rid of the ads)
+![decktracker overlays overview](https://github.com/Zero-to-Heroes/firestone/assets/7889624/a21e9ac1-8284-435d-97ac-76bf8bdb2c0e)
 
-# Decktracker
-
-![tracker overview](https://i.imgur.com/oWVB472.png)
-
-* Player decklist (constructed, solo modes, friendly matches, duels, arena)
-* Opponent card tracking (shows cards played)
-* Opponent decklists against AI (Dungeon Run-like modes like ToT, Book of Heroes, etc.)
+* Player decklist tracking
+    * Know what is in your deck / hand / graveyard
+* Opponent card tracking
+    * Shows all the cards they have played
+    * You can also import a decklist to populate the contents of their deck if you know what you're playing against
 * Opponent hand card tracking
-  * Turn at which the card was drawn
-  * Shows an icon with the card image if the card in hand is known
-  * Shows buffs that the card received
-* Various counters
+    * Turn at which the card was drawn
+    * Shows an icon with the card image if the card in hand is known
+    * Shows buffs that the card received
+* Counters to recap some critical information
+    * Know your total attack on board, next fatigue damage you'll take, how many corpses you have spent this game, etc.
+    * A non-exhaustive list can be found on [this screenshot](https://github.com/Zero-to-Heroes/firestone/assets/7889624/bd237aa7-59ac-4fe8-8595-53b08770fb43)
+* Highlights synergies in your deck ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/9e0b912a-bfaf-4ddb-864b-ef47d979eee3))
+* Quickly see all related cards when mousing over a card in your deck ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/836b0514-0054-4dc4-b754-e2b34bcfbc9e))
+* Recaps the game-changing cards that were played, like Luna's Pocket Galaxy or the Passive buffs in Duels ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/a18afdd3-3799-4eb5-b53d-000bcab4fb35))
 
-![jade counter](https://i.imgur.com/qDr0Het.png)
+* Turn timer   
+* Opponent decklists against AI (Dungeon Run-like modes like ToT, Book of Heroes, etc.)
 
-* Recaps the game-changing cards that were played (cards that have an effect on the whole game, like Luna's Pocket Galaxy or the Passive buffs in Duels)
+
 
 ![game changing effect](https://i.imgur.com/IawRZc9.png)
 
