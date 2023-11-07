@@ -28,13 +28,9 @@ This includes information that is common to all deck-based modes (Ladder, Duels,
 * Highlights synergies in your deck ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/9e0b912a-bfaf-4ddb-864b-ef47d979eee3))
 * Quickly see all related cards when mousing over a card in your deck ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/836b0514-0054-4dc4-b754-e2b34bcfbc9e))
 * Recaps the game-changing cards that were played, like Luna's Pocket Galaxy or the Passive buffs in Duels ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/a18afdd3-3799-4eb5-b53d-000bcab4fb35))
+* Turn timer ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/c64c9d95-f48b-4be7-8355-0c8e9afc6166))
+* The app can automatically import the opponent decklists when playing against the AI (Dungeon Run-like modes like Tombs of Terror, Book of Heroes, etc.)
 
-* Turn timer   
-* Opponent decklists against AI (Dungeon Run-like modes like ToT, Book of Heroes, etc.)
-
-
-
-![game changing effect](https://i.imgur.com/IawRZc9.png)
 
 # Ladder stats
 
