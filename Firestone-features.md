@@ -5,11 +5,9 @@ Its main components are:
 - an in-game overlay for Mercenaries
 - a hub to collect and view all kind of stats, both personal and about the general meta, for the main game modes
 
-# Constructed
+# In-game tracker
 
 This includes information that is common to all deck-based modes (Ladder, Duels, Arena, Tavern Brawl)
-
-## Decktracker
 
 ![decktracker overlays overview](https://github.com/Zero-to-Heroes/firestone/assets/7889624/a21e9ac1-8284-435d-97ac-76bf8bdb2c0e)
 
@@ -31,7 +29,25 @@ This includes information that is common to all deck-based modes (Ladder, Duels,
 * Turn timer ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/c64c9d95-f48b-4be7-8355-0c8e9afc6166))
 * The app can automatically import the opponent decklists when playing against the AI (Dungeon Run-like modes like Tombs of Terror, Book of Heroes, etc.)
 
+# Constructed
 
+# Duels
+
+- specific overlays
+
+# Battlegrounds
+
+- overlays + BG window + main window
+
+# Mercenaries
+
+# Replays
+
+
+
+--------------------------------------
+Below this is archived
+--------------------------------------
 # Ladder stats
 
 * Replays of all games
