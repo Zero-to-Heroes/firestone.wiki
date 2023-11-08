@@ -61,35 +61,67 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 * View a list of recent perfect games (WARNING: currently broken) ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/87016cda-2416-4fc2-b6e4-66a78ca49dc1))
 * Battle simulator!
     * Simulate any board positions ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/e8d8e63e-6f38-4168-a019-893cff9364a6))
+    * You can customize more or less everything. The only thing missing at the moment is the players' hands, which will come later
     * Let the app find the best positioning for you (See [RDU using this feature](https://youtu.be/PIfGFG9wnZg?si=Ultk_tINjnQTc0X1&t=1651))
-
-
-
+    * Export your board to share with friends (and of course import the code in the app)
 
 ## Overlays
 
+(pictures are missing for now)
+
+* View the odds to win each battle ([picture]())
+  * You can configure this to only show up once the battle is over
+  * You can also see graphic examples of how the simulation went for a specific battle ([picture]())
+* Browse all the minions available in the lobby, including their golden versions. They can be grouped by tier, mechanics or tribe ([picture]())
+  * Also includes a current turn counter
+* Mouse over the leaderboard to view information about your last opponent, like their last board, when they leveled up or if they had new triples since the last time you fought them ([picture]())
+  * Also quickly see who your last opponent was
+* See a recap of your current play session - number of games played, placements, last warbands and MMR changes since your last reset ([picture]())
+* Highlight specific minions in the shop so you don't accidentally miss one you're interested in ([picture]())
+* Show the list of available / banned tribes as a widget. A bit redundant now that you can show the tribes in the minions list itself, but still very visual ([picture]())
+* See achievements completed for each hero during hero selection ([picture]())
+
 ## BG window
+
+(pictures are missing for now)
+
+The BG window is another window, ideally used on a second screen, but that can also be displayed as an overlay if you're in a single-monitor setup. 
+
+* View stats for each hero when selecting which one to pick ([picture]())
+* View live info on all your opponents (last boards, tavern update timings, buddy upgrades, quests) ([picture]())
+* Get live stats on your game: all players HP graph, warband composition, total warband stats ([pictures]())
+* View all your battles from this game ([picture]())
+  * Easily change the minion positioning in any one of them and resimulate it. You can also export it into the app's simulator if you want more control
 
 # Duels
 
 Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-vs-ads#duels)
 
-Note: I'm planning a global revamp of some how the overlay features work, and it's possible (even likely) that most of these will become premium-only. The info will still be available inside the app itself (but you'll need to click a couple of times)
-
 ## App window
-
-
 
 ## Overlays
 
+Note: I'm planning a global revamp of some how the overlay features work, and it's possible (even likely) that most of these will become premium-only. The info will still be available inside the app itself (but you'll need to click a couple of times)
+
 * When selecting a hero / hero power / signature treasure, view their average win-rate, popularity, and how many high-wins decks the app has in store.
 
+# Arena
+
+Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-vs-ads#arena)
 
 # Mercenaries
 
 # Replays
 
+# Achievements
 
+# Collection
+
+# Profile
+
+# General
+
+* Get notified when it's your turn to play (taskbar icon blinks)
 
 --------------------------------------
 Below this is archived
