@@ -99,6 +99,26 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 
 ## App window
 
+* Get an overview of all your runs ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/e181c05a-0418-416a-8bf5-65d9651a89ef))
+* See an overview of all your decks ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/60bf741b-d0ac-4645-80ae-49fb364c8cbd))
+* View details of the deck for each run ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/64c5c663-f5c9-44d9-8d06-f3f9fdcac52b))
+* Browse meta stats for heroes, hero powers and signature treasures for Heroic Duels ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/1fc20515-c985-47b9-ae05-f8e4dec68e1a))
+* Browse meta stats for active and passive treasures for Heroic Duels ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/01d43d71-b2f1-4afe-b7d2-bf1921207da0))
+  * Both these sections have a lot of filters to filter the data further
+* View a list of decks played by the community that reached 10+ wins in Heroic Duels ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/15d5ee62-622a-4ecc-ac6a-30e97a3d130c))
+  * View the details of a run, including all loot and treasures picked, as well as the starting and final decklists ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/f2c3934b-44dc-42da-aed1-a4fb17a08285))
+  * Here as well, there are tons of filters available
+* View a global Duels leaderboard, both for Casual and Heroic ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7f6dc716-b55f-4452-bb2c-62eda0f6cb79)). Please note that they only include data of people using Firestone when playing.
+* Browse all current card Buckets ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/4c435c66-c6d4-4416-8ef5-90d967ea2f38)).
+  * You can filter by class
+  * Show the offering rate for each card
+* The Deckbuilder is similar to the Constructed one, except that it also shows you all the buckets you can be offered later in the run based on the cards you already have in your deck ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/56bc4ef1-40ca-4976-837a-3ec421abcd25))
+
+
+
+
+
+
 ## Overlays
 
 Note: I'm planning a global revamp of some how the overlay features work, and it's possible (even likely) that most of these will become premium-only. The info will still be available inside the app itself (but you'll need to click a couple of times)
@@ -111,11 +131,15 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 
 # Mercenaries
 
+Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-vs-ads#mercenaries)
+
 # Replays
 
 # Achievements
 
 # Collection
+
+Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-vs-ads#collection)
 
 # Profile
 
