@@ -34,20 +34,23 @@ This includes information that is common to all deck-based modes (Ladder, Duels,
 Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-vs-ads#constructed)
 
 * View an overview of all your decks ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/f21e0e8b-b300-4d13-895c-67d97d3b6da0))
+    * You can merge two different decks together if you consider they are simply new versions of each other
 * View a clean, colorful recap of your deck and its performance and highlight card synergies with a simple mouse-over ([picture 1](https://github.com/Zero-to-Heroes/firestone/assets/7889624/9b822dab-c823-41a9-a160-c49fc1f43f72), [picture 2](https://github.com/Zero-to-Heroes/firestone/assets/7889624/e9aa1923-bade-491e-991a-3e30e86d6c37))
 * View all the best performing decklists of the meta. All filters are available for free, so you can explore the meta that best matches your rank, or instead look at what the top players are playing ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/56a12578-37e0-4a3a-9bf3-fa9e22257701))
     * You will also see how much dust you need to craft a specific list
 * View more detailed info on each deck ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/b4e44bc6-5feb-4601-bf88-50534b982661))
 * View aggregated play stats for you and your opponents ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/826e02b7-cd62-4653-99e6-ee6225d8a533)), as a recap of all your matchups ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/cbc58ffc-aa8a-4e66-b2b5-ac2665327e31))
     * This can be filtered by deck, format, time frame and rank
-
-
-
-
-
-
+* View your ranking evolution across the different seasons ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/65ffd13a-1384-42c1-8c96-d65222855dc3))
+    * There are two different graphs for the "leagues" and for the "legend" ranks
+* In-app deckbuilder. It highlights synergies, and is more reactive than the in-game deckbuilder ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/95b07770-fb6c-461b-84c7-da172636a5ce))
+    * You can save your deck for later, or directly copy its code to import into Hearthstone
 
 # Duels
+
+Premium features: https://github.com/Zero-to-Heroes/firestone/wiki/Premium-vs-ads#duels
+
+
 
 - specific overlays
 
