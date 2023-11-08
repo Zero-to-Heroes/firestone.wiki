@@ -33,6 +33,8 @@ This includes information that is common to all deck-based modes (Ladder, Duels,
 
 Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-vs-ads#constructed)
 
+## App window
+
 * View an overview of all your decks ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/f21e0e8b-b300-4d13-895c-67d97d3b6da0))
     * You can merge two different decks together if you consider they are simply new versions of each other
 * View a clean, colorful recap of your deck and its performance and highlight card synergies with a simple mouse-over ([picture 1](https://github.com/Zero-to-Heroes/firestone/assets/7889624/9b822dab-c823-41a9-a160-c49fc1f43f72), [picture 2](https://github.com/Zero-to-Heroes/firestone/assets/7889624/e9aa1923-bade-491e-991a-3e30e86d6c37))
@@ -46,17 +48,42 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 * In-app deckbuilder. It highlights synergies, and is more reactive than the in-game deckbuilder ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/95b07770-fb6c-461b-84c7-da172636a5ce))
     * You can save your deck for later, or directly copy its code to import into Hearthstone
 
-# Duels
-
-Premium features: https://github.com/Zero-to-Heroes/firestone/wiki/Premium-vs-ads#duels
-
-
-
-- specific overlays
-
 # Battlegrounds
 
-- overlays + BG window + main window
+Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-vs-ads#battlegrounds)
+
+## App window
+
+* View overview of the meta ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/5b5ab7bc-99dc-4657-8bf9-120ed1a268ae))
+* View detailed stats for each hero, including your own stats ([picture 1](https://github.com/Zero-to-Heroes/firestone/assets/7889624/fc120339-d1bd-4a9a-a129-961166a1eb7f), [picture 2](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7a6d3bf0-c6ed-49a7-84d7-af03651fb969), [picture 3](https://github.com/Zero-to-Heroes/firestone/assets/7889624/a9750f38-3af5-4d0b-850a-dc69171ae45c))
+* View overview of the meta stats for Quests (when available) ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/d61e1a34-5637-4d60-9016-fef38006837a))
+* Graph your MMR evolution over time ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/dde70ac4-3426-4f34-827d-117526f34340))
+* View a list of recent perfect games (WARNING: currently broken) ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/87016cda-2416-4fc2-b6e4-66a78ca49dc1))
+* Battle simulator!
+    * Simulate any board positions ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/e8d8e63e-6f38-4168-a019-893cff9364a6))
+    * Let the app find the best positioning for you (See [RDU using this feature](https://youtu.be/PIfGFG9wnZg?si=Ultk_tINjnQTc0X1&t=1651))
+
+
+
+
+## Overlays
+
+## BG window
+
+# Duels
+
+Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-vs-ads#duels)
+
+Note: I'm planning a global revamp of some how the overlay features work, and it's possible (even likely) that most of these will become premium-only. The info will still be available inside the app itself (but you'll need to click a couple of times)
+
+## App window
+
+
+
+## Overlays
+
+* When selecting a hero / hero power / signature treasure, view their average win-rate, popularity, and how many high-wins decks the app has in store.
+
 
 # Mercenaries
 
