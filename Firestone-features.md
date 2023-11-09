@@ -114,16 +114,13 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
   * Show the offering rate for each card
 * The Deckbuilder is similar to the Constructed one, except that it also shows you all the buckets you can be offered later in the run based on the cards you already have in your deck ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/56bc4ef1-40ca-4976-837a-3ec421abcd25))
 
-
-
-
-
-
 ## Overlays
 
 Note: I'm planning a global revamp of some how the overlay features work, and it's possible (even likely) that most of these will become premium-only. The info will still be available inside the app itself (but you'll need to click a couple of times)
 
-* When selecting a hero / hero power / signature treasure, view their average win-rate, popularity, and how many high-wins decks the app has in store.
+* When selecting a hero / hero power / signature treasure, view their average win-rate, popularity, and how many high-wins decks the app has in store ([hero picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/a8206696-6084-4cb6-a3d4-10ab39fa5fdf), [hero power picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/60016d66-9009-42af-a20d-45ba57ae5cde), [signature treasure picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/4c145c98-82ab-47dd-a16c-dbf1e5fc9e57))
+
+
 
 # Arena
 
