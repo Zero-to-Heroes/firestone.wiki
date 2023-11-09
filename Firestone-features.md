@@ -72,14 +72,15 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 * View the odds to win each battle ([picture]())
   * You can configure this to only show up once the battle is over
   * You can also see graphic examples of how the simulation went for a specific battle ([picture]())
-* Browse all the minions available in the lobby, including their golden versions. They can be grouped by tier, mechanics or tribe ([picture]())
+* Browse all the minions available in the lobby, including their golden versions. They can be grouped by tier, mechanics or tribe ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/24b257e9-44eb-44fe-81e0-69f92d73cd3e))
   * Also includes a current turn counter
 * Mouse over the leaderboard to view information about your last opponent, like their last board, when they leveled up or if they had new triples since the last time you fought them ([picture]())
   * Also quickly see who your last opponent was
-* See a recap of your current play session - number of games played, placements, last warbands and MMR changes since your last reset ([picture]())
-* Highlight specific minions in the shop so you don't accidentally miss one you're interested in ([picture]())
-* Show the list of available / banned tribes as a widget. A bit redundant now that you can show the tribes in the minions list itself, but still very visual ([picture]())
-* See achievements completed for each hero during hero selection ([picture]())
+* See a recap of your current play session - number of games played, placements, last warbands and MMR changes since your last reset ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/8f409fed-c6bf-485f-a80c-d2623442cbfc))
+* Highlight specific minions in the shop so you don't accidentally miss one you're interested in ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/55b6c785-2d0f-4991-a289-669e47df1724))
+* Show the list of available / banned tribes as a widget. A bit redundant now that you can show the tribes in the minions list itself, but still very visual ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/9a561564-8e61-4a4d-8326-6546b92ca875))
+* See achievements completed for each hero during hero selection ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/4f81711e-60fa-4c1d-a7bf-8166b9bb1a1a))
+
 
 ## BG window
 
@@ -88,8 +89,8 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 The BG window is another window, ideally used on a second screen, but that can also be displayed as an overlay if you're in a single-monitor setup. 
 
 * View stats for each hero when selecting which one to pick ([picture]())
-* View live info on all your opponents (last boards, tavern update timings, buddy upgrades, quests) ([picture]())
-* Get live stats on your game: all players HP graph, warband composition, total warband stats ([pictures]())
+* View live info on all your opponents (last boards, tavern update timings, buddy upgrades, quests) ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/cc54fac4-f73b-4a4b-96bd-b45eff0c21fe))
+* Get live stats on your game: all players HP graph, warband composition, total warband stats ([picture 1](https://github.com/Zero-to-Heroes/firestone/assets/7889624/08aa3069-c7a3-4107-99f0-247fed0216fa), 
 * View all your battles from this game ([picture]())
   * Easily change the minion positioning in any one of them and resimulate it. You can also export it into the app's simulator if you want more control
 
