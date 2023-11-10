@@ -23,7 +23,7 @@ This includes information that is common to all deck-based modes (Ladder, Duels,
 * Counters to recap some critical information
     * Know your total attack on board, next fatigue damage you'll take, how many corpses you have spent this game, etc.
     * A non-exhaustive list can be found on [this screenshot](https://github.com/Zero-to-Heroes/firestone/assets/7889624/bd237aa7-59ac-4fe8-8595-53b08770fb43)
-        * Noteworthy mentions: Excavate ([picture (missing)]()), Spellschool ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/9eea9bfb-f47a-4798-94a2-582ac5292856)
+        * Noteworthy mentions: Excavate ([picture (missing)]()), Spellschool ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/9eea9bfb-f47a-4798-94a2-582ac5292856))
 * Highlights synergies in your deck ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/9e0b912a-bfaf-4ddb-864b-ef47d979eee3))
 * Quickly see all related cards when mousing over a card in your deck ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/836b0514-0054-4dc4-b754-e2b34bcfbc9e))
 * Recaps the game-changing cards that were played, like Luna's Pocket Galaxy or the Passive buffs in Duels ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/a18afdd3-3799-4eb5-b53d-000bcab4fb35))
