@@ -156,11 +156,28 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 
 # Replays
 
+* View a list of all your past games ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/27d643a4-14f5-41fd-ab4c-773889336ad7))
+  * You can filter by game mode, then each game mode has a set of specific filters
+  * You can notably filter by hero for the BG replays, or by hero/deck for constructed
+* You can view a play-by-play replay of all your games (including BG!), either directly in the app or online in your browser ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/af0a2f59-8849-4ad2-96c5-9a0cfdb265f7))
+* For BG games, you can view the recap of the live stats of the game, including the full battle history and the odds for each battle ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/51917aac-c0ea-4d1a-8c82-5fc28b033f1b))
+  * You can directly import any battle in the simulator and see how you could have positioned your minions differently to improve your odds
+
 # Achievements
+
+* View a recap of all the Hearthstone native achievements in an easy-to-browse, reactive view ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/0763a12e-5894-40c2-a0db-d92b17fb8678))
+* Pin any number of the HS native achievements to view their progress in real-time while in game ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/905e6586-c569-46b1-bd58-cce4a9fa7f70))
+* Try to complete a number of unique achievements that are exclusive to Firestone ([picture overview](https://github.com/Zero-to-Heroes/firestone/assets/7889624/45310b00-0d76-4ce2-addc-3c35db18320f), [picture amazing plays](https://github.com/Zero-to-Heroes/firestone/assets/7889624/6a680ca4-bbb9-4553-9f0c-7798298c4aaa), [picture bosses](https://github.com/Zero-to-Heroes/firestone/assets/7889624/6a05e537-2928-43b3-8e4d-33f56a3130fa))
 
 # Collection
 
 Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-vs-ads#collection)
+
+* See an overview of your full collection with highlights of your complete sets ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/60998337-ae27-45e3-8b9f-efab73b0bcc4))
+  * Includes the details on each of your cards, with the total number of copies you have (not limited to x9) ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/21430342-1986-42d9-87af-1cfd3b849334))
+* See an overview all the card backs, and see at a glance how far along you are to having them all ([picture]())
+  * TODO: a few images are missing, regenerate them
+
 
 # Profile
 
