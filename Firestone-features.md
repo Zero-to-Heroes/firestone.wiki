@@ -173,159 +173,46 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 
 Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-vs-ads#collection)
 
+* Track your packs opened since you started playing Hearthstone (so including times before Firestone, or the packs you opened on other platforms like mobile) ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/89f4d30c-37f3-45ff-9905-fde1b73c9097))
+  * Also see your five best packs ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/e0a63737-7bfc-4c5a-99d1-09a09627845d)). This however only tracks the packs opened while Firestone was running.
+* Track the pity timer for each pack ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/a7b1b2f0-1058-4590-9e1e-5845bd8e0787)).
+  * This only includes the packs opened while Firestone was running, so be careful if you also open packs on mobile
 * See an overview of your full collection with highlights of your complete sets ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/60998337-ae27-45e3-8b9f-efab73b0bcc4))
   * Includes the details on each of your cards, with the total number of copies you have (not limited to x9) ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/21430342-1986-42d9-87af-1cfd3b849334))
-* See an overview all the card backs, and see at a glance how far along you are to having them all ([picture]())
-  * TODO: a few images are missing, regenerate them
+* See an overview all the card backs, and see at a glance how far along you are to having them all ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/2c6e73c9-0c4d-4cd5-9288-94a4bff3c355))
+* Same for the hero skins([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/9a8f2d52-f49a-4b95-bbf4-6fb534f40cfc))
+  * Available as well for Battlegrounds ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/ae92ac64-6222-41ad-b995-c101e7d000f1)) and Mercenaries
+* Same for the list of Coins ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/c1924608-384b-46d5-a29f-fdc43062c3b3))
+* Get notifications when you open new cards / second copies ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/82bb8810-b5d4-4f78-95de-d8746c6ab973))
 
 
 # Profile
+
+* View a recap of your ALL-TIME stats for the various game modes. This includes all platforms (PC, mobile) and the time when you didn't have Firestone running:
+  * Ranked ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/9c3c735d-cb68-4984-bbd4-fdd6d53bbf95))
+  * Arena ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/c37c1f41-7795-48ac-901a-0cc85f61228c))
+  * Battlegrounds ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/d45ed405-4800-4a14-b382-af3dd9a92018))
+  * Duels ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/59308d46-efa1-44b0-93ea-3c1f17828ff7))
 
 # General
 
 * Get notified when it's your turn to play (taskbar icon blinks)
 
---------------------------------------
-Below this is archived
---------------------------------------
-# Ladder stats
-
-* Replays of all games
-
-![replays](https://i.imgur.com/3Qwv1AN.png)
-
-* Stats by deck (matches played, winrate by opponent class and by play/coin)
-
-![deck stats](https://i.imgur.com/u51KOOv.png)
-
-* Can filter stats by time period (including "last patch" or "current season"), by format (standard / wild), by rank, and sort them by various criteria
-
-![ladder stats](https://i.imgur.com/T5bg4De.png)
-
-
-# Battlegrounds
-
-## Stats
-
-* Personal stats (there are a few community stats as well)
-* Hero stats: average position, games played, average MMR delta (no community), top1 / top4 %, combat winrate per turn, warband stats per turn, show last warbands with this hero
-
-![bg heroes](https://i.imgur.com/MA1P0R6.png)
-
-* MMR graph (time filter can be changed)
-
-![bg mmr](https://i.imgur.com/fk8srmv.png)
-
-* "Records broken": show, for each stat computed in the post-match stats screen, your best score for that stat and the hero that achieved this record.
-
-![records broken](https://i.imgur.com/01voGXi.png)
-
-* BG replays
-
-![bg replays](https://i.imgur.com/a1XXPXd.png)
-
-
-## In-game app
-
-### Overlay
-
-on top of the game UI
-
-![bg overlay](https://i.imgur.com/jhG0zOs.png)
-
-* Icon for last opponent
-* On mouse over: show opponent's last known warband, triples since last time met, last tavern upgrade timing
-* Combat simulator odds widget
-  * Also includes the ability to show an example of how the simulator arrived to a certain outcome, to see how you could have achieved that 0.1% chance for instance.
-* List of minions, by tavern tier
-* Turn counter
-
-![bg last opponent info](https://i.imgur.com/tYull3z.png)
-
-### Second-screen app
-
-app that can be brought up with hotkeys, or left visible on a second screen
-* Hero selection screen: show the above stats for all offered heroes
-
-![bg hero selection](https://i.imgur.com/2C78qgx.png)
-
-* During match: 
-  * all opponents with last known board, current tavern tier, tavern upgrade timings, triples since last encounter.
-  * icon to identify quickly the last opponent
-  * battle simulation results
-  * face-offs with each opponent
-
-![bg in-game](https://i.imgur.com/HqYYKBG.png)
-
-* After match: post-match stats
-  * HP over turn graph for each hero
-  * Combat winrate for main hero (+ comparison with community average for the hero)
-  * Warband total stats over turn for main hero (+ comparison with community average for the hero)
-  * Composition by tribe over turn
-  * Various stats on the run (coins wasted, rerolls, triples, etc.)
-
-![bg post-match stats](https://i.imgur.com/YqgGF7M.png)
-
-
-# Duels
-
-## Stats
-
-* Winrates, popularity, win distribution for each hero / hero power / signature treasure / treasure / passive
-* Overview of your past runs
-  * All matches played, treasures picked and cards picked
-  * Shows the rewards
-
-![duels run overview](https://i.imgur.com/09KcKXk.png)
-
-* Stats on your decks (useful if you use the same deck over multiple runs)
-
-![duels deck](https://i.imgur.com/jH51Mw6.png)
-
-* See the latest decks that got to 12 wins, as well as the dust cost to craft them, and see the missing cards
-
-![duels 12 wins overview](https://i.imgur.com/JqObNMk.png)
-![duels 12 wins details](https://i.imgur.com/7T8oeGS.png)
-
-## Tracker
-
-* Recap passive buffs (+ the usual decktracking stuff)
-
-# Achievements
-
-![achievments recap](https://i.imgur.com/693axe6.png)
-
-* All your HS achievements are only one hotkey away (instead of going through all the in-game menus)
-
-![hs achievements](https://i.imgur.com/SCCeJkc.png)
-
-* Get a popup when you complete an achievement that recaps what that achievement is about (the in-game toast only gives you the achievement name)
-
-![hs achievement popup](https://s2.gifyu.com/images/hs_achievement_popup_2.md.gif)
-
-* Adds hundreds of new achievements, linked to old game modes (solo adventures), deckbuilding and more.
-
-![deckbuilding achievements](https://i.imgur.com/HUzwMkR.png)
-
-# Collection
-
-* See stats on your collection
-
-![collection stats](https://i.imgur.com/OCiTltn.png)
-
-* Browse all cards easily, and play the sounds the cards make in-game
-
-![card details](https://i.imgur.com/K5YBSCD.png)
-
-* Pity timers
-* Get notifications when opening packs when you have new cards
-
-![card notif](https://i.imgur.com/N7TQcwy.png)
-
 # Twitch
 
-* Twitch extension, though it's not super developed
-* Can mouse over minions on board, cards in hand, hero powers to see the full picture
-* Can display the decklist in non-BG
-* In BG, can mouse over the opponent's portrait in the leaderboard to see the last board info. Also adds the combat simulation widget, with the ability to see example of simulations (useful if you want to see how you could have gotten that 0.1% chance)
+Firestone comes with an extension for Twitch (you can set it up from the Settings of the app). It gives your Twitch viewers a lot of cool capabilities, listed below.
 
+TODO: detail a bit more, add pictures
+
+## Constructed
+
+* Interactive decklist, with all the in-app features (related cards, synergies, modern tracker layout that can be enabled) ([picture 1](https://github.com/Zero-to-Heroes/firestone/assets/7889624/caa7ccc4-49eb-4652-9294-300f65e4f454), [picture 2](https://github.com/Zero-to-Heroes/firestone/assets/7889624/ca61fbf8-0e69-4be2-bef1-b73da6e8620d))
+* Mouse over any element of the game area (cards on board, in hand, hero power, weapon) to see a tooltip with the details of the card
+
+## Battlegrounds
+
+* Mouse over the opponents on the leaderboard to view the last known information (last known board, tavern update timings, etc.)
+* Quickly see an overview of the status of all players in the lobby
+* Show battle odds
+* Interactive minions list
+* Mouse over any element of the game area (cards on board, in hand, hero power, quests, anomalies) to see a tooltip with the details of the card
