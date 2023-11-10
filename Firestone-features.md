@@ -115,16 +115,35 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 Note: I'm planning a global revamp of some how the overlay features work, and it's possible (even likely) that most of these will become premium-only. The info will still be available inside the app itself (but you'll need to click a couple of times)
 
 * When selecting a hero / hero power / signature treasure, view their average win-rate, popularity, and how many high-wins decks the app has in store ([hero picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/a8206696-6084-4cb6-a3d4-10ab39fa5fdf), [hero power picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/60016d66-9009-42af-a20d-45ba57ae5cde), [signature treasure picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/4c145c98-82ab-47dd-a16c-dbf1e5fc9e57))
-
-
+* When building a deck, you can quickly copy the code of a deck that achieved 10+ wins for this hero / hero power / signature treasure combination, as well as browse all these decks if you want more details ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/8898a102-6a61-47de-9d35-c0953f4e2b0c))
+* View the synergies when picking up Treasures between fights ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/ebcfb7e8-3082-45fb-9a38-e03f896e4820))
 
 # Arena
 
 Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-vs-ads#arena)
 
+## App window
+
+* View the list of all your runs, along with your final rewards (TODO: replace the [picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7bd31d69-b5eb-4972-8fdd-9b461a545f4d) with something that has more details once I get to play some Arena)
+
+# Tavern Brawl
+
+## App window
+
+* View a recap of each class' winrate for this week's brawl, and quickly copy a deck code to play the brawl with ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/693feb9f-4508-4037-9b7e-aa9c24e9cbc7))
+
 # Mercenaries
 
 Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-vs-ads#mercenaries)
+
+## App Window
+
+* View a detailed recap of your mercs progression (see the [picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/aee325fd-c01a-4509-aa06-d29105c9d6f1)). Most notably, it tells you how many Coins are needed to max each one.
+* Get a quick overview of your PvP teams ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/6099d563-1c0e-48a0-aa28-e8812fed9827))
+
+## Overlay
+
+
 
 # Replays
 
