@@ -144,7 +144,15 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 
 ## Overlay
 
-
+* While in battle, view a recap of your team, their abilities, equipment and the number of time each skill has been used ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/b1d2881f-14bb-4ad4-afe4-c4a4536367c1))
+  * Same for your opponent
+  * When mousing over an ability, all its synergies are highlighted ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/47c16bd1-5489-4204-a26b-6c6b229f919c))
+  * Update the speed of the abilities as buffs / debuffs are applied, and lists the current active buffs ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/451bbd3d-1dda-432d-9179-48ae64c938fe))
+  * Includes the current turn in the battle, as well as the total number of turns since starting the map ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/46a2d790-f6a0-4837-ab94-d82e56f9d710))
+* While playing in PvE, see a recap of the action queue ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/884f8206-044d-43ab-8e67-1bf1101fecb5))
+* View the list of Tasks tailored to your current team, as well as their current progress ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/4dda2bdc-8fce-4d87-9e93-3b5c864d27b8)). 
+* You can also automatically create a team for the daily tasks, that will include the favorites you set up in the settings ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/cb083752-e4eb-42d4-aa82-699841bb1fe1))
+* Mousing over a loot when picking a treasure highlights the synergies your team have with this treasure ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/8113df68-d71b-4e7a-bf35-90d159292cda))
 
 # Replays
 
