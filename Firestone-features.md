@@ -179,6 +179,7 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
   * This only includes the packs opened while Firestone was running, so be careful if you also open packs on mobile
 * See an overview of your full collection with highlights of your complete sets ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/60998337-ae27-45e3-8b9f-efab73b0bcc4))
   * Includes the details on each of your cards, with the total number of copies you have (not limited to x9) ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/21430342-1986-42d9-87af-1cfd3b849334))
+* Listen to all the sound effects for cards, in any of the Hearthstone-supported languages ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/8084eaa2-e164-4424-9961-723ea138dfe2))
 * See an overview all the card backs, and see at a glance how far along you are to having them all ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/2c6e73c9-0c4d-4cd5-9288-94a4bff3c355))
 * Same for the hero skins([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/9a8f2d52-f49a-4b95-bbf4-6fb534f40cfc))
   * Available as well for Battlegrounds ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/ae92ac64-6222-41ad-b995-c101e7d000f1)) and Mercenaries
