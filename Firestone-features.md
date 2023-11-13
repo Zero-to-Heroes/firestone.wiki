@@ -1,7 +1,8 @@
 Firestone is an in-game companion app for Hearthstone, that includes everything you need while playing. 
 Its main components are:
 - an in-game decktracker and overlays for all Constructed modes
-- an in-game overlay and live info window for Battlegrounds
+- an in-game overlay and live info window f
+or Battlegrounds
 - an in-game overlay for Mercenaries
 - a hub to collect and view all kind of stats, both personal and about the general meta, for the main game modes
 
@@ -13,6 +14,7 @@ This includes information that is common to all deck-based modes (Ladder, Duels,
 
 * Player decklist tracking
     * Know what is in your deck / hand / graveyard
+    * Dynamically track the effects some cards will have when played (e.g. [Tess](https://github.com/Zero-to-Heroes/firestone/assets/7889624/02426056-57f1-4053-924a-51b774a4b428), [Fizzle](https://github.com/Zero-to-Heroes/firestone/assets/7889624/9efff4c1-0cef-45a3-b84a-6474b990c4f5), [Mixtape](https://github.com/Zero-to-Heroes/firestone/assets/7889624/f729f5b7-df48-4e4f-9dfc-7eedbe97c651), etc.)
 * Opponent card tracking
     * Shows all the cards they have played
     * You can also import a decklist to populate the contents of their deck if you know what you're playing against
