@@ -204,8 +204,6 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 
 Firestone comes with an extension for Twitch (you can set it up from the Settings of the app). It gives your Twitch viewers a lot of cool capabilities, listed below.
 
-TODO: detail a bit more, add pictures
-
 ## Constructed
 
 * Interactive decklist, with all the in-app features (related cards, synergies, modern tracker layout that can be enabled) ([picture 1](https://github.com/Zero-to-Heroes/firestone/assets/7889624/caa7ccc4-49eb-4652-9294-300f65e4f454), [picture 2](https://github.com/Zero-to-Heroes/firestone/assets/7889624/ca61fbf8-0e69-4be2-bef1-b73da6e8620d))
@@ -213,8 +211,8 @@ TODO: detail a bit more, add pictures
 
 ## Battlegrounds
 
-* Mouse over the opponents on the leaderboard to view the last known information (last known board, tavern update timings, etc.)
-* Quickly see an overview of the status of all players in the lobby
-* Show battle odds
-* Interactive minions list
-* Mouse over any element of the game area (cards on board, in hand, hero power, quests, anomalies) to see a tooltip with the details of the card
+* Mouse over the opponents on the leaderboard to view the last known information (last known board, tavern update timings, etc.) ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/564efb67-1034-405d-a4cf-bc4e8950dc3a))
+* Quickly see an overview of the status of all players in the lobby ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/bf3c39c2-f44f-49ab-9f96-7c1f4e31a6f2))
+* Show battle odds ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/bfa656f3-2650-4139-92e2-4a05a1b494e7))
+* Interactive minions list ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/f518f3d7-bf94-4b13-8d06-f6561fa6d038))
+* Mouse over any element of the game area (cards on board, in hand, hero power, quests, anomalies) to see a tooltip with the details of the card ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/0a9ce938-9014-46d1-b54b-bb3b99188881))
