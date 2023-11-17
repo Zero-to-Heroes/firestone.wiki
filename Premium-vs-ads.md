@@ -1,4 +1,7 @@
-This page is a summary of what you'll get if you become a premium user.
+To become a premium user, open Firestone, then click either on the "heart" icon at the bottom left of the app's main window, or on the "become premium" banner.
+
+![image](https://github.com/Zero-to-Heroes/firestone/assets/7889624/d7899ac3-e997-4b15-b7ad-4eed466e5074)
+
 
 ## Premium features
 
