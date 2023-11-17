@@ -1,0 +1,1 @@
+Moved to https://github.com/Zero-to-Heroes/firestone/wiki/Premium-features
