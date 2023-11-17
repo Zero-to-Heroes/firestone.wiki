@@ -35,7 +35,7 @@ This includes information that is common to all deck-based modes (Ladder, Duels,
 
 # Constructed
 
-Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-vs-ads#constructed)
+Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-features#constructed)
 
 ## App window
 
@@ -54,7 +54,7 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 
 # Battlegrounds
 
-Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-vs-ads#battlegrounds)
+Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-features#battlegrounds)
 
 ## App window
 
@@ -95,7 +95,7 @@ The BG window is another window, ideally used on a second screen, but that can a
 
 # Duels
 
-Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-vs-ads#duels)
+Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-features#duels)
 
 ## App window
 
@@ -124,7 +124,7 @@ Note: I'm planning a global revamp of some how the overlay features work, and it
 
 # Arena
 
-Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-vs-ads#arena)
+Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-features#arena)
 
 ## App window
 
@@ -138,7 +138,7 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 
 # Mercenaries
 
-Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-vs-ads#mercenaries)
+Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-features#mercenaries)
 
 ## App Window
 
@@ -174,7 +174,7 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 
 # Collection
 
-Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-vs-ads#collection)
+Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-features#collection)
 
 * Track your packs opened since you started playing Hearthstone (so including times before Firestone, or the packs you opened on other platforms like mobile) ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/89f4d30c-37f3-45ff-9905-fde1b73c9097))
   * Also see your five best packs ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/e0a63737-7bfc-4c5a-99d1-09a09627845d)). This however only tracks the packs opened while Firestone was running.
