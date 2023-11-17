@@ -1,5 +1,7 @@
 ## Checklist
 
+* If the game experience some stuttering / "choppy" animations while Firestone is running, you can try capping the game's FPS.
+  * To do so, edit the `options.txt` file in `%localappdata%\Blizzard\Hearthstone` and change / add the `targetframerate=60` to something lower (I use 60, others use 140 with success as well)
 * (Especially after a new patch) Close HS, close Firestone, restart Firestone, restart HS. This will force the app update (updating while the game is running does not always work well)
 * Check that the Overwolf overlay is enabled: https://support.overwolf.com/support/solutions/articles/9000178795-overwolf-game-settings
 * Run Firestone as admin (you'll have to close Overwolf and reopen it afterwards)
