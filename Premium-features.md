@@ -53,6 +53,8 @@ The following features are only available to premium users.
 ### Arena
 
 - Stats summary aggregated over all your Arena runs ([see picture](https://user-images.githubusercontent.com/7889624/226452806-01f291fb-8bec-4ffd-83e5-9cd6f7880846.png)).
+- Show class stats directly in the overlay when picking a class ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/cbcf803d-7685-412d-bcd9-2dd921c005ca))
+- Show card stats directly in the overlay when picking cards ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/b6b8fd32-3eab-4c89-aed3-fed1e92dd542))
 
 
 ### Collection
