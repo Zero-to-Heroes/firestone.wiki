@@ -129,6 +129,12 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 ## App window
 
 * View the list of all your runs, along with your final rewards (TODO: replace the [picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7bd31d69-b5eb-4972-8fdd-9b461a545f4d) with something that has more details once I get to play some Arena)
+* Class Tier List ([picture]())
+* Card stats ([picture]())
+
+## Overlays
+
+* While drafting, the first card pick of a run shows the stats for each of the options ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7cdf9aa7-9f1f-4922-9336-0bd0197e218a)). The other picks and the class infos can be unlocked with Premium.
 
 # Tavern Brawl
 
@@ -162,6 +168,7 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 * View a list of all your past games ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/27d643a4-14f5-41fd-ab4c-773889336ad7))
   * You can filter by game mode, then each game mode has a set of specific filters
   * You can notably filter by hero for the BG replays, or by hero/deck for constructed
+  * You can also search for specific opponents
 * You can view a play-by-play replay of all your games (including BG!), either directly in the app or online in your browser ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/af0a2f59-8849-4ad2-96c5-9a0cfdb265f7))
 * For BG games, you can view the recap of the live stats of the game, including the full battle history and the odds for each battle ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/51917aac-c0ea-4d1a-8c82-5fc28b033f1b))
   * You can directly import any battle in the simulator and see how you could have positioned your minions differently to improve your odds
@@ -188,7 +195,6 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
   * The skins are available as well for Battlegrounds ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/ae92ac64-6222-41ad-b995-c101e7d000f1)) and Mercenaries
 * Get notifications when you open new cards / second copies ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/82bb8810-b5d4-4f78-95de-d8746c6ab973))
 
-
 # Profile
 
 * View a recap of your ALL-TIME stats for the various game modes. This includes all platforms (PC, mobile) and the time when you didn't have Firestone running:
@@ -196,6 +202,10 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
   * Arena ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/c37c1f41-7795-48ac-901a-0cc85f61228c))
   * Battlegrounds ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/d45ed405-4800-4a14-b382-af3dd9a92018))
   * Duels ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/59308d46-efa1-44b0-93ea-3c1f17828ff7))
+
+# Streams
+
+* View a list of all streamers currently playing with the Firestone Twitch extension enabled ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/e4a17c23-c97f-4f8e-9845-9b0dd0f145bf))
 
 # General
 
@@ -218,3 +228,7 @@ Firestone comes with an extension for Twitch (you can set it up from the Setting
 * Show battle odds ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/bfa656f3-2650-4139-92e2-4a05a1b494e7))
 * Interactive minions list ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/f518f3d7-bf94-4b13-8d06-f6561fa6d038))
 * Mouse over any element of the game area (cards on board, in hand, hero power, quests, anomalies) to see a tooltip with the details of the card ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/0a9ce938-9014-46d1-b54b-bb3b99188881))
+
+## App
+
+* Appear in the Streams tab inside the app to increase your visibility. You only need to play with the Firestone Twitch extension running ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/e4a17c23-c97f-4f8e-9845-9b0dd0f145bf))
