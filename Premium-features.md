@@ -67,7 +67,14 @@ The following features are only available to premium users.
 
 - More room on the Mercenaries page, to show all the Coins columns by default ([see picture](https://user-images.githubusercontent.com/7889624/226452317-4189fed4-356f-47f5-95e9-708909a5de05.png)).
 
+### General
+
+- Set a custom status message on Discord, via the use of placeholders ([Discord status](https://github.com/Zero-to-Heroes/firestone/assets/7889624/30ab6bce-bb23-4ddc-886a-19d5f22c292d), [settings](https://github.com/Zero-to-Heroes/firestone/assets/7889624/fe820133-6820-4a84-892f-a32fdad26aa0))
+
+
 ### Website
+
+NOTE: this hasn't been updated recently, and I want to rework it to integrate more features from the app.
 
 Premium users will have full access to https://www.firestoneapp.gg, which will provide some of the information that is present in the app but directly on the website, to be accessed from everywhere.
 
