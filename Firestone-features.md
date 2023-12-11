@@ -209,6 +209,9 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 
 # General
 
+Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-features#general)
+
+* Broadcast your current status on Discord ([picture]())
 * Get notified when it's your turn to play (taskbar icon blinks)
 * The app is highly customizable, and almost every feature can be enabled or disabled separately. 
 
