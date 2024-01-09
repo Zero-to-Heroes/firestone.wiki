@@ -22,7 +22,8 @@ This includes information that is common to all deck-based modes (Ladder, Duels,
     * Turn at which the card was drawn
     * Shows an icon with the card image if the card in hand is known
     * Shows buffs that the card received
-    * Also indicates other statuses, like whether the card has been forged
+    * Also indicates other statuses, like whether the card has been forged ([forged example](https://github.com/Zero-to-Heroes/firestone/assets/7889624/208187bf-a4f9-43fe-adc5-49ee0d1f06e1))
+
 * Counters to recap some critical information
     * Know your total attack on board, next fatigue damage you'll take, how many corpses you have spent this game, etc.
     * A non-exhaustive list can be found on [this screenshot](https://github.com/Zero-to-Heroes/firestone/assets/7889624/bd237aa7-59ac-4fe8-8595-53b08770fb43)
