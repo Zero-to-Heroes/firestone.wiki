@@ -13,7 +13,7 @@ This includes information that is common to all deck-based modes (Ladder, Duels,
 ![decktracker overlays overview](https://github.com/Zero-to-Heroes/firestone/assets/7889624/a21e9ac1-8284-435d-97ac-76bf8bdb2c0e)
 
 * Player decklist tracking
-    * Know what is in your deck / hand / graveyard
+    * Know what is in your deck / hand / board / graveyard thanks to collapsible zones ([picture 1](https://github.com/Zero-to-Heroes/firestone/assets/7889624/0a2820f4-4607-43a7-8159-6980172a7b46), [picture 2](https://github.com/Zero-to-Heroes/firestone/assets/7889624/54f356ee-fc22-4946-813b-1080f83922a3), [picture 3](https://github.com/Zero-to-Heroes/firestone/assets/7889624/347e02bb-25da-4739-9b8c-a4fb56308037))
     * Dynamically track the effects some cards will have when played (e.g. [Tess](https://github.com/Zero-to-Heroes/firestone/assets/7889624/02426056-57f1-4053-924a-51b774a4b428), [Fizzle](https://github.com/Zero-to-Heroes/firestone/assets/7889624/9efff4c1-0cef-45a3-b84a-6474b990c4f5), [Mixtape](https://github.com/Zero-to-Heroes/firestone/assets/7889624/f729f5b7-df48-4e4f-9dfc-7eedbe97c651), etc.)
 * Opponent card tracking
     * Shows all the cards they have played
