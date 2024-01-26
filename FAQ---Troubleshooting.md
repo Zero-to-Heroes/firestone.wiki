@@ -25,6 +25,7 @@ A bit more details on all the steps needed to run as admin:
 ![image](https://user-images.githubusercontent.com/7889624/174729070-a0a5fcf0-c26f-44c7-8622-713c05d42a84.png)
 * Restart Overwolf (some users had to restart their full computer)
 * Then you can restart HS
+* If it still doesn't work (even after **a full computer restart**), check if Hearthstone itself is running as admin. If it is, try to run it without admin privileges.
 
 ### Check if the app is running as admin
 
