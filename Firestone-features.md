@@ -131,8 +131,10 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 ## App window
 
 * View the list of all your runs, along with your final rewards (TODO: replace the [picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7bd31d69-b5eb-4972-8fdd-9b461a545f4d) with something that has more details once I get to play some Arena)
-* Class Tier List ([picture]())
-* Card stats ([picture]())
+* Class Tier List ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/a1c60808-5e4a-49cf-8a10-d4bea8beddd8))
+* Card stats ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/49d7ba99-998a-4719-b7bb-22f77d2906dc))
+* Show the stats for the first card of each draft directly in the overlay ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/6ebc3c84-9805-4f45-a1ba-4359afc48be8))
+* Highlight synergies with your deck when mousing over a card while drafting ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/765b2c10-86fe-48e8-94d7-a48c46a69bfc))
 
 ## Overlays
 
