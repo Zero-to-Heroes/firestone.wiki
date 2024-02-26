@@ -46,6 +46,9 @@ The following features are only available to premium users.
 
 - More comfortable view for the Deckbuilder, which can now take the whole app space ([see picture](https://user-images.githubusercontent.com/7889624/226451591-6b9e3ac1-93c5-4e73-adc1-5d21309dcbde.png)).
 
+- You can now mouse over the cards in your hand (in Hearthstone itself) to highlight related cards in your decklist (![picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/0cb1b11c-b270-4ee9-97d1-31f44cba15c8)) (since 13.6)
+
+
 ### Duels
 
 - Stats summary aggregated over all your Duels runs ([see picture](https://user-images.githubusercontent.com/7889624/226452474-0466e998-a813-41ba-8a66-3dd54e4c1ca4.png)).
