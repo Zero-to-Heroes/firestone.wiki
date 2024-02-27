@@ -1,8 +1,7 @@
 Firestone is an in-game companion app for Hearthstone, that includes everything you need while playing. 
 Its main components are:
 - an in-game decktracker and overlays for all Constructed modes
-- an in-game overlay and live info window f
-or Battlegrounds
+- an in-game overlay and live info window for Battlegrounds
 - an in-game overlay for Mercenaries
 - a hub to collect and view all kind of stats, both personal and about the general meta, for the main game modes
 
@@ -75,12 +74,16 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 
 * View the odds to win each battle ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/59457e2c-4336-4a55-b758-14b057bd50b9))
   * You can configure this to only show up once the battle is over
-  * You can also see graphic examples of how the simulation went for a specific battle ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/23ec0552-a881-43af-ab70-50dc35fdceb1))
+  * You can also see play-by-play examples of how the simulation went for a specific battle ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/23ec0552-a881-43af-ab70-50dc35fdceb1))
 * Browse all the minions available in the lobby, including their golden versions. They can be grouped by tier, mechanics or tribe ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/24b257e9-44eb-44fe-81e0-69f92d73cd3e))
   * Also includes a current turn counter
 * Mouse over the leaderboard to view information about your last opponent, like their last board, when they leveled up or if they had new triples since the last time you fought them ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/6f1124a7-b38d-448c-812e-a30a1c4736ca))
   * Also quickly see who your last opponent was
 * See a recap of your current play session - number of games played, placements, last warbands and MMR changes since your last reset ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/8f409fed-c6bf-485f-a80c-d2623442cbfc))
+
+* Get various counter widgets that keep track of useful information, for you and your viewers if you're streaming, like the current Blood Gem values ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/b9734514-6cb9-441c-892d-d3af03b3fae7)), how much more gold you'll get next turn ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/76c96495-a424-48ad-9592-b898315d1f5e)), and more.
+
+
 * Highlight specific minions in the shop so you don't accidentally miss one you're interested in ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/55b6c785-2d0f-4991-a289-669e47df1724))
 * Show the list of available / banned tribes as a widget. A bit redundant now that you can show the tribes in the minions list itself, but still very visual ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/9a561564-8e61-4a4d-8326-6546b92ca875))
 * See achievements completed for each hero during hero selection ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/4f81711e-60fa-4c1d-a7bf-8166b9bb1a1a))
