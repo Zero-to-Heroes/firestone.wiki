@@ -19,7 +19,8 @@ This includes information that is common to all deck-based modes (Ladder, Duels,
     * You can also import a decklist to populate the contents of their deck if you know what you're playing against
 * Opponent hand card tracking
     * Turn at which the card was drawn
-    * Shows an icon with the card image if the card in hand is known
+    * Shows an icon with the card image if the card in hand is known. It also supports flagging Unknown Mixed Concoctions ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/0f8fca39-460a-4d42-a53e-a6d9b3958020) since 13.6)
+
     * Shows buffs that the card received
     * Also indicates other statuses, like whether the card has been forged ([forged example](https://github.com/Zero-to-Heroes/firestone/assets/7889624/208187bf-a4f9-43fe-adc5-49ee0d1f06e1))
 
