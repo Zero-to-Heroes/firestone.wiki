@@ -54,6 +54,12 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 * In-app deckbuilder. It highlights synergies, and is more reactive than the in-game deckbuilder ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/95b07770-fb6c-461b-84c7-da172636a5ce))
     * You can save your deck for later, or directly copy its code to import into Hearthstone
 
+## Overlay
+
+* See mulligan information directly in the overlay. It tells you, for the archetype you're playing, which cards have the biggest impact when kept during mulligan, and how much others keep this card during mulligan ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7cabcee6-5ad8-470d-b843-cfdf17164a56)). Details about where this data comes from (ranks, sample size) is visible at the bottom of the deck mulligan overview. (since 13.7)
+    * Free users can have access to the mulligan overlay info a few times per day, and it is unlimited for premium users
+
+
 # Battlegrounds
 
 Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-features#battlegrounds)
