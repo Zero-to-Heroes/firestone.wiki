@@ -148,7 +148,8 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 
 ## Overlays
 
-* While drafting, the first card pick of a run shows the stats for each of the options ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7cdf9aa7-9f1f-4922-9336-0bd0197e218a)). The other picks and the class infos can be unlocked with Premium.
+* While drafting, the first card pick of a run shows the stats for each of the options ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/022c33e7-0b62-42ec-8312-cba61872c84e)). The other picks and the class infos can be unlocked with Premium.
+
 
 # Tavern Brawl
 
