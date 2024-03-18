@@ -144,12 +144,13 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
     * Also see your deck score ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/b372c240-d4f8-4c8a-9ed2-5cac1575b6b0), starting with 13.7)
 * Class Tier List ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/a1c60808-5e4a-49cf-8a10-d4bea8beddd8))
 * Card stats ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/49d7ba99-998a-4719-b7bb-22f77d2906dc))
-* Show the stats for the first card of each draft directly in the overlay ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/6ebc3c84-9805-4f45-a1ba-4359afc48be8))
-* Highlight synergies with your deck when mousing over a card while drafting ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/765b2c10-86fe-48e8-94d7-a48c46a69bfc))
+* View a list of recent decks that went to 10+ wins ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7148da4f-d779-4792-b0ce-23649e5eb20c)) and view details about their draft ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7dbb6c91-d9c7-4086-b1f9-814db1daeda0)) (since 13.7)
 
 ## Overlays
 
 * While drafting, the first card pick of a run shows the stats for each of the options ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/022c33e7-0b62-42ec-8312-cba61872c84e)). The other picks and the class infos can be unlocked with Premium.
+* Show the stats for the first card of each draft directly in the overlay ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/6ebc3c84-9805-4f45-a1ba-4359afc48be8))
+* Highlight synergies with your deck when mousing over a card while drafting ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/765b2c10-86fe-48e8-94d7-a48c46a69bfc))
 
 
 # Tavern Brawl
