@@ -1,7 +1,7 @@
 Firestone is an in-game companion app for Hearthstone, that includes everything you need while playing. 
 Its main components are:
 - an in-game decktracker and overlays for all Constructed modes
-- an in-game overlay and live info window for Battlegrounds
+- an in-game overlay and live info window for batt
 - an in-game overlay for Mercenaries
 - a hub to collect and view all kind of stats, both personal and about the general meta, for the main game modes
 
@@ -91,7 +91,8 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 * Highlight specific minions in the shop so you don't accidentally miss one you're interested in ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/55b6c785-2d0f-4991-a289-669e47df1724))
 * Show the list of available / banned tribes as a widget. A bit redundant now that you can show the tribes in the minions list itself, but still very visual ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/9a561564-8e61-4a4d-8326-6546b92ca875))
 * See achievements completed for each hero during hero selection ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/4f81711e-60fa-4c1d-a7bf-8166b9bb1a1a))
-* View the MMR of your opponents ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/a461e075-6b49-4bb3-8ce0-15bbec8059b3)). NOTE: this uses the official leaderboards to do a name lookup; as such, it is not totally reliable, and won't work for low- or medium-MMR players.
+* View the MMR of your opponents ([picture 1](https://github.com/Zero-to-Heroes/firestone/assets/7889624/a461e075-6b49-4bb3-8ce0-15bbec8059b3), [picture 2](https://github.com/Zero-to-Heroes/firestone/assets/7889624/f3ce062a-658c-4648-93cb-5584077403af)). NOTE: this uses the official leaderboards to do a name lookup; as such, it is not totally reliable, and won't work for low- or medium-MMR players.
+
 
 ## BG window
 
