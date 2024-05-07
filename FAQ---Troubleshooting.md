@@ -31,6 +31,7 @@ A bit more details on all the steps needed to run as admin:
 * If it still doesn't work (even after **a full computer restart**), check if Hearthstone itself is running as admin. If it is, try to run it without admin privileges.
 * If you're still having issues, you can try to grant all permissions in that screen:
 ![image](https://github.com/Zero-to-Heroes/firestone/assets/7889624/dfbbc263-ca85-4214-9419-022279fd3dc5)
+* You can also try to run `sfc /scannow` in a command prompt, as this has solved the issue for at least 2 players
 
 
 ### Check if the app is running as admin
