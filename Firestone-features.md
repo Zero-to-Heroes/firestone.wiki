@@ -19,7 +19,7 @@ This includes information that is common to all deck-based modes (Ladder, Duels,
     * You can also import a decklist to populate the contents of their deck if you know what you're playing against
 * Opponent hand card tracking
     * Turn at which the card was drawn
-    * Shows an icon with the card image if the card in hand is known. It also supports flagging Unknown Mixed Concoctions ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/0f8fca39-460a-4d42-a53e-a6d9b3958020) since 13.6)
+    * Shows an icon with the card image if the card in hand is known. It also supports flagging Unknown Mixed Concoctions ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/0f8fca39-460a-4d42-a53e-a6d9b3958020))
 
     * Shows buffs that the card received
     * Also indicates other statuses, like whether the card has been forged ([forged example](https://github.com/Zero-to-Heroes/firestone/assets/7889624/208187bf-a4f9-43fe-adc5-49ee0d1f06e1))
@@ -56,7 +56,7 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 
 ## Overlay
 
-* See mulligan information directly in the overlay. It tells you, for the archetype you're playing, which cards have the biggest impact when kept during mulligan, and how much others keep this card during mulligan ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7cabcee6-5ad8-470d-b843-cfdf17164a56)). Details about where this data comes from (ranks, sample size) is visible at the bottom of the deck mulligan overview. (since 13.7)
+* See mulligan information directly in the overlay. It tells you, for the archetype you're playing, which cards have the biggest impact when kept during mulligan, and how much others keep this card during mulligan ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7cabcee6-5ad8-470d-b843-cfdf17164a56)). Details about where this data comes from (ranks, sample size) is visible at the bottom of the deck mulligan overview.
     * Free users can have access to the mulligan overlay info a few times per day, and it is unlimited for premium users
 
 
@@ -143,14 +143,16 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
     * Also see your deck score ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/b372c240-d4f8-4c8a-9ed2-5cac1575b6b0), starting with 13.7)
 * Class Tier List ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/a1c60808-5e4a-49cf-8a10-d4bea8beddd8))
 * Card stats ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/49d7ba99-998a-4719-b7bb-22f77d2906dc))
-* View a list of recent decks that went to 10+ wins ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7148da4f-d779-4792-b0ce-23649e5eb20c)) and view details about their draft ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7dbb6c91-d9c7-4086-b1f9-814db1daeda0)) (since 13.7)
+* View a list of recent decks that went to 10+ wins ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7148da4f-d779-4792-b0ce-23649e5eb20c)) and view details about their draft ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7dbb6c91-d9c7-4086-b1f9-814db1daeda0))
+* View a recap of your personal stats ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/5293195e-4a49-4c62-9248-ccb39271054f) TODO: update the pic once I've played more arena once more). (since 13.13)
 
 ## Overlays
 
 * While drafting, the first card pick of a run shows the stats for each of the options ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/022c33e7-0b62-42ec-8312-cba61872c84e)). The other picks and the class infos can be unlocked with Premium.
 * Show the stats for the first card of each draft directly in the overlay ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/6ebc3c84-9805-4f45-a1ba-4359afc48be8))
 * Highlight synergies with your deck when mousing over a card while drafting ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/765b2c10-86fe-48e8-94d7-a48c46a69bfc))
-
+* See mulligan information directly in the overlay. It tells you, for the archetype you're playing, which cards have the biggest impact when kept during mulligan, and how much others keep this card during mulligan ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7cabcee6-5ad8-470d-b843-cfdf17164a56)). Details about where this data comes from (ranks, sample size) is visible at the bottom of the deck mulligan overview.
+** Free users can have access to the mulligan overlay info a few times per day, and it is unlimited for premium users
 
 # Tavern Brawl
 
