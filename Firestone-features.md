@@ -147,7 +147,8 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 * Class Tier List ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/a1c60808-5e4a-49cf-8a10-d4bea8beddd8))
 * Card stats ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/49d7ba99-998a-4719-b7bb-22f77d2906dc))
 * View a list of recent decks that went to 10+ wins ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7148da4f-d779-4792-b0ce-23649e5eb20c)) and view details about their draft ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7dbb6c91-d9c7-4086-b1f9-814db1daeda0))
-* View a recap of your personal stats ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/5293195e-4a49-4c62-9248-ccb39271054f) TODO: update the pic once I've played more arena once more). (since 13.13)
+* View a recap of your personal stats ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/898bb00d-5fa1-4c15-b800-e58b3836b6ed) TODO: update the pic once I've played more arena once more). (since 13.13.4)
+
 
 ## Overlays
 
