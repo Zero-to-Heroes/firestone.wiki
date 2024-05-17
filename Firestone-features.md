@@ -67,7 +67,7 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 ## App window
 
 * View overview of the meta ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/5b5ab7bc-99dc-4657-8bf9-120ed1a268ae))
-  ** Inspect the impact of each tribe on each hero ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/b00a7c6f-565e-41d1-9938-8036033fcb3c))
+    * Inspect the impact of each tribe on each hero ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/b00a7c6f-565e-41d1-9938-8036033fcb3c))
 * View detailed stats for each hero, including your own stats ([picture 1](https://github.com/Zero-to-Heroes/firestone/assets/7889624/fc120339-d1bd-4a9a-a129-961166a1eb7f), [picture 2](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7a6d3bf0-c6ed-49a7-84d7-af03651fb969), [picture 3](https://github.com/Zero-to-Heroes/firestone/assets/7889624/a9750f38-3af5-4d0b-850a-dc69171ae45c))
 * View overview of the meta stats for Quests and Rewards (when available) ([quests](https://github.com/Zero-to-Heroes/firestone/assets/7889624/d61e1a34-5637-4d60-9016-fef38006837a), [rewards](https://github.com/Zero-to-Heroes/firestone/assets/7889624/e6fd252d-2f6f-4485-95c2-a3882093a44d))
 * Graph your MMR evolution over time ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/dde70ac4-3426-4f34-827d-117526f34340))
