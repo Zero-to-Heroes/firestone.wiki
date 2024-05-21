@@ -236,6 +236,9 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 * Broadcast your current status on Discord ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/b0b110ca-5fe3-40e0-9367-1a13985b6083))
 * Get notified when it's your turn to play (taskbar icon blinks)
 * The app is highly customizable, and almost every feature can be enabled or disabled separately. 
+* Redefine some of the colors used in the app to better suit your tastes / needs ([video](https://github.com/Zero-to-Heroes/firestone/assets/7889624/b26a51de-386d-4b6f-a545-8d0c887ccee1)) (since 13.14). The things you can tweak are for now very limited, but let me know (here or on Discord) if there are other things you want to change!
+
+
 
 # Twitch
 
