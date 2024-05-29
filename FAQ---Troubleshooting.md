@@ -17,7 +17,9 @@
 * Check that your in-game clock indicates the correct time. This can happen if your system time is not configured properly, typically the "Adjust for daylight saving time automatically" option is deactivated
 * If everything fails, and if your game is installed under C:\Program Files or C:\Program Files (x86), try moving the game to another folder. These folders are protected and might cause some issue when the app tries to read the game's information
 
-## Run as admin
+## Memory Reading Error / Run as admin
+
+The "Memory reading" error occurs when the app doesn't have the rights to access the game client's memory. Usually this is caused by issues with permissions / rights (and so running it as admin usually solves it).
 
 A bit more details on all the steps needed to run as admin:  
 * Close HS
