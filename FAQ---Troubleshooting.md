@@ -55,7 +55,7 @@ A bit more details on all the steps needed to run as admin:
 ![image](https://github.com/Zero-to-Heroes/firestone/assets/7889624/fea247cf-2905-40db-a84d-b77d77ac2cd5)
 
 
-## Other more specific issues
+## Other things to try
 
 ### Virgin media, Web Safe
 
@@ -63,7 +63,7 @@ If you're using Virgin Media to connect (at least from the UK), it looks like "V
 
 There have been other similar issues with Web Safe, and adding an exception for static.zerotoheroes.com seems to do the trick.
 
-### Other things to try
+### DNS
 
 From another user who had the same issue:
 
@@ -78,3 +78,7 @@ More detailed instructions:
 5. Select Use the following DNS Server
 6. Set to 8.8.8.8 (Google) 
 7. Close and open Firestone. 
+
+### Hard kill apps
+
+> Hello, closed firestone from task manager as well as overwolf and after opening it again everything worked as intended. A simple restart to firestone didn't solve the issue.
