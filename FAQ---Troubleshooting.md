@@ -12,6 +12,7 @@
 <img src="https://user-images.githubusercontent.com/7889624/230759454-fa0a45a8-ae97-47f0-a2c9-f1d26cd531a4.png"  width="600">
 
 * It has been found out that DirectX 12 can interfere with the overlay rendering. Try to disable it to see if it improves the situation (TODO: detailed instructions needed)
+* There can be issues with RivaTuner / MSI AfterBurner. See https://support.overwolf.com/en/support/solutions/articles/9000177860-overwolf-and-conflicts-with-rivatuner
 
 * If Firestone is flashing / blinking, it could be an issue with a new Lenovo app called LegionZone. Try deactivating it to see if it solve the issue.
 * Check that your in-game clock indicates the correct time. This can happen if your system time is not configured properly, typically the "Adjust for daylight saving time automatically" option is deactivated
