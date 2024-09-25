@@ -1,22 +1,32 @@
-## Checklist
+## General checklist
 
-* If the game experience some stuttering / "choppy" animations while Firestone is running, you can try capping the game's FPS.
-  * To do so, edit the `options.txt` file in `%localappdata%\Blizzard\Hearthstone` and change / add the `targetframerate=60` to something lower (I use 60, others use 140 with success as well)
 * (Especially after a new patch) Close HS, close Firestone, restart Firestone, restart HS. This will force the app update (updating while the game is running does not always work well)
-* Check that the Overwolf overlay is enabled: https://support.overwolf.com/support/solutions/articles/9000178795-overwolf-game-settings
-* Run Firestone as admin (you'll have to close Overwolf and reopen it afterwards)
 * Check (while HS is running) whether you have a `Decks.log` file in your <Hearthstone install folder>/Logs/Hearthstone_XXX directory. If not, reboot HS
-* Check if you can access https://static.zerotoheroes.com/hearthstone/jsoncards/cards_enUS.json and https://static.firestoneapp.com/data/i18n/enUS.json?v=736-main from your browser. If not, this means that there is an issue with your router / ISP / VPN that blocks access to AWS. Parental control is also known cause for this issue. **IMPORTANT**: this seems to be a more a more prevalent cause of issue recently, so please check your parental control settings (also with your ISP), and whitelist https://static.zerotoheroes.com and https://static.firestoneapp.com 
 * Check if you can launch Firestone on the desktop (meaning when HS is not running). If nothing happens, please create a log zip and send it to me manually (on Discord for instance). See https://support.overwolf.com/en/support/solutions/articles/9000176827-how-to-get-your-overwolf-logs
+* If Firestone is flashing / blinking, it could be an issue with a new Lenovo app called LegionZone. Try deactivating it to see if it solve the issue.
+* Check that your in-game clock indicates the correct time. This can happen if your system time is not configured properly, typically the "Adjust for daylight saving time automatically" option is deactivated
+
+## App isn't showing
+
+* Check that the Overwolf overlay is enabled: https://support.overwolf.com/support/solutions/articles/9000178795-overwolf-game-settings
+* Run Firestone as admin (you'll have to close Overwolf and reopen it afterwards). See below for more details
+* Check if you can access https://static.zerotoheroes.com/hearthstone/jsoncards/cards_enUS.json and https://static.firestoneapp.com/data/i18n/enUS.json?v=736-main from your browser. If not, this means that there is an issue with your router / ISP / VPN that blocks access to AWS. Parental control is also known cause for this issue. **IMPORTANT**: this seems to be a more a more prevalent cause of issue recently, so please check your parental control settings (also with your ISP), and whitelist https://static.zerotoheroes.com and https://static.firestoneapp.com 
+* It has been found out that DirectX 12 can interfere with the overlay rendering. Try to disable it to see if it improves the situation (TODO: detailed instructions needed)
+* If everything fails, and if your game is installed under C:\Program Files or C:\Program Files (x86), try moving the game to another folder. These folders are protected and might cause some issue when the app tries to read the game's information
+
+### A few specific widgets are not showing
+
 * If you can't see some widgets (e.g. you can't see your tracker, but can see the turn at which cards have been drawn in the opponent's hand), it's possible that they have moved off-screen. You can reset (all) widget positions using this button in the settings:
 <img src="https://user-images.githubusercontent.com/7889624/230759454-fa0a45a8-ae97-47f0-a2c9-f1d26cd531a4.png"  width="600">
 
-* It has been found out that DirectX 12 can interfere with the overlay rendering. Try to disable it to see if it improves the situation (TODO: detailed instructions needed)
+## Game is crashing
+
 * There can be issues with RivaTuner / MSI AfterBurner. See https://support.overwolf.com/en/support/solutions/articles/9000177860-overwolf-and-conflicts-with-rivatuner
 
-* If Firestone is flashing / blinking, it could be an issue with a new Lenovo app called LegionZone. Try deactivating it to see if it solve the issue.
-* Check that your in-game clock indicates the correct time. This can happen if your system time is not configured properly, typically the "Adjust for daylight saving time automatically" option is deactivated
-* If everything fails, and if your game is installed under C:\Program Files or C:\Program Files (x86), try moving the game to another folder. These folders are protected and might cause some issue when the app tries to read the game's information
+## Game is slow
+
+* If the game experience some stuttering / "choppy" animations while Firestone is running, you can try capping the game's FPS.
+  * To do so, edit the `options.txt` file in `%localappdata%\Blizzard\Hearthstone` and change / add the `targetframerate=60` to something lower (I use 60, others use 140 with success as well)
 
 ## Memory Reading Error / Run as admin
 
