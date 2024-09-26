@@ -65,6 +65,15 @@ A bit more details on all the steps needed to run as admin:
 
 ![image](https://github.com/Zero-to-Heroes/firestone/assets/7889624/fea247cf-2905-40db-a84d-b77d77ac2cd5)
 
+## App doesn't update
+
+ 1. Exit Overwolf
+ 2. Open the folder C:\Users\<your_user_name>\AppData\Local\Overwolf\Extensions\
+ 3. Delete the folder named 'lnknbakkpommmjjdnelmfbjjdbocfpnpbkijjnob'
+ 4. Open the folder C:\Users\<your_user_name>\AppData\Local\Overwolf\PackagesCache\
+ 5. Delete the folder named 'lnknbakkpommmjjdnelmfbjjdbocfpnpbkijjnob'
+ 6. Launch Overwolf
+ 7. Try to install the app again
 
 ## Other things to try
 
