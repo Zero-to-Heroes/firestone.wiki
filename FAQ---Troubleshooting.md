@@ -1,3 +1,11 @@
+## 对于中国大陆用户 - For users from mainland China
+
+* 我听说，如果你同时安装了“中国大陆”客户端和“世界其他地区”客户端，Firestone 只能在其中一个客户端上运行。我目前正在调查此事。
+    * 如果你的情况如此，请随时通过 seb@firestoneapp.com 与我联系
+
+* I've been told that if you have both the "mainland China" client and the "rest of the world" client installed, Firestone will only work on one of them. I'm currently investigating this.
+    * If that's the case for you, please don't hesitate to reach out to me at seb@firestoneapp.com
+
 ## General checklist
 
 * (Especially after a new patch) Close HS, close Firestone, restart Firestone, restart HS. This will force the app update (updating while the game is running does not always work well)
