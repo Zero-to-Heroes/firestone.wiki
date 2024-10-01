@@ -25,7 +25,9 @@
 ### A few specific widgets are not showing
 
 * If you can't see some widgets (e.g. you can't see your tracker, but can see the turn at which cards have been drawn in the opponent's hand), it's possible that they have moved off-screen. You can reset (all) widget positions using this button in the settings:
-<img src="https://user-images.githubusercontent.com/7889624/230759454-fa0a45a8-ae97-47f0-a2c9-f1d26cd531a4.png"  width="600">
+<img src="https://github.com/user-attachments/assets/698b9c53-8d69-42d0-b5cf-ced0e74e358e"  width="600">
+
+
 
 ## Game is crashing
 
