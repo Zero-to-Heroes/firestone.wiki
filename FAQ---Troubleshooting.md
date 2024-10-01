@@ -1,10 +1,10 @@
 ## 对于中国大陆用户 - For users from mainland China
 
-* 我听说，如果你同时安装了“中国大陆”客户端和“世界其他地区”客户端，Firestone 只能在其中一个客户端上运行。我目前正在调查此事。
-    * 如果你的情况如此，请随时通过 seb@firestoneapp.com 与我联系
+* 我听说如果你同时安装了“中国大陆”客户端和“世界其他地区”客户端，Firestone 只能在其中一个客户端上运行。
+    * 看来你可以在登录后转到“收藏”屏幕来解决这个问题
 
-* I've been told that if you have both the "mainland China" client and the "rest of the world" client installed, Firestone will only work on one of them. I'm currently investigating this.
-    * If that's the case for you, please don't hesitate to reach out to me at seb@firestoneapp.com
+* I've been told that if you have both the "mainland China" client and the "rest of the world" client installed, Firestone will only work on one of them.
+    * It looks like you can fix this by going to the "Collection" screen once you're logged in
 
 ## General checklist
 
