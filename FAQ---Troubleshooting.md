@@ -46,13 +46,16 @@ A bit more details on all the steps needed to run as admin:
 * Close HS
 * Close Overwolf
 * Change Firestone and/or Overwolf shortcuts to "run as admin"
-![image](https://user-images.githubusercontent.com/7889624/174729070-a0a5fcf0-c26f-44c7-8622-713c05d42a84.png)
     * Overwolf.exe and OverwolfLauncher.exe should be run as admin
     * You can also active the "apply to all users" button
+
+![image](https://user-images.githubusercontent.com/7889624/174729070-a0a5fcf0-c26f-44c7-8622-713c05d42a84.png)
+
 * Restart Overwolf (some users had to restart their full computer)
 * Then you can restart HS
 * If it still doesn't work (even after **a full computer restart**), check if Hearthstone itself is running as admin. If it is, try to run it without admin privileges.
 * If you're still having issues, you can try to grant all permissions in that screen:
+
 ![image](https://github.com/Zero-to-Heroes/firestone/assets/7889624/dfbbc263-ca85-4214-9419-022279fd3dc5)
 
 ### Other things to try if you have the "Memory reading" error
