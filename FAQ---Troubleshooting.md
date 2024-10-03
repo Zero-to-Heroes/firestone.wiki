@@ -62,7 +62,7 @@ A bit more details on all the steps needed to run as admin:
 
 * You can also try to run `sfc /scannow` in a command prompt, as this has solved the issue for at least 2 players
 * "Manually ending all processes related to hearthstone, bnet, overwolf, firestone, etc and then relaunching hs and firestone seems to have fixed it. A regular restart of hearthstone and overwolf/firestone via the system tray didn't"
-* One user managed to solve this issue by installing Firestone in the same subdirectory as Hearthstone, so might be worth a try
+* One user managed to solve this issue by installing Overwolf in the same subdirectory as Hearthstone (like `D:\Blizzard\HS\Hearthstone` and `D:\Blizzard\HS\Overwolf`), so might be worth a try
 
 
 ### Check if the app is running as admin
