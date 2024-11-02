@@ -27,7 +27,14 @@
 * If you can't see some widgets (e.g. you can't see your tracker, but can see the turn at which cards have been drawn in the opponent's hand), it's possible that they have moved off-screen. You can reset (all) widget positions using this button in the settings:
 <img src="https://github.com/user-attachments/assets/698b9c53-8d69-42d0-b5cf-ced0e74e358e"  width="600">
 
+## Images are not showing 
 
+* Check if you're able to display this in your browser: https://static.firestoneapp.com/cards/enUS/512/EX1_014t.png
+  * If not, this means that something is blocking access to Firestone's content. This is usually a Firewall or Antivirus on your local machine, but can sometimes come from your Internet Service Provider. See https://github.com/Zero-to-Heroes/firestone/wiki/FAQ---Troubleshooting#other-things-to-try
+* If you can display it in your browser, but not in the app, this means that something is preventing the app to access this content. 
+  * Try disabling your firewall and anti-virus
+  * If nothing helps, this probably means some other security restriction is at work, but this will be very specific to your computer
+    * If you manage to solve this, please send me a message and I'll add what you did as a possible solution for others :)
 
 ## Game is crashing
 
