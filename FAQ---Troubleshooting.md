@@ -131,5 +131,5 @@ More detailed instructions:
 
 Below are a few things users did on their machine to resolve connectivity issues:
 
-> I've tempered with GoodbyeDPI settings and disabled QUIC protocol in Chrome, the site now loads fast and Firestone is working. Sorry for bothering you :( At least now I know where to look if it stops working again (I hope not, playing with Hearthsim decktracker is a nightmare).
+> I've tempered with GoodbyeDPI settings and disabled QUIC protocol in Chrome, the site now loads fast and Firestone is working.
 
