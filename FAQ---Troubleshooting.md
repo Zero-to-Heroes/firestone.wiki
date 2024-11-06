@@ -133,3 +133,4 @@ Below are a few things users did on their machine to resolve connectivity issues
 
 > I've tempered with GoodbyeDPI settings and disabled QUIC protocol in Chrome, the site now loads fast and Firestone is working.
 
+> Uninstalling and reinstalling Firestone worked for me
