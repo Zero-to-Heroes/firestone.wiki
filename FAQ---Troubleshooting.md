@@ -18,8 +18,9 @@
 
 * Check that the Overwolf overlay is enabled: https://support.overwolf.com/support/solutions/articles/9000178795-overwolf-game-settings
 * Run Firestone as admin (you'll have to close Overwolf and reopen it afterwards). See below for more details
-* Check if you can access https://static.zerotoheroes.com/hearthstone/jsoncards/cards_enUS.json and https://static.firestoneapp.com/data/i18n/enUS.json?v=736-main from **Chrome**. If not, this means that there is an issue with your router / ISP / VPN that blocks access to AWS. Parental control is also known cause for this issue. **IMPORTANT**: this seems to be a more a more prevalent cause of issue recently, so please check your parental control settings (also with your ISP), and whitelist https://static.zerotoheroes.com and https://static.firestoneapp.com 
-** Also see the "connectivity issues" section at the bottom of this page
+* Check if you can access https://static.firestoneapp.com/data/i18n/enUS.json?v=736-main from **Chrome**. If not, this means that there is an issue with your router / ISP / VPN that blocks access to AWS. Parental control is also known cause for this issue. 
+    * **IMPORTANT**: this seems to be a more a more prevalent cause of issue recently, so please check your parental control settings (also with your ISP), and whitelist https://static.zerotoheroes.com and https://static.firestoneapp.com   
+    * Also see the "connectivity issues" section at the bottom of this page
 * It has been found out that DirectX 12 can interfere with the overlay rendering. Try to disable it to see if it improves the situation (TODO: detailed instructions needed)
 * If everything fails, and if your game is installed under C:\Program Files or C:\Program Files (x86), try moving the game to another folder. These folders are protected and might cause some issue when the app tries to read the game's information
 
