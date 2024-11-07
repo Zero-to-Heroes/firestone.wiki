@@ -31,7 +31,7 @@
 
 ## Images are not showing 
 
-* Check if you're able to display this in your browser: https://static.firestoneapp.com/cards/enUS/512/EX1_014t.png
+* Check if you're able to display this **using Google Chrome**: https://static.firestoneapp.com/cards/enUS/512/EX1_014t.png
   * If not, this means that something is blocking access to Firestone's content. This is usually a Firewall or Antivirus on your local machine, but can sometimes come from your Internet Service Provider. See https://github.com/Zero-to-Heroes/firestone/wiki/FAQ---Troubleshooting#other-things-to-try
 * If you can display it in your browser, but not in the app, this means that something is preventing the app to access this content. 
   * Try disabling your firewall and anti-virus
