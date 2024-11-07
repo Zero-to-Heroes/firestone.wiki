@@ -48,6 +48,7 @@
 
 * If the game experience some stuttering / "choppy" animations while Firestone is running, you can try capping the game's FPS.
   * To do so, edit the `options.txt` file in `%localappdata%\Blizzard\Hearthstone` and change / add the `targetframerate=60` to something lower (I use 60, others use 140 with success as well)
+* > I have AMD GPU and I just switch off AMD FreeSync in HS and there is no more lagging.
 
 ## Memory Reading Error / Run as admin
 
