@@ -35,6 +35,7 @@
   * If not, this means that something is blocking access to Firestone's content. This is usually a Firewall or Antivirus on your local machine, but can sometimes come from your Internet Service Provider. See https://github.com/Zero-to-Heroes/firestone/wiki/FAQ---Troubleshooting#other-things-to-try
 * If you can display it in your browser, but not in the app, this means that something is preventing the app to access this content. 
   * Try disabling your firewall and anti-virus
+      * > I found the firewall settings and set all the "overwolf" related settings to pass, which solved the problem. 
   * If nothing helps, this probably means some other security restriction is at work, but this will be very specific to your computer
     * If you manage to solve this, please send me a message and I'll add what you did as a possible solution for others :)
 
