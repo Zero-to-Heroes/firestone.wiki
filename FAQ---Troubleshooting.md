@@ -133,8 +133,10 @@ More detailed instructions:
 
 Below are a few things users did on their machine to resolve connectivity issues:
 
-> I've tempered with GoodbyeDPI settings and disabled QUIC protocol in Chrome, the site now loads fast and Firestone is working.
-
 > Uninstalling and reinstalling Firestone worked for me
 
-> For russian users: yesterday it started to block websites with Cloudflare ECH feature. Maybe they started it earlier and we knew it yesterday. I added [cloudflare-ech.com](http://cloudflare-ech.com/) in the blacklist txt file that is used by GoodbyeDPI and Firestone opened with success. Disabled it - not opening again. So it seems something uses this feature in resources that Firstone needs to run.
+> Both of those things apply specifically to GoodbyeDPI users. For it to work in Google Chrome, you have to go to chrome://flags and disable three specific flags:
+> 1. #enable-quic
+> 2. #enable-tls-kyber
+> 3. #use-ml-kem
+> Since some users seem to have issues just with [cloudflare-ech.com](http://cloudflare-ech.com/) (it was banned by some providers in Russia a couple of days ago) so adding it to the blacklist txt solves the issue. I would also add [static.firestoneapp.com](http://static.firestoneapp.com/) to that list but it wasn't necessary in my case.
