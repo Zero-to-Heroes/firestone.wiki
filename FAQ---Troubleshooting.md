@@ -140,3 +140,10 @@ Below are a few things users did on their machine to resolve connectivity issues
 > 2. #enable-tls-kyber
 > 3. #use-ml-kem
 > Since some users seem to have issues just with [cloudflare-ech.com](http://cloudflare-ech.com/) (it was banned by some providers in Russia a couple of days ago) so adding it to the blacklist txt solves the issue. I would also add [static.firestoneapp.com](http://static.firestoneapp.com/) to that list but it wasn't necessary in my case.
+
+> Firstly I pinged cloudflare from cmd a few times to get ips  
+> Then I created a Windows Firewall rule to block all connections from fetched ips only for Overwolf.exe  
+> It might be necessary to reinstall Firestone afterwards  
+> [image 1](https://github.com/user-attachments/assets/1caed5a0-74d1-4a83-a9ca-d2792ca8375b) 
+> [image 2](https://github.com/user-attachments/assets/a6d63210-28e3-4b19-94bb-add3f3290084) 
+> [image 3](https://github.com/user-attachments/assets/6bc02ac2-7797-42a1-96a2-330be1fa1fb5)
