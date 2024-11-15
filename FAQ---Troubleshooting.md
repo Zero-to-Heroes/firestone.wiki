@@ -147,3 +147,5 @@ Below are a few things users did on their machine to resolve connectivity issues
 > [image 1](https://github.com/user-attachments/assets/1caed5a0-74d1-4a83-a9ca-d2792ca8375b) 
 > [image 2](https://github.com/user-attachments/assets/a6d63210-28e3-4b19-94bb-add3f3290084) 
 > [image 3](https://github.com/user-attachments/assets/6bc02ac2-7797-42a1-96a2-330be1fa1fb5)
+
+> Turn on VPN on your computer, download Hearthstone, delete your program in Overwolf, download it again, turn off VPN and everything will work. Do these manipulations before each entry into the game. Relevant for Russia.
