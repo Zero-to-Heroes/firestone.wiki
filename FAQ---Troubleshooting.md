@@ -135,6 +135,10 @@ Below are a few things users did on their machine to resolve connectivity issues
 
 > Uninstalling and reinstalling Firestone worked for me
 
+
+> Fixed it by adding it to the blacklist in goodbye dpi https://static.firestoneapp.com/ n https://static.firestoneapp.com/
+
+
 > Both of those things apply specifically to GoodbyeDPI users. For it to work in Google Chrome, you have to go to chrome://flags and disable three specific flags:
 > 1. #enable-quic
 > 2. #enable-tls-kyber
