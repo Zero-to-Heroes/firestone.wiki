@@ -132,7 +132,8 @@ More detailed instructions:
 
 ## Connectivity issues
 
-Below are a few things users did on their machine to resolve connectivity issues:
+**Try this if you're connecting from Russia**.  
+Below are a few things users did on their machine to resolve connectivity issues.  
 
 > Uninstalling and reinstalling Firestone worked for me
 
@@ -154,3 +155,8 @@ Below are a few things users did on their machine to resolve connectivity issues
 > [image 3](https://github.com/user-attachments/assets/6bc02ac2-7797-42a1-96a2-330be1fa1fb5)
 
 > Turn on VPN on your computer, download Hearthstone, delete your program in Overwolf, download it again, turn off VPN and everything will work. Do these manipulations before each entry into the game. Relevant for Russia.
+
+> The problem was most likely in the cloudflare-ech.com blockings in Russia.
+> Fixed this by upgrading the app that me and some people use to bypass the Discord blockings (working similarly to the GoodbyeDPI) past the version 1.5.2 where cloudflare-ech.com was added to the blacklist
+> The app: https://github.com/Flowseal/zapret-discord-youtube/releases.
+> Since the app is somewhat popular in Russia - upgrading it past v1.5.2 should help for some of your users.
