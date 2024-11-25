@@ -92,6 +92,20 @@ A bit more details on all the steps needed to run as admin:
 
 ![image](https://github.com/Zero-to-Heroes/firestone/assets/7889624/fea247cf-2905-40db-a84d-b77d77ac2cd5)
 
+## App is stuck
+
+If the app works for a while, then suddenly stops after a few games, it's possible that the Hearthstone logs stop being produced.
+- Go to your Hearthstone install folder
+- Check whether a `client.config` file is present, and has the following contents:
+```
+[Log]
+FileSizeLimit.Int=-1
+```
+- Restart Hearthstone
+
+If after this you still experience the game being stuck, then something wrong is going on, and please open a bug report with the button at the top right of the app's main window :)
+
+
 ## App doesn't update
 
  1. Exit Overwolf
