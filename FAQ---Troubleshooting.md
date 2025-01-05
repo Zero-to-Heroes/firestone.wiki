@@ -10,7 +10,9 @@
 
 * (Especially after a new patch) Close HS, close Firestone, restart Firestone, restart HS. This will force the app update (updating while the game is running does not always work well)
 * Check (while HS is running) whether you have a `Decks.log` file in your <Hearthstone install folder>/Logs/Hearthstone_XXX directory. If not, reboot HS
-* Check if you can launch Firestone on the desktop (meaning when HS is not running). If nothing happens, please create a log zip and send it to me manually (on Discord for instance). See https://support.overwolf.com/en/support/solutions/articles/9000176827-how-to-get-your-overwolf-logs
+* Check if you can launch Firestone on the desktop (meaning when HS is not running). If nothing happens:
+    * Please check the other sections below (most notably the ones at the bottom of this page about connectivity issues)
+    * If nothing helps, please create a log zip and send it to me manually (on Discord for instance). See https://support.overwolf.com/en/support/solutions/articles/9000176827-how-to-get-your-overwolf-logs
 * If Firestone is flashing / blinking, it could be an issue with a new Lenovo app called LegionZone. Try deactivating it to see if it solve the issue.
 * Check that your in-game clock indicates the correct time. This can happen if your system time is not configured properly, typically the "Adjust for daylight saving time automatically" option is deactivated
 
