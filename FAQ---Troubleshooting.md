@@ -8,6 +8,7 @@
 
 ## General checklist
 
+* Make sure Overwolf is running **before** you launch Hearthstone
 * (Especially after a new patch) Close HS, close Firestone, restart Firestone, restart HS. This will force the app update (updating while the game is running does not always work well)
 * Check (while HS is running) whether you have a `Decks.log` file in your <Hearthstone install folder>/Logs/Hearthstone_XXX directory. If not, reboot HS
 * Check if you can launch Firestone on the desktop (meaning when HS is not running). If nothing happens:
