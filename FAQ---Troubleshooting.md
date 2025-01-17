@@ -47,6 +47,7 @@
 * There can be issues with RivaTuner / MSI AfterBurner. See https://support.overwolf.com/en/support/solutions/articles/9000177860-overwolf-and-conflicts-with-rivatuner
 * If you're using AMD, you can try disabling AMD Fluid Motion Frames 2
 * One user reported that the game would crash in windowed mode, but not in fullscreen.
+* Overwolf does not yet support ARM processors, and running it on an ARM processor machine can cause the game to crash
 
 ## Game is slow
 
