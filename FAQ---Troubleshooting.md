@@ -150,7 +150,16 @@ More detailed instructions:
 
 > Hello, closed firestone from task manager as well as overwolf and after opening it again everything worked as intended. A simple restart to firestone didn't solve the issue.
 
-## Connectivity issues
+## Connectivity issues (Global)
+
+* Try to disable your antivirus / firewall / VPN
+* If you know how to, whitelist the following domains:
+    * zerotoheroes.com
+    * firestoneapp.com
+    * amazonaws.com
+    * overwolf.com
+
+## Connectivity issues (Russia)
 
 **Try this if you're connecting from Russia**.  
 Below are a few things users did on their machine to resolve connectivity issues.  
