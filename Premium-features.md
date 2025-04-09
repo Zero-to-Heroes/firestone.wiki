@@ -1,3 +1,5 @@
+(last updated on 2025-04-09)
+
 To become a premium user, open Firestone, then click either on the "heart" icon at the bottom left of the app's main window, or on the "become premium" banner.
 
 ![image](https://github.com/Zero-to-Heroes/firestone/assets/7889624/d7899ac3-e997-4b15-b7ad-4eed466e5074)
@@ -46,7 +48,10 @@ The following features are only available to premium users.
 
 - More comfortable view for the Deckbuilder, which can now take the whole app space ([see picture](https://user-images.githubusercontent.com/7889624/226451591-6b9e3ac1-93c5-4e73-adc1-5d21309dcbde.png)).
 
-- You can now mouse over the cards in your hand (in Hearthstone itself) to highlight related cards in your decklist ([picture](https://private-user-images.githubusercontent.com/7889624/307887052-0cb1b11c-b270-4ee9-97d1-31f44cba15c8.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MDg5Njg3NzgsIm5iZiI6MTcwODk2ODQ3OCwicGF0aCI6Ii83ODg5NjI0LzMwNzg4NzA1Mi0wY2IxYjExYy1iMjcwLTRlZTktOTdkMS0zMWY0NGNiYTE1YzgucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MDIyNiUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDAyMjZUMTcyNzU4WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9MDgzMWY1NDYxYTQ1Y2QwM2ZkMTU4YmM1MWM3MTllY2M1YWUwMzJiZDk3MTdkMTljYzQ4ODQ3NTc1ZWI3OWIzZCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmYWN0b3JfaWQ9MCZrZXlfaWQ9MCZyZXBvX2lkPTAifQ.ANbWAJDA30adCxkknsSfTUhE1FNBHgqwakPHo3NrMpY))
+- Preview the mulligan stats for your deck in the lobby ([picture](https://github.com/user-attachments/assets/6598e786-947b-4d1b-a57f-8a43d4ffe35a))
+
+
+- Unlimited use of the Discover stats overlay
 
 - Unlimited uses of the mulligan guide overlay
 
