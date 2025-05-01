@@ -1,9 +1,10 @@
-When subscribing to Firestone premium on Tebex, you might want to enter a Creator Code to support your favorite content creator.
+When subscribing to Firestone premium on Tebex, you might want to enter a Creator Code to support your favorite content creator and get a discount.
 
 The process is very straightforward: on the checkout page, simply enter the code they have shared with you in the field shown below:
 
 ![image](https://github.com/user-attachments/assets/79a9fdb8-65c5-4a51-add4-f1214afa95ae)
 
+![GpzeFNyXMAARC-n](https://github.com/user-attachments/assets/a462dd74-ae93-4fa9-b660-de0e096e7438)
 
 ## Notes
 
