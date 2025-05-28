@@ -1,4 +1,4 @@
-(last updated on 2025-04-09)
+(last updated on 2025-05-28)
 
 Firestone is an in-game companion app for Hearthstone, that includes everything you need while playing. 
 Its main components are:
@@ -6,6 +6,9 @@ Its main components are:
 - an in-game overlay and live info window for batt
 - an in-game overlay for Mercenaries
 - a hub to collect and view all kind of stats, both personal and about the general meta, for the main game modes
+
+Most of the features are available for free. Some more advanced features require you to be Premium, but almost all of them can be used for a few times a day for free. See [here](https://github.com/Zero-to-Heroes/firestone/blob/3143df8b6c5d77d59b284a8d96b2203e7e96971b/libs/shared/common/service/src/lib/services/free-quotas.ts) for more details about the free usage.
+
 
 # In-game deck tracker and overlays
 
@@ -25,13 +28,20 @@ This includes information that is common to all deck-based modes (Ladder, Arena,
     * Shows buffs that the card received
     * Also indicates other statuses, like whether the card has been forged ([forged example](https://github.com/Zero-to-Heroes/firestone/assets/7889624/208187bf-a4f9-43fe-adc5-49ee0d1f06e1))
     * Mousing over on cards in hand created from a specific pool (e.g. "forged", "random 2-cost demon") shows all the possibilities
-
+* Secrets helper
+  * When the opponent plays a secret, shows the list of all the possible options
+  * Secrets list is restricted based on the game mode
+  * Some cards also narrow down the possibilities (e.g. a secret generaty by Fyrrak will always be a Fire secret)
 * Counters to recap some critical information
     * Know your total attack on board, next fatigue damage you'll take, how many corpses you have spent this game, etc.
     * A non-exhaustive list can be found on [this screenshot](https://github.com/Zero-to-Heroes/firestone/assets/7889624/bd237aa7-59ac-4fe8-8595-53b08770fb43)
         * Noteworthy mentions: Excavate ([picture (missing)]()), Spellschool ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/9eea9bfb-f47a-4798-94a2-582ac5292856))
+    * You can also decide to regroup all counters into a single compact widget ([picture](https://github.com/user-attachments/assets/e32f2946-8271-4020-852a-5817d906c9ef))
+* Max resources widget ([picture](https://github.com/user-attachments/assets/2295c754-4d38-44c2-943b-dcaea9ab8bdf))
+  * Tracks the current max mana / health / gold (for BG) for you or your opponent
 * Tracks the order in which each minion came into play (which is especially useful to know the order in which your Deathrattles will trigger) ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/fb6bc22d-14a8-43b4-9783-3cda94dcdb56))
 * Highlights synergies in your deck ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/9e0b912a-bfaf-4ddb-864b-ef47d979eee3))
+  * Also works while mousing over cards in hand directly in Hearthstone
 * Quickly see all related cards when mousing over a card in your deck ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/836b0514-0054-4dc4-b754-e2b34bcfbc9e))
 * Recaps the game-changing cards that were played, like Luna's Pocket Galaxy or the Passive buffs in Duels ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/a18afdd3-3799-4eb5-b53d-000bcab4fb35))
 * Turn timer ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/c64c9d95-f48b-4be7-8355-0c8e9afc6166))
@@ -54,7 +64,7 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 * View all the best performing decklists of the meta. All filters are available for free, so you can explore the meta that best matches your rank, or instead look at what the top players are playing ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/56a12578-37e0-4a3a-9bf3-fa9e22257701))
     * You will also see how much dust you need to craft a specific list
 * View more detailed info on each deck ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/b4e44bc6-5feb-4601-bf88-50534b982661))
-    * Includes mulligan stats, and various stats about cards and matchups
+    * Includes mulligan stats, and various stats about cards and matchups, all for free
 * View aggregated play stats for you and your opponents ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/826e02b7-cd62-4653-99e6-ee6225d8a533)), as a recap of all your matchups ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/cbc58ffc-aa8a-4e66-b2b5-ac2665327e31))
     * This can be filtered by deck, format, time frame and rank
 * View your ranking evolution across the different seasons ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/65ffd13a-1384-42c1-8c96-d65222855dc3))
@@ -67,6 +77,9 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 * See mulligan information directly in the overlay. It tells you, for the archetype you're playing, which cards have the biggest impact when kept during mulligan, and how much others keep this card during mulligan ([video](https://github.com/Zero-to-Heroes/firestone/assets/7889624/fa776751-ec63-4b3d-9372-5374b34635c8)). Details about where this data comes from (ranks, sample size) is  also visible, and can be changed
     * Free users can have access to the mulligan overlay info a few times per day, and it is unlimited for premium users
 * Preview your list and personal stats when selecting a deck in the lobby ([picture](https://github.com/user-attachments/assets/facb728d-b69e-4b94-89fc-5139b1cca5f6))
+* See Drawn Winrate stat of cards when Discovering a card ([picture](https://github.com/user-attachments/assets/38134c2f-afe5-4a80-ab27-b14c59fb22a9))
+  * Limited for free users, unlimited for Premium subscribers
+
 
 
 
@@ -94,19 +107,27 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 
 ## Overlays
 
+### Battle odds
+
 * View the odds to win each battle ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/59457e2c-4336-4a55-b758-14b057bd50b9))
   * You can configure this to only show up once the battle is over
   * You can also see play-by-play examples of how the simulation went for a specific battle ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/23ec0552-a881-43af-ab70-50dc35fdceb1))
-* Browse all the minions available in the lobby, including their golden versions. They can be grouped by tier, mechanics or tribe ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/24b257e9-44eb-44fe-81e0-69f92d73cd3e))
+
+### Cards list
+
+* Browse all the cards available in the lobby, including their golden versions. They can be grouped by tier, mechanics or tribe ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/24b257e9-44eb-44fe-81e0-69f92d73cd3e))
   * Also includes a current turn counter
-* Browse the compositions that you can build, along with how strong each one is ([picture](https://github.com/user-attachments/assets/889a6ccd-5e11-4b52-b2ab-91d6df8882ec))
+* The cards shown update dynamically based on what tribes are in the lobby, what hero or hero power you currently have  
+  * For instance, show the Zerg cards when you have Kerrigan's hero power
+* Browse the compositions that you can build, along with how strong each one is ([picture](https://github.com/user-attachments/assets/ff1a7757-a5c4-4c9a-a23d-e0721d4f08ef))
+
+
+### Others
 
 * Mouse over the leaderboard to view information about your last opponent, like their last board, when they leveled up or if they had new triples since the last time you fought them ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/6f1124a7-b38d-448c-812e-a30a1c4736ca))
   * Also quickly see who your last opponent was
-
 * See a recap of your current play session - number of games played, placements, last warbands and MMR changes since your last reset ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/8f409fed-c6bf-485f-a80c-d2623442cbfc))
   * You can view the board you ended up with each hero simply by mousing over them ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/cb43877d-46f1-4ba9-afb0-2ab5a81ca0ce))
-
 * Get various counter widgets that keep track of useful information, for you and your viewers if you're streaming, like the current Blood Gem values ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/b9734514-6cb9-441c-892d-d3af03b3fae7)), how much more gold you'll get next turn ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/76c96495-a424-48ad-9592-b898315d1f5e)), and more.
 * Highlight specific minions in the shop so you don't accidentally miss one you're interested in ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/55b6c785-2d0f-4991-a289-669e47df1724))
 * Show the list of available / banned tribes as a widget. A bit redundant now that you can show the tribes in the minions list itself, but still very visual ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/9a561564-8e61-4a4d-8326-6546b92ca875))
@@ -124,6 +145,9 @@ The BG window is another window, ideally used on a second screen, but that can a
 * View all your battles from this game ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/ba5b6a37-423c-469b-99bb-4988ff8f698e))
   * Easily change the minion positioning in any one of them and resimulate it. You can also export it into the app's simulator if you want more control
 
+
+
+
 # Arena
 
 Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/wiki/Premium-features#arena)
@@ -131,7 +155,8 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 ## App window
 
 * View the list of all your runs, along with your final rewards (TODO: replace the [picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7bd31d69-b5eb-4972-8fdd-9b461a545f4d) with something that has more details once I get to play some Arena)
-    * Also see your deck score ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/b372c240-d4f8-4c8a-9ed2-5cac1575b6b0), starting with 13.7)
+    * Also see your deck score ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/b372c240-d4f8-4c8a-9ed2-5cac1575b6b0))
+    * See your current in-progress run ([picture](https://github.com/user-attachments/assets/0cca02a9-cf95-4158-8db7-f49e774f9f73))
 * Class Tier List ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/a1c60808-5e4a-49cf-8a10-d4bea8beddd8))
 * Card stats ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/49d7ba99-998a-4719-b7bb-22f77d2906dc))
 * View a list of recent decks that went to 10+ wins ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7148da4f-d779-4792-b0ce-23649e5eb20c)) and view details about their draft ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/7dbb6c91-d9c7-4086-b1f9-814db1daeda0))
@@ -140,10 +165,13 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 ## Overlays
 
 * While drafting, the first card pick of a run shows the stats for each of the options ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/022c33e7-0b62-42ec-8312-cba61872c84e)). The other picks and the class infos can be unlocked with Premium.
-* Show the stats for the first card of each draft directly in the overlay ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/6ebc3c84-9805-4f45-a1ba-4359afc48be8))
 * Highlight synergies with your deck when mousing over a card while drafting ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/765b2c10-86fe-48e8-94d7-a48c46a69bfc))
 * See mulligan information directly in the overlay. It tells you, for the archetype you're playing, which cards have the biggest impact when kept during mulligan, and how much others keep this card during mulligan ([video](https://github.com/Zero-to-Heroes/firestone/assets/7889624/fa776751-ec63-4b3d-9372-5374b34635c8)). Details about where this data comes from (ranks, sample size) is also visible, and can be changed    
     * Free users can have access to the mulligan overlay info a few times per day, and it is unlimited for premium users
+* Currenst season recap widget ([picture 1](https://github.com/user-attachments/assets/e9f36253-e4d3-4d23-a3fe-028a903ede8a), [picture 2](https://github.com/user-attachments/assets/e16dc95d-d57e-467c-988c-69bca57d5a71))
+
+
+
 
 # Tavern Brawl
 
@@ -223,8 +251,9 @@ Premium features are listed [here](https://github.com/Zero-to-Heroes/firestone/w
 * Broadcast your current status on Discord ([picture](https://github.com/Zero-to-Heroes/firestone/assets/7889624/b0b110ca-5fe3-40e0-9367-1a13985b6083))
 * Get notified when it's your turn to play (taskbar icon blinks)
 * The app is highly customizable, and almost every feature can be enabled or disabled separately. 
-* Redefine some of the colors used in the app to better suit your tastes / needs ([video](https://github.com/Zero-to-Heroes/firestone/assets/7889624/b26a51de-386d-4b6f-a545-8d0c887ccee1)) (since 13.14). The things you can tweak are for now very limited, but let me know (here or on Discord) if there are other things you want to change!
-* You can start to customize the colors of the overlay (for instance, transforming the Battlegrounds overlay into something like [this](https://github.com/user-attachments/assets/f162cab8-0871-49ba-9ba2-437a7cd27230))
+  * Also size, opacity can be changed for almost everything
+  * Redefine some of the colors used in the app to better suit your tastes / needs ([picture](https://github.com/user-attachments/assets/f162cab8-0871-49ba-9ba2-437a7cd27230), [video](https://github.com/Zero-to-Heroes/firestone/assets/7889624/b26a51de-386d-4b6f-a545-8d0c887ccee1)). 
+      * The things you can tweak are for now very limited, but let me know (here or on Discord) if there are other things you want to change!
 
 
 
