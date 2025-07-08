@@ -8,4 +8,8 @@ The settings is (I think) pretty easy to navigate: features are grouped by menus
 
 - In Global > Widgets, you can change the global scale of widgets in the app.
 
+## Streamer
+
+- You can activate the Twitch extension from the Integrations > Twitch menu (or just search for "Twitch" with the top bar)
+
 (to be completed)
