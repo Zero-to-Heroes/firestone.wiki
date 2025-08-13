@@ -51,6 +51,13 @@
 * One user reported that the game would crash in windowed mode, but not in fullscreen.
 * Overwolf does not yet support ARM processors, and running it on an ARM processor machine can cause the game to crash
 
+### Incompatible Software
+
+If you have one of these running, please try to close it, close Hearthstone, restart Overwolf and try again:
+- RivaTuner
+- MSI AfterBurner
+- a-volute.nahimic
+
 ## Game is slow
 
 * If the game experience some stuttering / "choppy" animations while Firestone is running, you can try capping the game's FPS.
