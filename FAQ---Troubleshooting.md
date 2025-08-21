@@ -43,6 +43,7 @@
       * > I found the firewall settings and set all the "overwolf" related settings to pass, which solved the problem. 
   * If nothing helps, this probably means some other security restriction is at work, but this will be very specific to your computer
     * If you manage to solve this, please send me a message and I'll add what you did as a possible solution for others :)
+  * Reinstalling Firestone sometimes seems to help
 
 ## Game is crashing
 
@@ -165,7 +166,8 @@ More detailed instructions:
     * zerotoheroes.com
     * firestoneapp.com
     * amazonaws.com
-    * overwolf.com
+    * overwolf.com  
+* Reinstalling Firestone sometimes seems to help
 
 ## Connectivity issues (Russia)
 
