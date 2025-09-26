@@ -41,6 +41,10 @@ See the BepInEx documentation for developing BepInEx plugins, or look at existin
 
 Hearthstone- and Firestone-specific capabilities (like knowing the deck state of both players) will be available later on for you to use in your mods. So you could in theory build a fully integrated tracker :)
 
+## Requirements
+
+In order to be recognized by Firestone's Mod Manager, your mod should expose a Config with a Name, Version, Guid and DownloadLink
+
 ## Mods that are definitely not OK
 
 * Mods that give you an unfair advantage / cheating
