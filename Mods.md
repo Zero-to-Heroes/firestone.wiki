@@ -1,21 +1,15 @@
 WARNING: modding Hearthstone is against the game's Terms of Services and could get you banned. So use these at your own risk.  
 WARNING: Firestone Mod Manager is for now only available on the beta version of the app. See https://github.com/Zero-to-Heroes/firestone/blob/master/beta-test.md
 
-# Important
-
-You will need to use tehe "Refresh Engine" button every time a new Hearthstone client patch is downloaded. The client uses a special version of the libraries that prevents the mods engine from working, and that button replaces them with their standard version.
-
 # Installing mods
 
 First, you will need to enable mods support inside Firestone from the Settings > General > Mods section (the game needs to be closed for this).
 
 You should follow each mod's specific instructions, but the gist is:  
-* Copy the mod main file to the `Hearthstone/Mods` folder
-* Copy the mod dependencies to the `Hearthstone/UserLibs` folder
+* Copy the mod main file to the `Hearthstone/BepInEx/plugins` folder
+* Copy the mod dependencies to the `Hearthstone/BepInEx/plugins` folder (same folder)
 
 Then restart the game. 
-
-NOTE: once mods are activated, you will see a console starting up at the same time at the game. This simply contains some logs for mods, and will be removed in future iterations.
 
 # Known mods
 
@@ -23,6 +17,11 @@ WARNING: these mods are created and maintained by the community, so I can't offe
 And as mentioned above, modding HS is against the game's ToS, so I am not endorsing any of them. However, I have personally reviewed them, and think that what they do is "safe" and shouldn't risk you a ban (but, see the warning at the top of the page).
 
 * [AutoSquelch](https://github.com/sebastientromp/hs-melon-auto-squelch). Never see your opponent's emotes.
+
+## Old Mods
+
+These are unmaintained mods that don't work anymore. If any of them is of interest to you, please post an issue on the mod's repository to ask the maintainer to update it for the new mod manager in Firestone.
+
 * [Hide Mercenary Emote](https://github.com/sebastientromp/hs-melon-hide-mercenary-emotes). Remove the lines / bubbles said by some mercs (e.g. Diamond portraits)
 * [Random Mercenary Skin](https://github.com/sebastientromp/hs-melon-random-mercenary-skin). Picks a random skin (from the ones you have unlocked in game) for your mercs
 * [Random Battlegrounds Bob Skin](https://github.com/sebastientromp/hs-melon-random-battlegrounds-bob-skin). Picks a random skin (from the ones you have unlocked in game) for your Battlegrounds bartender
@@ -35,10 +34,10 @@ And as mentioned above, modding HS is against the game's ToS, so I am not endors
 
 # Developing mods
 
-Firestone ships with an integrated version of [MelonLoader](https://melonwiki.xyz) (on the beta build only). It is a pretty easy way to install Mods to add features to the game.  
-You can also install MelonLoader yourself. 
+Firestone ships with an integrated version of [BepInEx](https://docs.bepinex.dev/articles/dev_guide/plugin_tutorial/index.html). It is a pretty easy way to install Mods to add features to the game.  
+You can also install BepInEx yourself. 
 
-See the MelonLoader documentation for developing Melon Mods, or look at existing mods. Or ping me on [Discord](https://discord.gg/FhEHn8w)
+See the BepInEx documentation for developing BepInEx plugins, or look at existing mods. Or ping me on [Discord](https://discord.gg/vKeB3gnKTy)
 
 Hearthstone- and Firestone-specific capabilities (like knowing the deck state of both players) will be available later on for you to use in your mods. So you could in theory build a fully integrated tracker :)
 
@@ -46,4 +45,4 @@ Hearthstone- and Firestone-specific capabilities (like knowing the deck state of
 
 * Mods that give you an unfair advantage / cheating
 * Mods that give you access to cosmetics that you haven't unlocked
-* More generally, any mod that gives you access to some things which you should otherwise buy with in-game resources or real currency
+* More generally, any mod that gives you access to some things which you should otherwise buy with in-game resources or real currency, or that go against the dev intents
