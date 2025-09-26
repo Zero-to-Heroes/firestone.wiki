@@ -16,7 +16,7 @@ Then restart the game.
 WARNING: these mods are created and maintained by the community, so I can't offer any support. Please open Github issues on the mods' respective repositories instead.  
 And as mentioned above, modding HS is against the game's ToS, so I am not endorsing any of them. However, I have personally reviewed them, and think that what they do is "safe" and shouldn't risk you a ban (but, see the warning at the top of the page).
 
-* [AutoSquelch](https://github.com/sebastientromp/hs-melon-auto-squelch). Never see your opponent's emotes.
+* [AutoSquelch](https://github.com/Zero-to-Heroes/firestone-bepinex-auto-squelch). Never see your opponent's emotes.
 
 ## Old Mods
 
