@@ -17,6 +17,7 @@ WARNING: these mods are created and maintained by the community, so I can't offe
 And as mentioned above, modding HS is against the game's ToS, so I am not endorsing any of them. However, I have personally reviewed them, and think that what they do is "safe" and shouldn't risk you a ban (but, see the warning at the top of the page).
 
 * [AutoSquelch](https://github.com/Zero-to-Heroes/firestone-bepinex-auto-squelch). Never see your opponent's emotes.
+* [Golden Buddy Tooltip](https://github.com/Zero-to-Heroes/firestone-bepinex-golden-buddy-tooltip). See the golden version of your Buddy when mousing over the Buddy button
 
 ## Old Mods
 
