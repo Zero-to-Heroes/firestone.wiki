@@ -9,7 +9,7 @@ You should follow each mod's specific instructions, but the gist is:
 * Copy the mod main file to the `Hearthstone/BepInEx/plugins` folder
 * Copy the mod dependencies to the `Hearthstone/BepInEx/plugins` folder (same folder)
 
-Then restart the game. 
+Then restart the game. The mod will be detected in Firestone once you have started the game with the new mod once.
 
 # Known mods
 
