@@ -18,14 +18,15 @@ And as mentioned above, modding HS is against the game's ToS, so I am not endors
 
 * [AutoSquelch](https://github.com/Zero-to-Heroes/firestone-bepinex-auto-squelch). Never see your opponent's emotes.
 * [Golden Buddy Tooltip](https://github.com/Zero-to-Heroes/firestone-bepinex-golden-buddy-tooltip). See the golden version of your Buddy when mousing over the Buddy button
+* [Show Collection Exact Card Count](https://github.com/Zero-to-Heroes/firestone-bepinex-show-collection-exact-count). Replaces the "9+" in your collection with the exact card count
+* [Remove Collection Ghost Overlay](https://github.com/Zero-to-Heroes/firestone-bepinex-remove-ghost-overlay). Remove the "ghost" overlay when examining cards you don't own in your collection, thus letting you see all the card details and deciding for yourself if you want to craft the card for its beautiful art.
+
 
 ## Old Mods
 
 These are unmaintained mods that don't work anymore. If any of them is of interest to you, please post an issue on the mod's repository to ask the maintainer to update it for the new mod manager in Firestone.
 
 * [Hide Mercenary Emote](https://github.com/sebastientromp/hs-melon-hide-mercenary-emotes). Remove the lines / bubbles said by some mercs (e.g. Diamond portraits)
-* [Show Collection Exact Card Count](https://github.com/sebastientromp/hs-melon-show-collection-exact-card-count). Replace the "9+" in your collection with the exact card count
-* [Remove Collection Ghost Overlay](https://github.com/sebastientromp/hs-melon-remove-ghost-overlay). Remove the "ghost" overlay when examining cards you don't own in your collection, thus letting you see all the card details.
 * [Increase Animation Speed vs AI](https://github.com/sebastientromp/hs-melon-increase-game-speed-vs-ai). Makes the animation at 4x speed when playing against the AI. WARNING: caution when using this mod, as increasing the game speed (even against the AI) might be frowned upon by Blizzard
 
 # Developing mods
