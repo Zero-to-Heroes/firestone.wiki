@@ -40,7 +40,8 @@ Hearthstone- and Firestone-specific capabilities (like knowing the deck state of
 
 ## Requirements
 
-In order to be recognized by Firestone's Mod Manager, your mod should expose a Config with a Name, Version, Guid and DownloadLink
+In order to be recognized by Firestone's Mod Manager, your mod should expose a Config with a Name, Version, Guid and DownloadLink (pointing to the repo).
+External dependencies are not yet supported, ping me if that's something you need.
 
 ## Mods that are definitely not OK
 
