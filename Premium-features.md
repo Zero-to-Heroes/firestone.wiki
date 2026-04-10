@@ -1,3 +1,9 @@
+## This page is deprecated. Please check https://www.firestoneapp.com/premium instead
+
+
+***
+
+
 (last updated on 2025-04-09)
 
 To become a premium user, open Firestone, then click either on the "heart" icon at the bottom left of the app's main window, or on the "become premium" banner.
