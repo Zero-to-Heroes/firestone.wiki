@@ -68,6 +68,10 @@ If you have one of these running, please try to close it, close Hearthstone, res
 * Some users have found that turning off gsync through the graphics card helps
 * > I have AMD GPU and I just switch off AMD FreeSync in HS and there is no more lagging.
 
+## High resource usage
+
+* Some users have reported high GPU usage, which was caused by the Outplayed app. If that happens, try to deactivate it
+
 ## Memory Reading Error / Run as admin
 
 The "Memory reading" error occurs when the app doesn't have the rights to access the game client's memory. Usually this is caused by issues with permissions / rights (and so running it as admin usually solves it).
