@@ -20,6 +20,7 @@
 
 ## App isn't showing
 
+* Make sure Overwolf is running **before** you launch Hearthstone
 * Check that the Overwolf overlay is enabled: https://support.overwolf.com/support/solutions/articles/9000178795-overwolf-game-settings
 * Run Firestone as admin (you'll have to close Overwolf and reopen it afterwards). See below for more details
 * Check if you can access https://static.firestoneapp.com/data/i18n/enUS.json from **Chrome**. If not, this means that there is an issue with your router / ISP / VPN that blocks access to AWS. Parental control is also known cause for this issue. 
