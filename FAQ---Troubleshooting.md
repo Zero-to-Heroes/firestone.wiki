@@ -1,3 +1,5 @@
+This has moved to https://www.firestoneapp.com/faq
+
 ## 对于中国大陆用户 - For users from mainland China
 
 * 我听说如果你同时安装了“中国大陆”客户端和“世界其他地区”客户端，Firestone 只能在其中一个客户端上运行。
