@@ -1,0 +1,3 @@
+- Go to the Firestone Discord at https://www.firestoneapp.com/discord
+- In the Channels & Roles, give yourself the Beta Tester role
+- The download link is in the #standalone-app-status channel
